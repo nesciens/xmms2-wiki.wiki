@@ -5,7 +5,7 @@ Please note that XMMS2 is currently undergoing an overhaul of its internal struc
 The server is the part of XMMS2 that outputs music and keeps track of the playlist, effects, visualisation and the music library. The server is divided into objects that intercommunicate using signals.
 
 == Overview ==
-[[Image:Xmms2d_arch.png]]
+[[File:Xmms2d_arch.png]]
 
 ''Block diagram showing the XMMS2 daemon's internals''
 

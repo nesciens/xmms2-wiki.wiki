@@ -17,7 +17,7 @@ To submit a logo, you may edit this wiki page to link to your proposal(s). Howev
 * #1 - Abstract/SCFI look [http://img161.imageshack.us/img161/9914/xmms2logopete4jj.png Here]
 * [mailto:andris@sgmail.hu András Mészáros] - [http://www.kfki.hu/~meszaros/temp/xmms2.jpg Futuristic, Stylish, Clear , Cool :-)]
 * [Anders] - [http://people.0x63.nu/~andersg/xmms2-logo-02.png 'X2' concept] and [http://people.0x63.nu/~andersg/xmms2swan.jpg 'black swan' concept]
-* [http://srad.multiply.com/ Adaum Raul]: [[Media:Xmms2-1.jpg | concept 1]], [[Media:Xmms2-2.jpg | concept 2]]
+* [http://srad.multiply.com/ Adaum Raul]: [[File:Xmms2-1.jpg | concept 1]], [[File:Xmms2-2.jpg | concept 2]]
 * [[AJ Ashton (aj.ashton@gmail.com)|AJ Ashton, press to discuss]]: [http://www.deviantart.com/view/19084342/ concept 1],  [http://www.deviantart.com/view/19084389/ concept 2], [http://www.deviantart.com/view/19084428/ concept 3], [http://www.deviantart.com/view/19084464/ concept 4]
 
 '''B'''
@@ -58,7 +58,7 @@ To submit a logo, you may edit this wiki page to link to your proposal(s). Howev
 * [http://81.216.47.145/xmms2.png Martin Evald's proposal/concept]
 * [mailto:tragic.descent@gmail.com Matthew "Zashi" Hiles] simple but delicious ideas (6 + 1 ) - [http://vague.sytes.net/images/xmms2-logo.png], [http://phenix.rootshell.be/~trajik/xmms2-logo.png mirror of above]
 * [http://mem.neverendnight.com/headphones.png MEM's grey headphones]
-* MarMor's proposals - 3 color variant: [[Media:G12541-large.png | hi res version]], [[Media:G12541-small.png | low res version]], [[Media:G12625-small.png | simplified low res version]] - [[Media:G11436.png | wide variant]] - 2 wide "love" variants: [[Media:G9643.png | variant 1]], [[Media:G9643a.png | variant 2]] - 2 color variant: [[Media:G12447-large.png | hi res version]], [[Media:G12447-small.png | low res version]] - older variant, 2 colors: [[Media:G875-large.png | hi res version]], [[Media:G875-small.png | low res version]]
+* MarMor's proposals - 3 color variant: [[File:G12541-large.png | hi res version]], [[File:G12541-small.png | low res version]], [[File:G12625-small.png | simplified low res version]] - [[File:G11436.png | wide variant]] - 2 wide "love" variants: [[File:G9643.png | variant 1]], [[File:G9643a.png | variant 2]] - 2 color variant: [[File:G12447-large.png | hi res version]], [[File:G12447-small.png | low res version]] - older variant, 2 colors: [[File:G875-large.png | hi res version]], [[File:G875-small.png | low res version]]
 
 
 '''N'''
@@ -76,12 +76,12 @@ To submit a logo, you may edit this wiki page to link to your proposal(s). Howev
 
 '''S'''
 * [http://sgimpress.nazwa.pl/sk/xmms2.jpg Sebastian Koszuta's proposal] [mailto:gentoo.kenny@gmail.com (gentoo.kenny@gmail.com)]
-* [[Media:Xmm2logo00.png | shadowskill's proposal]]
+* [[File:Xmm2logo00.png | shadowskill's proposal]]
 * Sebastien Kerguen's proposals: [http://rapidshare.de/files/14047220/sebastien_kerguen_xmms2_logo_01.zip.html ZIP file] that contains the SVG file and all PNG icons (all sizes) - [http://img148.imageshack.us/img148/7325/logoxmms20164x648io.png PNG example] - Concepts/ideas: [http://img520.imageshack.us/img520/1558/logos6wp.png Here] are some other ideas, not yet rendered in SVG (some can't be, others wouldn't be clear/readable enough as a 32x32 icon).
 * Skid (first preview) [http://olika.net/x2-v02.png x2-v02.png]
 
 '''T'''
-* [[:Image:Xmms2 logo.png | Tobias Lamers' proposal]] (god at heavensdoor.net)
+* [[:File:Xmms2 logo.png | Tobias Lamers' proposal]] (god at heavensdoor.net)
 
 '''U'''
 '''V'''

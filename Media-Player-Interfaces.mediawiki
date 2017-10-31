@@ -1,4 +1,4 @@
-[[Image:Mpris.png]]
+[[File:Mpris.png]]
 
 This page is an attempt at bringing together information about various works in progress to produce a common media player control interface. Note that in the context of this page, ''interface'' refers to interface in the sense of an API, not an interface through which a user interacts with a program.
 

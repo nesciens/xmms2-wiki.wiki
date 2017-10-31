@@ -3,7 +3,7 @@ Distributed build testing is a way of building XMMS2 across user-donated machine
 
 = Implementation =
 == Components ==
-[[Image:buildtest-flow.png]]
+[[File:buildtest-flow.png]]
 
 Let's go piece-by-piece, starting from the bottom, shall we?
 

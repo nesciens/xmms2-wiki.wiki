@@ -1,11 +1,11 @@
 {| class="messagebox" style="width: auto;"
 |-
-| [[Image:Current event marker.png| ]]
+| [[File:Current event marker.png| ]]
 | '''This article or section needs to be updated.''' <br> Parts of this article or section have been identified as no longer being up to date. 
 
 Please update the article to reflect recent events, and remove this template when finished. The
 [[Talk:{{PAGENAME}}|talk page]] contains details about what needs updating.
-| [[Image:Nuvola apps important.png| ]]
+| [[File:Nuvola apps important.png| ]]
 |}<includeonly>{{{category|}}}</includeonly><noinclude>
 
 == Usage ==

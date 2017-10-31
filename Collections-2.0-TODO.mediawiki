@@ -70,7 +70,7 @@ This file is just weird.. I have a feeling it's not really needed and can be rem
 
 <del>Almost twice the size.. the medialib_query call-graph really needs to be broken out into a separate file... or two files. One file that builds the query, and one that massages the result into the form that can be sent to the client. The following image should be re-generated to reflect the current structure, but it's not any huge changes in the code.</del>
 
-[[Image:medialib_query.png|center|700px|alt=medialib query call graph|call graph]]
+[[File:medialib_query.png|center|700px|alt=medialib query call graph|call graph]]
 
 <del>To break out in two files there are a couple structures currently stashed away as xmmsv bin-data (hack galore), used for aggregation functionality. I believe this can be replaced by xmmsv dicts instead which would fit much better into the code flow and reduce coupling. When doing this change, there should be performance tests available. Some performance might be ok to sacrifice for better readability, as long as it's not too much.</del>
 

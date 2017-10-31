@@ -1,22 +1,22 @@
 == the logo ==
 
-Here is the [[Media:logo-final.svg|SVG]] (Note: SVG rendering in Firefox is ugly.), and the PNG export:
+Here is the [[File:logo-final.svg|SVG]] (Note: SVG rendering in Firefox is ugly.), and the PNG export:
 
-[[Image:logo-16-sharp.gif]]
+[[File:logo-16-sharp.gif]]
 
-[[Image:logo-final-400.png]]
+[[File:logo-final-400.png]]
 
 == logo simplified ==
 
 === black and white ===
-[[Media:logo-black.svg|SVG]]
+[[File:logo-black.svg|SVG]]
 
-[[Image:logo-black-400.png]]
+[[File:logo-black-400.png]]
 
 === black and white 2 ===
-[[Media:logo-black-2.svg|SVG]]
+[[File:logo-black-2.svg|SVG]]
 
-[[Image:logo-black-2-400.png]]
+[[File:logo-black-2-400.png]]
 
 === With halo (for dark background) ===
-[[Media:logo-dark-bg-with-halo.svg|SVG]] png [[Media:logo-1800-export.png|export]] (1800x1800px)
+[[File:logo-dark-bg-with-halo.svg|SVG]] png [[File:logo-1800-export.png|export]] (1800x1800px)

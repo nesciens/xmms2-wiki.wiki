@@ -3,7 +3,7 @@ There are no screenshots of XMMS2. No, seriously, it's just a daemon that sits q
 
 OK, OK, if you insist...
 
-[[Image:xmms2d-screenshot.png]]
+[[File:xmms2d-screenshot.png]]
 
 Satisfied?
 

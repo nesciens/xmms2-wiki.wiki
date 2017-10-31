@@ -25,7 +25,7 @@ Test framework including Test Suites (with tests for existing codebase)
 Status Page with component Test Results
 
 =Design and Terminologies=
-[[Image:XMMSUnitDesign.jpg]]
+[[File:XMMSUnitDesign.jpg]]
 ==GUI==
 
 ==Test Runner==

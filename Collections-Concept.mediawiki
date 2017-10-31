@@ -21,7 +21,7 @@ We can therefore conclude that these features must be implemented in the server,
 
 The solution to this problem is to unify the way queries are represented, in a higher level of abstraction.
 
-[[Image:Collections-raising-abstraction.png|frame|center|Raise of abstraction of the API with collections]]
+[[File:Collections-raising-abstraction.png|frame|center|Raise of abstraction of the API with collections]]
 
 In the diagram above, we clearly see the raise of the position of the API in the query flow.  As a consequence, the client only deals with an abstract representation of queries and the transformation to the SQL form is done by the server. This introduces a looser coupling between what the client sees and implementation of the Media Library on the server. Therefore, all clients and the server share the same representation of queries, which can be exchanged, read and written freely. Moreover, it allows to transparently change the storage system used by the Media Library.
 
@@ -62,7 +62,7 @@ The two namespaces expected at this point are "Collections" and "Playlists".  Mo
 
 Note that, from a collection in a given namespace, it is possible to reference another collection in a different namespace.
 
-[[Image:Collection-namespaces.png|frame|center|Namespaces in the collection space]]
+[[File:Collection-namespaces.png|frame|center|Namespaces in the collection space]]
 
 ==== Mediaset ====
 A media set is (surprise) a set of media, i.e. an unordered collection.
@@ -96,7 +96,7 @@ Note that not ''all'' collections can be seen as playlists ; mediasets cannot, b
 
 Images speak better than words, so let's have a look at the representation of a collection:
 
-[[Image:Collection-diagram-example-1.png|frame|center|Sample collection graph]]
+[[File:Collection-diagram-example-1.png|frame|center|Sample collection graph]]
 
 This diagram represents the definition of the <span style="font-variant:small-caps">UberSound</span> collection (bottom).
 
@@ -122,7 +122,7 @@ We can split the collection operators in three types:
 
 Set operators allow grouping and combination of multiple collections.
 
-[[Image:Collection-operators-set.png|frame|center|Collection ''set'' operators]]
+[[File:Collection-operators-set.png|frame|center|Collection ''set'' operators]]
 
 The output of set operators is a mediaset.
 The input is a list of collections (two on the figure, but there can be more).
@@ -137,7 +137,7 @@ Description of the operators:
 
 Filter operators impose restrictions on collections.
 
-[[Image:Collection-operators-filter.png|frame|center|Collection ''filter'' operators]]
+[[File:Collection-operators-filter.png|frame|center|Collection ''filter'' operators]]
 
 The output of filter operators is a mediaset.
 The input is the collection to filter.
@@ -160,7 +160,7 @@ Description of the operators:
 
 List operators create static, ordered collections.  Unlike the other two (dynamic) types of operators, list operators actually /store/ their content, as a list of media ids.  This is represented on the figure as a green stack of squares.
 
-[[Image:Collection-operators-list.png|frame|center|Collection ''list'' operator]]
+[[File:Collection-operators-list.png|frame|center|Collection ''list'' operator]]
 
 The output of list operators is a medialist.
 
@@ -265,7 +265,7 @@ A collection is first created locally by a client, using API functions to create
 
 Let's look at the following example (a simplified version of an earlier graph):
 
-[[Image:Collection-diagram-example-2.png|frame|center|Building the collection graph]]
+[[File:Collection-diagram-example-2.png|frame|center|Building the collection graph]]
 
 The build sequence to create this structure is the following:
 # Create a node (1) referencing the <span style="font-variant:small-caps">All Media</span> collection;
@@ -325,7 +325,7 @@ The alternative is to keep a '''dedicated API to modify playlists''', similar to
 
 == Find all songs by Ladytron except album "604" and song with id 719. ==
 
-[[Image:Collection-diagram-usecase-1.png|frame|center|Use case 1]]
+[[File:Collection-diagram-usecase-1.png|frame|center|Use case 1]]
 
 Create the collection structure pictured above, by using <code>equals</code> operators to filter all songs by Ladytron and exclude the album called "604" (using the <code>not</code> operator) as well as the song with id 719 (stored in an idlist).
 
@@ -333,7 +333,7 @@ Then, ''query media'' on the server by giving it the whole structure, i.e. a ref
 
 == Find all albums by Pink Floyd. ==
 
-[[Image:Collection-diagram-usecase-2.png|frame|center|Use case 2]]
+[[File:Collection-diagram-usecase-2.png|frame|center|Use case 2]]
 
 Create the simple collection structure pictured above.
 
@@ -341,7 +341,7 @@ Then ''query infos'' on the server and set "album" as the only property to selec
 
 == Create an "Interesting" Party Shuffle playlist of size 20 containing all songs by artists whose name start by "A" and the content of collection "Rock 90's". ==
 
-[[Image:Collection-diagram-usecase-3.png|frame|center|Use case 3]]
+[[File:Collection-diagram-usecase-3.png|frame|center|Use case 3]]
 
 Create the collection structure pictured above, by taking the union of all media by artists whose name start by "A" and a reference to the "Rock 90's" playlist, and feeding it to a <code>Party Shuffle</code> operator (with the <code>size</code> property set to 20).
 
@@ -349,7 +349,7 @@ Save that node (4) on the server under the name "Interesting" (displayed as (5) 
 
 == Create a "Some Björk" collection containing all music by Björk in Flac format except the songs found in playlist "Foo". ==
 
-[[Image:Collection-diagram-usecase-4.png|frame|center|Use case 4]]
+[[File:Collection-diagram-usecase-4.png|frame|center|Use case 4]]
 
 Create the collection structure pictured above, by taking the intersection of all media by Björk in Flac format and the complement of playlist "Foo" (thus excluding its content).
 
@@ -358,7 +358,7 @@ Björk", in the ''Collections'' namespace.
 
 == Find all playlists containing songs from the album "Felt Mountain" by Goldfrapp. ==
 
-[[Image:Collection-diagram-usecase-5.png|frame|center|Use case 5]]
+[[File:Collection-diagram-usecase-5.png|frame|center|Use case 5]]
 
 Create the collection structure pictured above, that matches all media by Goldfrapp from album "Felt Mountain".
 
