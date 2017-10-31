@@ -1,13 +1,2 @@
-{{Update}}
-
-:''This page is not actively updated anymore. You can [[Help Wanted#Testing|help]] by implementing an automated test framework to keep this page up to date.''
-
 {{ReleaseStatus}}
 
-{{ComponentStatus}}
-
-{{StatusLegend}}
-
-{{PlatformSupportStatus}}
-
-[[Category:General]]
