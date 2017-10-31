@@ -1,1 +1,0 @@
-An ImageMagick generated screenie of the 'Esperanza' XMMS2 client, written in Qt.

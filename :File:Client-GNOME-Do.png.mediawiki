@@ -1,1 +1,0 @@
-xmms2 client for gnome-do 0.8.2
