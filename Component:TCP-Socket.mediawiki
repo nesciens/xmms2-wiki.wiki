@@ -8,5 +8,4 @@ Notes:
 ===See also===
 * [[Design of XMMS2]]
 
-[[Category:Components]]
-[[Category:XMMS2 Technical Details]]
+

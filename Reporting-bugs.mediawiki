@@ -19,5 +19,4 @@ If you encountered a crash:
 * Check out the [[FAQ#Troubleshooting | FAQ]]
 * Check out http://www.dirac.org/linux/gdb/ for more info and a tutorial about GDB.
 
-[[Category: Code and bugs]]
-[[Category: General]]
+

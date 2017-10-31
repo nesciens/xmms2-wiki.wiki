@@ -35,6 +35,5 @@ You can specify the device which the plugin should use by modifying the cdda.dev
 ===See also:===
 * [[Component:Transport | Transport]]
 
-[[Category:Transport Plugins]]
-[[Category:Components]]
-[[Category:XMMS2 Technical Details]]
+
+

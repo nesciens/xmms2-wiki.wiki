@@ -56,4 +56,3 @@ Options can always be looked up as required, but care must be taken with callbac
 
 * [[Notes from developing an xform plugin]]
 
-[[Category:XMMS2 Technical Details]]

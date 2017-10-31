@@ -33,4 +33,3 @@ How do we ensure communication?
 
 Required status updates?
 
-[[Category:GSoC]]

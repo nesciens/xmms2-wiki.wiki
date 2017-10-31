@@ -7,6 +7,5 @@ Enables XMMS2 to read m3u playlists.
 * [[Component:Playlist | Playlist]]
 * [http://en.wikipedia.org/wiki/M3u m3u]
 
-[[Category:Playlist Plugins]]
-[[Category:Components]]
-[[Category:XMMS2 Technical Details]]
+
+

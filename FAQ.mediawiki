@@ -189,4 +189,3 @@ The seperator between different sockets here is ';'.
 # Check the volume setting on the output plugin using ''xmms2 volume_list''.
 # Are you using an appropriate output plugin? (Diskwrite and Null will not output anything audible!)
 
-[[Category: Questions and answers]]

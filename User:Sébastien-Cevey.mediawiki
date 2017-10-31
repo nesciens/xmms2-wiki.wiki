@@ -6,4 +6,3 @@ Wrote a [http://bytes.inso.cc/wp/2005/07/11/better-music-player-manifesto/ Manif
 
 Worked on [[SoC:Collections|'''Collections''' for Google Summer of Code 2006]], and is therefore responsible for any inconvenience or happiness collections might cause.
 
-[[Category: People]]

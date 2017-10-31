@@ -5,4 +5,3 @@ Symbian: http://bemused.sourceforge.net/
 
 Update: I'm now working on this (currently I call it XMMuSed2)  -- Markus Vuori <markus at vuoret dt net>
 
-[[Category: Developer ideas]]

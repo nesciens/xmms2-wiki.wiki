@@ -2,4 +2,3 @@ Generally I make sure xmms2 runs on FreeBSD. Though I also develop turbox2, and 
 
 I can be reached at alex at foxybanana.com
 
-[[Category:People]]

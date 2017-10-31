@@ -13,4 +13,3 @@
 
 [[Summer_of_Code_2007/Mentor_Application|Our application]]
 
-[[Category:GSoC]]

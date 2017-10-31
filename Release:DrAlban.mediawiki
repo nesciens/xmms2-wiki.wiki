@@ -76,4 +76,3 @@ If you for some reason don't want the phone home feature you can disable it by r
 Lot of new developers has joined up with XMMS2 team during this period.
 Thanks for all support and help.
 
-[[Category:Releases]]

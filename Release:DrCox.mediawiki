@@ -100,4 +100,3 @@ No big changes for the API in this release. Some additions were made.
 * {{Bug|622}} -  Add transaction support to medialib.
 * {{Bug|627}} -  Report errors with xmms_log_error in wave plugin.
 
-[[Category:Releases]]

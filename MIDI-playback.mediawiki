@@ -58,5 +58,4 @@ By using this structure, adding a new MIDI file format can be achieved by writin
 
 To add support for a new synthesiser engine, a plugin can be written which takes audio/rawmidi and produces audio/pcm.  The synth plugin does not need to be aware of any MIDI file formats, as the existing plugins read MIDI files and supply the data in audio/rawmidi format.  A synth plugin also does not need to support the audio/miditracks format, as the midsquash plugin will automatically step in and combine all the tracks into a single audio/rawmidi stream.
 
-[[Category:Howto]]
-[[Category:XMMS2 Technical Details]]
+

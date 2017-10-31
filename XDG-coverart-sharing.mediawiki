@@ -48,4 +48,3 @@ I think it would be better to fetch and cache the coverart on the server, not in
 == References ==
 * [http://standards.freedesktop.org/basedir-spec/0.6/ XDG Base Directory Specification]
 
-[[Category:Developer ideas]]

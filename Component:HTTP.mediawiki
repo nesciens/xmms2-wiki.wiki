@@ -10,6 +10,5 @@ Enables XMMS2 to play files over the HTTP protocol.
 * [[Component:Transport | Transport]]
 
 
-[[Category:Transport Plugins]]
-[[Category:Components]]
-[[Category:XMMS2 Technical Details]]
+
+

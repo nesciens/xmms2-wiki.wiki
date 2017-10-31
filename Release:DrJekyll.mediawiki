@@ -481,4 +481,3 @@ None that we can think of.
 * <mantis>1408</mantis>
 ** <git norepo=1 repo='xmms2-devel.git'>67772785603531ef2bf7befbbb695a0e7ac81cd1</git>
 
-[[Category:Releases]]

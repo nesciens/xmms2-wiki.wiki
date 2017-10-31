@@ -24,4 +24,3 @@ The XMMS2 team is committed to producing a better music player, while diligently
 == Footnotes ==	 
 # Slight exaggeration, of course.
 
-[[Category: General]]

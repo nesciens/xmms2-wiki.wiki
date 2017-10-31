@@ -56,4 +56,3 @@ For changes in the available commands, see src/ipc.xml.
 
 === Bug fixes ===
 
-[[Category:Releases]]

@@ -46,4 +46,3 @@ Good for using in hotkeys(specially if you have a multimedia keyboard ;) )
 
 {{Contrib| title=xmms2find & xmms2-new_files | author=basic ormolu | description=Taken (back) from a script I found on mpd's wiki, xmms2find lets you search your playlist. xmms2-new_files shows you files you've added to the mlib in the past week so you can add them to your playlist. | moreinfo=| files=* [http://endymion.beevomit.org/xmms2find.py xmms2find.py] [http://endymion.beevomit.org/xmms2-new_files.py xmms2-new_files.py]}}
 
-[[Category:Users]]

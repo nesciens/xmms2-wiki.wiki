@@ -48,4 +48,3 @@ http://h.vdust.net/~vdust/xformtest/xformtoken.py (vdust)
 
 Both suffer from the problems mentioned in Solution Proposal A.
 
-[[Category: Developer ideas]]

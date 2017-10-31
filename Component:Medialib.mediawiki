@@ -47,5 +47,4 @@ when we rehash we set the entries we want to rehash resolved flag to 0 and wake 
 ==External Links==
 * [http://en.wikipedia.org/wiki/Comparison_of_media_players Comparison of media players]
 
-[[Category:Components]]
-[[Category:XMMS2 Technical Details]]
+

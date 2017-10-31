@@ -73,5 +73,4 @@ These are the trees found at http://git.xmms2.org
 * [[Versioning]]
 * [[Release Checklist]]
 
-[[Category:Code and bugs]]
-[[Category:Policies and guidelines]]
+

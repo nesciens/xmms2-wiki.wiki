@@ -6,6 +6,5 @@ Enables XMMS2 to read HTML pages as playlists.
 ===See also:===
 * [[Component:Playlist | Playlist]]
 
-[[Category:Playlist Plugins]]
-[[Category:Components]]
-[[Category:XMMS2 Technical Details]]
+
+

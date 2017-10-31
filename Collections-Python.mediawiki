@@ -236,4 +236,3 @@ Also it is important that it is easy to change the attributes. A GUI would proba
 
 Other ideas welcome!
 
-[[Category:Developer ideas]]

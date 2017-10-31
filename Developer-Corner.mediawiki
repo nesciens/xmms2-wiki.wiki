@@ -51,4 +51,3 @@ Policies and guidelines about processes and services related to the project as w
 * [[Developer Ideas]]
 * [[XMMS2:Wikitodo|Wiki TODO list]]
 
-[[Category: Developer info]]

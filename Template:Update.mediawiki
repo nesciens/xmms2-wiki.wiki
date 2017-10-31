@@ -6,7 +6,7 @@
 Please update the article to reflect recent events, and remove this template when finished. The
 [[Talk:{{PAGENAME}}|talk page]] contains details about what needs updating.
 | [[Image:Nuvola apps important.png| ]]
-|}<includeonly>{{{category|[[Category:Articles in need of updating]]}}}</includeonly><noinclude>
+|}<includeonly>{{{category|}}}</includeonly><noinclude>
 
 == Usage ==
 This template can be used to mark articles or sections with old or out-of-date information. Add details on what needs update on the talkpage.
@@ -18,5 +18,5 @@ This template will add articles to [[:Category:Articles in need of updating]].
 *[[Template:Update after]] is an alternative for individual statements that will be out-of-date at a specifiable future date. It is a more recent and preferred alternative to [[Wikipedia:As of]].  It also adds articles to [[:Category:Articles in need of updating]].
 
 
-[[Category:XMMS2 maintenance templates|{{PAGENAME}}]]
+
 </noinclude>

@@ -9,4 +9,3 @@ Uses FluidSynth to process MIDI data into digital audio.  This component relies 
 =Links=
 http://www.fluidsynth.org/
 
-[[Category:Components]]

@@ -45,5 +45,4 @@ Please note that multiple items should be on the same line. The following is una
 * The channel is muted (+m) - participants will be automatically voiced (+v) when joining the channel, but may be devoiced (-v) or banned if they are disruptive.
 * Stay on topic! There are many tangential issues which crop up, but ultimately waste time. Keep in mind the participants are ''donating'' their time despite real life responsibilities and varying timezones.
 
-[[Category:Policies and guidelines]]
-[[Category:IRC Meeting]]
+

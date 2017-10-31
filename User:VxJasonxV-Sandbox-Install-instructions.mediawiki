@@ -103,4 +103,3 @@ The --destdir option provides a way to prepend a path to ''all'' install paths f
 * [[Download XMMS2]]
 * [[Using the application]]
 
-[[Category: General]]

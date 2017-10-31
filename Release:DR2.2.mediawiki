@@ -33,4 +33,3 @@ Now have a nice day!
 * Tobias Rundstrom:
 ** Added check so that we don't try to compile with a new version of
 
-[[Category:Releases]]

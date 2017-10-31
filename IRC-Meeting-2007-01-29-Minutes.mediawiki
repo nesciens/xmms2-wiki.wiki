@@ -66,4 +66,3 @@
 == Full Transcript ==
 A full transcript is available off-site [http://dan.chokola.com/files/xmms2-meeting/2007-01-29/transcript.txt here].
 
-[[Category:IRC Meeting]]

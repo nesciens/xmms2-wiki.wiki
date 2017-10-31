@@ -51,4 +51,3 @@
 == Full Transcript ==
 A full transcript is available off-site [http://exodus.xmms.se/~puzzles/xmms2-meeting/2008-04-05/transcript.txt here].
 
-[[Category:IRC Meeting]]

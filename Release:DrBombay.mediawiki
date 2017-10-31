@@ -20,4 +20,3 @@ Also glib at least version 2.6 is required and enforced.
 
 XMMS2 now ships with a new intro clip!
 
-[[Category:Releases]]

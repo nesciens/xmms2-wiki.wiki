@@ -4,4 +4,3 @@ I '''love''' Ruby and I ''hate'' Python, so you'll see me working on the Ruby bi
 
 You can find my website at <strike>[http://dan.chokola.com dan.chokola.com]</strike> (big surprise!) with all sorts of cool stuff on it.
 
-[[Category:People]]

@@ -13,5 +13,4 @@ If things don't go smoothly, check these out:
 == See Also ==
 * [[General information]]
 
-[[Category:General]]
-[[Category:Users]]
+

@@ -64,4 +64,3 @@ When loading a song in one of the decks you expect a modern DJ application to sh
 Further more this could be optimised for radio by having a custom jack/xmms2d client manage other inputs for incoming VOIP, external sources such as vinyl, cd players, tape players, and be intergrated with a usb mixing board for hands on control. This could become a complete solution for radio built with ruby/xmms2/EFL's edje and jack.
 
 
-[[Category: Developer ideas]]

@@ -35,4 +35,3 @@ The criteria could be something like (this is just an example!):
 Other ideas:
 * How about mailing patches more or less in the same way? Maybe pulled directly from mantis? [[User:TobiasRundström|tru]]
 
-[[Category:Developer ideas]]

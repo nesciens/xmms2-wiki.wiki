@@ -9,4 +9,3 @@ Icecast is a GPL streaming media server project that currently streams in MP3 fo
 = Links =
 * http://icecast.org
 
-[[Category:Components]]

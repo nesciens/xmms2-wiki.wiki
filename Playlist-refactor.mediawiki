@@ -27,4 +27,3 @@ possible api:
 * [[Collections]]
 {{Playlist Collections Discussion}}
 
-[[Category:Developer ideas]]

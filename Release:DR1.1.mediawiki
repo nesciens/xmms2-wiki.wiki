@@ -83,4 +83,3 @@ Since DR1 we have fixed over 20 bugs. Here is some of the outstanding issues we 
 **    Change logfile name patch.
 
 
-[[Category:Releases]]

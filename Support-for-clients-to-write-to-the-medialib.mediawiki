@@ -33,4 +33,3 @@ Btw, there are not many nodes, so we could proabaly just ditch the hashtable int
 == See Also ==
 * [[Generic properties policy]]
 
-[[Category:Developer ideas]]

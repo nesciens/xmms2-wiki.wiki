@@ -79,4 +79,3 @@ Opera 9 support is in tree. It's not 100%, and probably won't ever be. Opera is 
 * [http://bugs.xmms2.org/ TurboX2's Mantis page] TurboX2's Mantis page to be used during the testing phase of the Summer of Code.
 * [http://people.xmms2.org/~alex/lazy/test.html Lazy Loading widget example] - This is an example of my lazy loading widget in action.
 
-[[Category:Summer of Code 2006]]

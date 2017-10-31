@@ -101,4 +101,3 @@ As mentioned above, some methodcalls return data in resultsets. You can (after t
 
 The functions for value extractions are described in the ''ResultValueRetrieval'' section of the [http://doxygen.xmms2.org/ XMMS2 doxygen documentation]
 
-[[Category:XMMS2 Technical Details]]

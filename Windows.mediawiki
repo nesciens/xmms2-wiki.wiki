@@ -17,4 +17,3 @@ XMMS2 actually works very well on Windows now. The only quirks are the need for 
 * [[Windows/Mingw]]
 * <mantis>116</mantis>
 
-[[Category:Platforms]]

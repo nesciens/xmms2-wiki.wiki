@@ -8,4 +8,3 @@ On NetBSD 4, xmms2 segfaults in the exit() call (somewhere in the i18n/citrus pa
 
 Finally, users wanting to use snapshots should know that if they run into a number of .data and .paxheader files when untarring the snapshot that they should install bsdtar from pkgsrc. NetBSD's pax implementation does not seem to handle the extended attributes packed in by git-tar-tree. 
 
-[[Category:Platforms]]

@@ -3,5 +3,4 @@ UNIX sockets may be used by clients to talk to the daemon if they're all running
 ===See also:===
 * [[Design of XMMS2]]
 
-[[Category:Components]]
-[[Category:XMMS2 Technical Details]]
+

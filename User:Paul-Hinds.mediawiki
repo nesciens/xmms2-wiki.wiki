@@ -4,4 +4,3 @@ Homepages at http://antinstaller.sourceforge.net/ and http://crystal-xmms.source
 
 Develops the Crystalxmms xmms client and the AntInstaller Java installation tool.
 
-[[Category: People]]

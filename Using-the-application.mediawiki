@@ -102,4 +102,3 @@ Example of enabling replaygain. When enabled, adjusts volume to normalized level
   xmms2 server config replaygain.enabled 1
   xmms2 play
 
-[[Category: Users]]

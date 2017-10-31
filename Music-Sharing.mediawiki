@@ -17,4 +17,3 @@ And also design the system such that the modules will intergrate smoothly.
 == See Also ==
 * [[SoC:DAAP|DAAP Summer of Code 2006 Project]]
 
-[[Category: Developer ideas]]

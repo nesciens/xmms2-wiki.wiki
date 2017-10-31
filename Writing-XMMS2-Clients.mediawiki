@@ -53,4 +53,3 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "S
 * [[Generic properties policy]]
 * [http://doxygen.xmms2.org/ Doxygen documentation]
 
-[[Category:XMMS2 Technical Details]]

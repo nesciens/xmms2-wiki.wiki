@@ -6,6 +6,5 @@ Enables XMMS2 to output to wav-files on disk instead of a soundcard.
 ===See also:===
 * [[Component:Output | Output]]
 
-[[Category:Output Plugins]]
-[[Category:Components]]
-[[Category:XMMS2 Technical Details]]
+
+

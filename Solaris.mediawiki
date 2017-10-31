@@ -4,4 +4,3 @@ Xmms2 compiles and runs on Solaris, given that the needed libraries are installe
 
 Solaris also seems to support OSS4. To use OSS4 output you need to install SUNWaudh
 
-[[Category:Platforms]]

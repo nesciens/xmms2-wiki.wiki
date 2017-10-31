@@ -109,4 +109,3 @@ Vim users put this in your .gvimrc:
 * Names of macros defining constants and labels in enums should be capitalized. [http://lxr.linux.no/source/Documentation/CodingStyle#L344]
 * Macro names should be capitalised.
 
-[[Category:Code and bugs]]

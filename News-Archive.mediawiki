@@ -124,4 +124,3 @@ Other alterations include categorisation of most pages, and a re-organisation of
 
 The news templates are simply adapted from the [http://beepmp.sf.net Beep Media Player] news page.}}
 
-[[Category:General]]

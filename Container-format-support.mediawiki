@@ -16,4 +16,3 @@ There is currently a plugin for XMMS which allows you to play a single media-fil
 * [[Transforms]]
 * <mantis>985</mantis>
 
-[[Category:Developer ideas]]

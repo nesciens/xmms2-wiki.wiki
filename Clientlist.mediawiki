@@ -136,6 +136,5 @@ The following clients aren't worked on anymore, and might not work out of the bo
 {{ClientTableEntry|XMMbaSh2     | console | bash | in development | A single line bash client, enables all features of current XMMS2 CLI client}}
 |}
 
-[[Category: General]]
-[[Category: Users]]
-[[Category: Clients]]
+
+

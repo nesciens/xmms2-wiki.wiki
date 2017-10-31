@@ -4,4 +4,3 @@ Since XMMS2 is designed to be as portable as possible, it should be able to run 
 
 {{Gee-whiz}}
 
-[[Category: Developer ideas]]

@@ -61,4 +61,3 @@ required - Linus, you can just post the reports to the mailing list)
 * [[About|About XMMS2]]
 * [[FAQ|Frequently Asked Questions]]
 
-[[Category: Questions and answers]]

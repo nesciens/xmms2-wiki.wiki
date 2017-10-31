@@ -9,6 +9,5 @@ This plugin allows for output via the [http://jackit.sf.net JACK Audio Connectio
 ===See also:===
 * [[Component:Output | Output]]
 
-[[Category:Output Plugins]]
-[[Category:Components]]
-[[Category:XMMS2 Technical Details]]
+
+

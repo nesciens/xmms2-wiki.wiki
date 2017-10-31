@@ -136,4 +136,3 @@ The only change that affects plugin authors is the split of name and version in 
 * {{Bug|716}} - Utilize the ANALYZE table to speed up medialib.
 * {{Bug|684}} - Rename Log.value to Log.percent
 
-[[Category:Releases]]

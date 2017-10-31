@@ -11,4 +11,3 @@ Misc. clients/scripts:
 
 There's probably more information at my website, http://code-monkey.de
 
-[[Category: People]]

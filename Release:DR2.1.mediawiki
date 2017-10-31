@@ -40,4 +40,3 @@ Now have a nice day!
 ** Better errorhandling when we can't initialize the outputplugin. {{Bug|296}}
 
 
-[[Category:Releases]]

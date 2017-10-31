@@ -6,4 +6,3 @@ Could also be used to control other midi-devices when playback starts/stops and 
 
 bla bla bla
 
-[[Category: Developer ideas]]

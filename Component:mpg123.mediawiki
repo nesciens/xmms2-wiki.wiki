@@ -9,4 +9,3 @@ Uses libmpg123 to decode. This component also reads id3v1 tags at the end of mp3
 =Links=
 http://www.mpg123.org/
 
-[[Category:Components]]

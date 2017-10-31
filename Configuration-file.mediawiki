@@ -12,4 +12,3 @@ If there is a need to change the configuration file format later on, these shoul
 * <mantis>435</mantis> (In particular, puzzles' note: "A better idea might be to just move an old version config to a backup file and provide a separate tool to convert between versions.")
 * One way to implement the above is to have the daemon simply rename the current configuration file (to ''$FILENAME.bak'') and use a default configuration, which then gets written to the right place. If the version change is simply a change in the XML schema used, an XSLT stylesheet can be provided that can transform an old format config file into a new format config file. (The advantage to this is that we don't need to maintain code in the daemon that simply deals with legacy data) If the version change means that some other format is used to store the configuration data (YAML, ini-style... GConf??), then some other solution can be used.
 
-[[Category:Developer ideas]]

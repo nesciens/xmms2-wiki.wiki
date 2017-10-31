@@ -63,4 +63,3 @@ Now just set output.plugin to ices (using ''xmms2 config output.plugin = ices'')
 
 (Or on xmms2 0.8: ''xmms2 server config output.plugin = ices'')
 
-[[Category:Howto]]

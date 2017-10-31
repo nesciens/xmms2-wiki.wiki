@@ -16,4 +16,3 @@ General information, for users and developers alike. ''See also: [[Getting Start
 * [http://www.frappr.com/xmms2 XMMS2 on Frappr]
 * [http://www.last.fm/group/xmms2 XMMS2 on Last.fm]
 
-[[Category: General]]

@@ -176,4 +176,3 @@ It could also allow bypassing the conversion we do to day, by getting data direc
 
 Examples of ruby bindings [http://people.xmms2.org/~nano/ruby.xsl ruby.xsl], [http://people.xmms2.org/~tilman/libxmmsclient.xml libxmmsclient.xml] gives the following [http://people.xmms2.org/~nano/test.out output].
 
-[[Category:Developer ideas]]

@@ -44,4 +44,3 @@ There are various ways query evaluation may be optimised, with the medialib. Cer
 * [http://en.wikipedia.org/wiki/Comparison_of_media_players Comparison of media players] (Wikipedia)
 * [http://wiki.musicbrainz.org/wiki.pl?PicardTagger Picard Tagger]
 
-[[Category:XMMS2 Technical Details]]

@@ -98,5 +98,4 @@ XMMS2 can play Audio CDs via the cdda decoder plugin.
 ; Add support for audioscrobbler's feature "Recommendation" - appends songs that are similar to the one playing at the moment:
 This can be implemented client-side. See [[Client:XMMS2-Scrobbler | XMMS2-Scrobbler]] or the Last.FM view in [[Client:Esperanza | Esperanza]]
 
-[[Category:Users]]
-[[Category:General]]
+

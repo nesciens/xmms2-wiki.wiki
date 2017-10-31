@@ -16,4 +16,3 @@ Maybe there should be a way to rate the songs so that one could specify to give 
 == See Also ==
 * [[Collections]]
 
-[[Category: Developer ideas]]

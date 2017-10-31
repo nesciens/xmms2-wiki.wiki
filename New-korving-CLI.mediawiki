@@ -468,4 +468,3 @@ Negations (using ^) could be fun in this sense, too:
  %?(%{^<property>})(<false case>)
 and could potentially eliminate the need for nesting.
 
-[[Category:Developer ideas]]

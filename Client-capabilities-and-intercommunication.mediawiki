@@ -41,4 +41,3 @@ I don't agree, however, that clients should spawn other helper clients themselve
 
 --[[User:Puzzles|Puzzles]] 18:05, 09 Jan 2007 (EST)
 
-[[Category:Developer ideas]]

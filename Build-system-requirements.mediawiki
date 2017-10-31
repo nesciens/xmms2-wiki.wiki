@@ -22,5 +22,4 @@ This page is supposed to list what we want from a build system. It is here to av
 
 <!-- possible TODO: put in a table showing which build systems match which requirements -->
 
-[[Category:Developer ideas]]
-[[Category:Policies and guidelines]]
+

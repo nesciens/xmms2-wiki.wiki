@@ -545,4 +545,3 @@ config callbacks have changed to xmmsv. But instead use first argument for getti
 * <mantis>2018</mantis>
 ** <git norepo=1 repo='xmms2-devel.git'>ec694665a4d70815e0aa7078ca65df1c9405f44a</git>
 
-[[Category:Releases]]

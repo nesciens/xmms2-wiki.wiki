@@ -58,4 +58,3 @@
 * [[Versioning]]
 * [http://bugs.xmms2.org/view.php?id=520 Long Term Wishlist]
 
-[[Category:General]]

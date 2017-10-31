@@ -3,7 +3,7 @@ This is a list of things that should be done or checked before, and when doing a
 == Pre-release ==
 * Prepare a bottle of wine. To be opened AFTER the release is done :)
 * Create release page titled Release:<releasename>
-** Categorise under [[:Category:Releases]] (<nowiki>[[Category:Releases]]</nowiki>)
+** Categorise under [[:Category:Releases]] (<nowiki></nowiki>)
 * Make sure API-versions are increased if needed.
 * Make sure so-versions are increased if needed.
 * Sleep. Make sure you are not tired when doing release, to minimize risks of mistakes.
@@ -27,4 +27,3 @@ Other things which currently would not really be possible:
 * no release critical bugs? - criteria?
 * pass build and runtime tests?
 
-[[Category:Policies and guidelines]]

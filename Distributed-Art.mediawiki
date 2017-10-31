@@ -32,4 +32,3 @@ the transmit client could actually be the following pseudo code:
 
 easy as pie!
 
-[[Category:Developer ideas]]

@@ -73,4 +73,3 @@ The automatic generation of Preambles is to assure consistent wording of introdu
 
 === Implementation ===
 
-[[Category:Developer ideas]]

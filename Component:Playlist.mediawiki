@@ -32,5 +32,4 @@ The medialib entries have an id. You can ask for mediainfo with the medialib id 
 ==See also==
 * [[Design of XMMS2]]
 
-[[Category:Components]]
-[[Category:XMMS2 Technical Details]]
+

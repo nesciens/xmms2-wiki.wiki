@@ -8,4 +8,3 @@ Reads type-0 (single track) and type-1 (multiple track) standard MIDI files.  Al
 
 This component outputs raw MIDI data and relies on another component like fluidsynth to perform the actual musical synthesis.
 
-[[Category:Components]]

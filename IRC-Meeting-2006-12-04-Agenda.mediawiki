@@ -5,4 +5,3 @@
 * DrI and DrJekyll release cycles
 ** update [[Roadmap]]
 
-[[Category:IRC Meeting]]

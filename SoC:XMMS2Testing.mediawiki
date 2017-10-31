@@ -40,4 +40,3 @@ Status Page with component Test Results
 =External link=
 http://hasseeb.googlepages.com/
 
-[[Category:Summer of Code 2006]]

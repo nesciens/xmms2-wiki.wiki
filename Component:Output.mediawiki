@@ -5,6 +5,5 @@ The real output is done via a selected output plugin.
 ===See also:===
 * [[Design of XMMS2]]
 
-[[Category:Output Plugins]]
-[[Category:Components]]
-[[Category:XMMS2 Technical Details]]
+
+

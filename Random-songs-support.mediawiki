@@ -9,4 +9,3 @@ This should be an option to automatically play random songs from the medialib. T
 
 The SQL statement for choosing the "random" song should be configurable.
 
-[[Category:Developer ideas]]

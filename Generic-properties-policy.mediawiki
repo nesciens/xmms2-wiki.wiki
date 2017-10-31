@@ -59,4 +59,3 @@ See Talk page for a discussion about some issues with the override source.
 == See Also ==
 * [[Support for clients to write to the medialib]]
 
-[[Category:XMMS2 Technical Details]]

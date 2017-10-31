@@ -27,4 +27,3 @@ XMMS2 core and clients must support following for succesful working of special f
 
 * Any information (song length, title, etc.) may be unknown or it may change during decoding. Core must support a way to signal such changes and update information.
 
-[[Category:Developer ideas]]

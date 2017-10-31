@@ -13,4 +13,3 @@
 * [[Talk:Versioning#Dr_I...|DrI name]]
 ** <mantis>1230</mantis>
 
-[[Category:IRC Meeting]]

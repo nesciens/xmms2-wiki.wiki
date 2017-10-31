@@ -258,4 +258,3 @@ Upgrading should be smooth.
 ** <git norepo=1 repo='xmms2-devel.git'>2209eba085d50a8edf1baf162df84f3e031e06d3</git>
 
 
-[[Category:Releases]]

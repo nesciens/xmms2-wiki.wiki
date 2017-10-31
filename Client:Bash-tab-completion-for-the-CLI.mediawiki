@@ -320,4 +320,3 @@ have xmms2 && complete -F _xmms2 -o nospace xmms2
 </pre>
 
 
-[[Category:Developer ideas]]

@@ -82,4 +82,3 @@ should be changed to:
 
  xmms_xform_metadata_set_str (xform, XMMS_MEDIALIB_ENTRY_PROPERTY_ARTIST, mediainfo->artist);
 
-[[Category:Developer ideas]]
