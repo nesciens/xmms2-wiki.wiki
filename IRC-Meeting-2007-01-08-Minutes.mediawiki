@@ -27,7 +27,7 @@
 
 == Topics ==
 === Waf progress ===
-;Action:None
+==== Action:None ====
  <eleusis>	TOPIC: Waf progress
  <eleusis>	dangertools: you mentioned that you were blocked on waf?
  <dangertools>	yeah, rafl was/is working on javabindings+waf
@@ -58,7 +58,7 @@
  plugin developers
 
 === Request for pull mailbot ===
-;Action:Anders to improve http://git.xmms.se/merge
+==== Action:Anders to improve http://git.xmms.se/merge ====
  <eleusis>	TOPIC: Request for pull mailbot
  <eleusis>	has anyone done anything on this, since the last time it was discussed? :)
  <puzzles>	my code got trashed on the Great Harddrive Crash of '06, does that count?
@@ -116,7 +116,7 @@
  <anders_>	I will improve git.x.s/merge, which will share code with mailbot.
 
 === XMMS2Forge ===
-;Action:Sham to investigate further
+==== Action:Sham to investigate further ====
  <eleusis>	TOPIC: XMMS2Forge
  <theefer>	anders_: you should create tools or at least bash functions to do
  the work on multiple trees
@@ -137,7 +137,7 @@
  place before there is.
 
 === Clients development progress ===
-;Action:None
+==== Action:None ====
  <eleusis>	TOPIC: clients development progress
  <eleusis>	Eclipser: mind telling us about what you've been doing on your client(s)?
  <Eclipser>	then there's the yet unnamed cover manager
@@ -177,7 +177,7 @@
  integration.
 
 === Windows port ===
-;Action:None
+==== Action:None ====
  <eleusis>	TOPIC: Windows port
  <eleusis>	nano-: want to tell us more about this?
  <nano->	Yes, it's done. Now we can forget it. ;)
@@ -188,7 +188,7 @@
  Thus it's much more accessible to future development.
 
 === Neuros OSD ===
-;Action:None
+==== Action:None ====
  <eleusis>	TOPIC: Neuros OSD
  <anders_>	eleusis: My OSD now allows listing the playlist and shows currently
  playing song on my tv. :)
@@ -198,7 +198,7 @@
  <anders_>	DraX: The nano-x mainloop used is crappy.
 
 === Collections client bindings ===
-;Action:Provide better documentation for Collections-related client bindings
+==== Action:Provide better documentation for Collections-related client bindings ====
  <eleusis>	TOPIC: Collections client bindings
  <eleusis>	anders_, DraX: how is that progressing with python?
  <anders_>	eleusis: done
@@ -219,12 +219,12 @@
  <eleusis>	since rafl still isn't here, i guess we'll skip over the perl bindings..
 
 === Graphics design contest ===
-;Action:None
+==== Action:None ====
  <eleusis>	TOPIC: Graphics design contest
  <anders_>	As for google $$$, they might actually be on their way. But don't hold your breath.
 
 === IRC Cloaks ===
-;Action:Sham to request developer cloak for ''dangertools''
+==== Action:Sham to request developer cloak for ''dangertools'' ====
 
 == Full Transcript ==
 A full transcript of this meeting is available at http://xmms2.xmms.se/~eleusis/xmms2-meeting/xmms2-meeting-2007-01-08.log.

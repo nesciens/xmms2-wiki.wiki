@@ -105,10 +105,10 @@ Starts playback.
 
 If pattern is given, do the same that "xmms2 jump <pattern> && xmms2 play" would do (ie, don't play if pattern doesn't work).
 
-: I'd rather do this kind of function using aliases, if possible (so you could also have addplay, etc).
-: --[[User:Theefer|Theefer]] 08:44, 20 August 2007 (CEST)
-:: Or alternatively, replace the jump command with the play command. But that makes it impossible to jump without playing, which could be annoying. Worth trying still.
-:: --[[User:Theefer|Theefer]] 04:24, 21 August 2007 (CEST)
+I'd rather do this kind of function using aliases, if possible (so you could also have addplay, etc).
+--[[User:Theefer|Theefer]] 08:44, 20 August 2007 (CEST)
+Or alternatively, replace the jump command with the play command. But that makes it impossible to jump without playing, which could be annoying. Worth trying still.
+--[[User:Theefer|Theefer]] 04:24, 21 August 2007 (CEST)
 
 ==== pause ====
 
@@ -437,12 +437,12 @@ described
 
 The old cli takes some string like "${artist} - ${title}" which assumes that artist and title mediainfo are available. When they are not, the string looks wrong. This also doesn't scale well when additional mediainfo is available, such as the channel in a stream. A new format string specification needs to be drawn up to implement some sort of conditional constructs to allow scalable handling of media.
 
-;Basic conditional structure:
+Basic conditional structure:
  %?(<condition>)(<true case>)(<false case>)
 
 The conditional structure takes a simplified condition, which is simply checked to not be an empty string. If the contents of the condition block are not an empty string, the true case is evaluated, otherwise, the false case. Conditional structures should be nestable.
 
-;Mediainfo access:
+Mediainfo access:
  %{<property>}
 
 The mediainfo access structure is simply replaced with a string representation of the property which it represents, or an empty string if the property does not exist.

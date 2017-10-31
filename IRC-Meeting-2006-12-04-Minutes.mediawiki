@@ -47,20 +47,23 @@
 
 == Topics ==
 === Waf Implementation and Merge ===
-;Action: merge to xmms2-devel
-;Notes:
+==== Action ====
+merge to xmms2-devel
+==== Notes ====
 * outstanding issues with waf team
 * outstanding features like manpages
 
 === Collections Merge ===
-;Action:
+==== Action ====
 * merge to xmms2-devel
 * inform via mailing list
-;Notes: already merged into xmms2-anders
+==== Notes ====
+already merged into xmms2-anders
 
 === DrI and DrJekyll Release Cycles ===
-;Action: none
-;Notes:
+==== Action ====
+none
+==== Notes ====
 * DrI will contain DrHouse pre-collections
 * DrJekyll will contain collections
 * DrI will only be released if DrHouse has enough significant bugfixes

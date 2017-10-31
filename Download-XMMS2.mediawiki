@@ -2,7 +2,7 @@
 
 == Linux ==
 
-; Debian
+==== Debian ====
 
  apt-get install xmms2
 
@@ -10,11 +10,11 @@ The official XMMS2 Debian packages maintained by [[User:rafl|Florian Ragwitz]]. 
 
  apt-cache search xmms2
 
-; Ubuntu - Hardy Heron and following
+==== Ubuntu - Hardy Heron and following ====
 
  apt-get install xmms2
 
-; Fedora
+==== Fedora ====
 
  yum install xmms2
 
@@ -27,26 +27,26 @@ You may wish to enable rpmfusion, as it provides these addon packages which cann
 * xmms2-mms - Plugin for mms audio streams
 * xmms2-mp4 - Plugin for mp4 audio 
 
-; ALT Linux Sisyphus
+==== ALT Linux Sisyphus ====
 
 Binary packages of XMMS2, as well as [[Client:gxmms2 | gxmms2]] and [[Client:nyello | nyello]] are available from repository. To install, respectively:
  apt-get install xmms2
  apt-get install gxmms2
  apt-get install nyello
 
-; CRUX
+==== CRUX ====
 Rugek has a port repository with Xmms2 here: http://rugek.dirtyhack.net/crux-ports/rugek.httpup
 
-; Frugalware Linux
+==== Frugalware Linux ====
 
 xmms2 and gxmms2 packages are available in the frugalware-current repository. To install :
  pacman-g2 -S xmms2
  pacman-g2 -S gxmms2
 
-; Arch Linux
+==== Arch Linux ====
 Xmms2 is available in the ''community'' repository; various clients could be [http://aur.archlinux.org/packages.php?K=xmms2 found] in AUR.
 
-; Gentoo Linux
+==== Gentoo Linux ====
 Lately ebuilds for XMMS2, [http://xmms2.org/wiki/Client:XMMS2-Scrobbler xmms2-scrobbler] and [http://xmms2.org/wiki/Client:LXMusic LXMmusic] were added to portage. To install:
  emerge xmms2
  emerge xmms2-scrobbler
@@ -76,7 +76,7 @@ Getting XMMS2 to build/run on Windows is mostly working, but not all features of
 
 == Mac OS X ==
 
-; MacPorts
+==== MacPorts ====
 xmms2 is included in [https://www.macports.org MacPorts]. To install:
  sudo port install xmms2
 
@@ -85,7 +85,7 @@ To see which optional features are available:
 
 If the MacPorts port of xmms2 is out of date or needs to be enhanced in some way, please [https://guide.macports.org/chunked/project.html file a ticket in the MacPorts issue tracker].
 
-; Build from source
+==== Build from source ====
 
 If you prefer, you can install xmms2's dependencies, and then download the xmms2 source and configure it manually:
  ./waf configure --prefix=/opt/xmms2 --conf-prefix=/opt/xmms2 --nocache
@@ -95,10 +95,10 @@ And then:
 
 == BSD ==
 
-; FreeBSD
+==== FreeBSD ====
 xmms2 is now included in the FreeBSD ports tree. It can be found in audio/xmms2.
 
-; NetBSD
+==== NetBSD ====
 A xmms2 pkgsrc package for NetBSD and other operating systems supported by pkgsrc is available at http://pkgsrc-wip.sourceforge.net/.
 
 == Source ==

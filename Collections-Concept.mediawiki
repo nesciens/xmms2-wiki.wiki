@@ -36,61 +36,61 @@ In conclusion, collections are a new step towards abstraction of the access and 
 
 ''See also: [[Talk:Collections Concept#Proposal for definitions of nomenclature, to avoid confusion|Proposal for definitions of nomenclature]]''
 
-; Media Library
-: The Media Library is the entity containing all the Media.
+==== Media Library ====
+The Media Library is the entity containing all the Media.
 
-; Media
-: A playable entity, usually a piece of music.  It is identified by a unique id and stores informations about the entry as properties: the URI of the file, plus some technical informations (bitrate, mime-type, duration, etc) and possibly song metadata (title, artist, genre, etc). In practice, files and streams are the most common types of media.
+==== Media ====
+A playable entity, usually a piece of music.  It is identified by a unique id and stores informations about the entry as properties: the URI of the file, plus some technical informations (bitrate, mime-type, duration, etc) and possibly song metadata (title, artist, genre, etc). In practice, files and streams are the most common types of media.
 
-; Property
-: A property is an information attached to a given entity.  In practice, both Media and Collections can have properties.
+==== Property ====
+A property is an information attached to a given entity.  In practice, both Media and Collections can have properties.
 
-; DAG ([http://en.wikipedia.org/wiki/Directed_acyclic_graph Directed Acyclic Graph])
-: In mathematics, a Directed Acyclic Graph is a set of nodes (or vertices) connected by directed edges, without any directed cycle.
+==== DAG ([http://en.wikipedia.org/wiki/Directed_acyclic_graph Directed Acyclic Graph]) ====
+In mathematics, a Directed Acyclic Graph is a set of nodes (or vertices) connected by directed edges, without any directed cycle.
 
-; Collection
-: A collection is a subset of the Media Library, i.e. a group of Media. It can be static or dynamic (e.g. if resulting for a query). It can be unordered (set) or ordered (list).
-:
-: Operators are used on collections to form new collections (e.g. filter by artist, intersection set operation, etc).  Consequently, a collection is a DAG whose nodes are operators ; each node of such a graph is in fact a collection itself.
-:
-: The largest possible collection is the Media Library itself, which contains all the Media.
+==== Collection ====
+A collection is a subset of the Media Library, i.e. a group of Media. It can be static or dynamic (e.g. if resulting for a query). It can be unordered (set) or ordered (list).
 
-; Namespace
-: Collections are organized in namespaces.  In other words, the space where collections live is partitioned in several non-overlapping areas, and each collection belongs to one and only one of these namespaces.
-:
-: The two namespaces expected at this point are "Collections" and "Playlists".  More might be added later on.
-:
-: Note that, from a collection in a given namespace, it is possible to reference another collection in a different namespace.
+Operators are used on collections to form new collections (e.g. filter by artist, intersection set operation, etc).  Consequently, a collection is a DAG whose nodes are operators ; each node of such a graph is in fact a collection itself.
+
+The largest possible collection is the Media Library itself, which contains all the Media.
+
+==== Namespace ====
+Collections are organized in namespaces.  In other words, the space where collections live is partitioned in several non-overlapping areas, and each collection belongs to one and only one of these namespaces.
+
+The two namespaces expected at this point are "Collections" and "Playlists".  More might be added later on.
+
+Note that, from a collection in a given namespace, it is possible to reference another collection in a different namespace.
 
 [[Image:Collection-namespaces.png|frame|center|Namespaces in the collection space]]
 
-; Mediaset
-: A media set is (surprise) a set of media, i.e. an unordered collection.
+==== Mediaset ====
+A media set is (surprise) a set of media, i.e. an unordered collection.
 
-; Medialist
-: A media list is (surprise-bis) a list of media, i.e. an ordered collection.
+==== Medialist ====
+A media list is (surprise-bis) a list of media, i.e. an ordered collection.
 
-; Operator
-: Operators are nodes in the collection DAG. They are used to combine and restrict collections.  Therefore, the result (output) of an operator is always a collection.  The input varies: some operators take no input (e.g. idlist), some take one collection as input (e.g. match, complement), some take two collections as input (e.g. union, intersection).
-:
-: There are different types of operators
-: 
-: Exemples of operators include:
+==== Operator ====
+Operators are nodes in the collection DAG. They are used to combine and restrict collections.  Therefore, the result (output) of an operator is always a collection.  The input varies: some operators take no input (e.g. idlist), some take one collection as input (e.g. match, complement), some take two collections as input (e.g. union, intersection).
+
+There are different types of operators
+
+Exemples of operators include:
 * set operators: union, intersection, complement
 * filtering operators: equals, match, larger, smaller
 * list operators: idlist, idqueue, Party Shuffle
 
-: Each operator outputs a specific type of collection. The first two types of operators (set and filtering) produce mediasets; the last type (list) produces medialists.
-: 
-: '''Note:''' it was said above that collections have properties. It would be more accurate to say that ''operators'' have properties. Read ---below for a discussion on collections vs. operators.
+Each operator outputs a specific type of collection. The first two types of operators (set and filtering) produce mediasets; the last type (list) produces medialists.
 
-; idlist
-: An idlist is an operator that stores a list of media ids. It takes no input and outputs the medialist corresponding to its list of ids.
+'''Note:''' it was said above that collections have properties. It would be more accurate to say that ''operators'' have properties. Read ---below for a discussion on collections vs. operators.
 
-; Playlist
-: The conventional definition of a playlist is a list of songs. Therefore, in our vocabulary, it is a medialist and hence an ordered collection.  For instance, a playlist can correspond to an idlist.
-:
-: Note that not ''all'' collections can be seen as playlists ; mediasets cannot, because there would be no way to determine the play order.
+==== idlist ====
+An idlist is an operator that stores a list of media ids. It takes no input and outputs the medialist corresponding to its list of ids.
+
+==== Playlist ====
+The conventional definition of a playlist is a list of songs. Therefore, in our vocabulary, it is a medialist and hence an ordered collection.  For instance, a playlist can correspond to an idlist.
+
+Note that not ''all'' collections can be seen as playlists ; mediasets cannot, because there would be no way to determine the play order.
 
 = The Concept of Collections =
 

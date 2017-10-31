@@ -39,14 +39,14 @@ Most of the actions defined in the table were eventually defined in the [http://
 Fast forward to November 2006 and Rafaël Carré from the VLC project decided to implement a DBUS control interface for VLC. He discovered MPRIS and decided to adapt it to his needs. Rafaël also decided to mail other media player projects to revive the spirit of MPRIS, and all hell broke loose across 10 different mailing lists. Then, Mirsal Ennaime tried to bring the project back from the grave, with Rafaël Carré and BMPx developers.
 
 == Current ==
-;Discussion
-:Discussion was proceeding on the [http://developers.videolan.org/lists.html vlc-devel] mailing list. (see specific thread linked [[#See_Also|below]]) Milosz has proposed to set up an mpris-devel mailing list hosted by BMPx.
-:A dedicated mpris at videolan.org mailing list is set up, it should be an as ''LOW'' traffic list as possible and used only to coordinate the work and when developpers disagree on a part of the spec. Otherwise, please use this wiki page.
+==== Discussion ====
+Discussion was proceeding on the [http://developers.videolan.org/lists.html vlc-devel] mailing list. (see specific thread linked [[#See_Also|below]]) Milosz has proposed to set up an mpris-devel mailing list hosted by BMPx.
+A dedicated mpris at videolan.org mailing list is set up, it should be an as ''LOW'' traffic list as possible and used only to coordinate the work and when developpers disagree on a part of the spec. Otherwise, please use this wiki page.
 
 == DBUS ==
-;Advantages
+==== Advantages ====
 * Widespread
-;Disadvantages
+==== Disadvantages ====
 * Doesn't work well over TCP? (e.g. compare with MPD's & XMMS2's support for tcp sockets)
 
 == Projects involved ==

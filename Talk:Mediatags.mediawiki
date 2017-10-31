@@ -60,10 +60,10 @@ It sounds like what you want depends on clients. And I'm not sure a tag ''field'
 
 ==Splitting Tags==
 For my own personal use I have a client that reads the URL of an item and creates tags from it. Specifically, it can take a string like ''Artist Artisson feat. Artisson Twins - Title McTitle (Swedish Fish Remix)'' and throw tags in the medialib:
-;artist: Artist Artisson
-;featuring: Artisson Twins
-;title: Title McTitle
-;mix: Swedish Fish Remix
+* artist: Artist Artisson
+* featuring: Artisson Twins
+* title: Title McTitle
+* mix: Swedish Fish Remix
 
 This does a lot for me. I can do an exact search for artist now (because with most tagging schemes, artist looks like ''Artist Artisson feat. Artisson Twins'') instead of ''Artist Artisson%''. I can easily snatch remixes, originals, or both without a similar hack like ''Title McTitle%''
 

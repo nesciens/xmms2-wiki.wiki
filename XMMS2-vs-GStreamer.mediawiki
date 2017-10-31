@@ -45,7 +45,7 @@ that I would like to have in our standard distribution.
 
 
 == Some irc discussions ==
-;<nowiki>Aug 09 14:38:12 WST</nowiki>
+<nowiki>Aug 09 14:38:12 WST</nowiki>
  <juhovh>	anyway, I don't like the gstreamer approach
  <eleusis>	juhovh: why not?22
  <eleusis>	it looks like an economically good concept

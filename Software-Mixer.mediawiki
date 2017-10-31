@@ -1,7 +1,7 @@
 ==Sofware Mixer==
 What should the software mixer do and how should it be implemented?
 
-; implementation
+==== implementation ====
 * xform
 ** can be inserted as an effect
 ** API is already there
@@ -11,10 +11,10 @@ What should the software mixer do and how should it be implemented?
 * internal
 ** can do more funky stuff than xforms
 ** can silently replace hardware volume using current volume API
-; format support
+==== format support ====
 * signed/unsigned 8-, 16-, and 32-bit
 * float/double
-; input range
+==== input range ====
 * 0-100%
 ** fits in well with hardware volume range
 ** imits us to maximum and minimum range of the hardware
@@ -25,9 +25,9 @@ What should the software mixer do and how should it be implemented?
 ** overlaps with hardware volume range
 ** allows phase inversion
 ** allows increasing volume of faint songs or normalization
-; channel support
+==== channel support ====
 * multiple channels should be supported separately
-; usage
+==== usage ====
 * always-on - user can just drop this in the chain and have software volume support all the time
 ** controlled using xforms API, or
 ** controlled using (new) softvol API

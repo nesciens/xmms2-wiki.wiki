@@ -1,18 +1,18 @@
 For the older version of this page, see [[Design of XMMS2/pre-DrEvil]].
 
 == Definitions ==
-;Stream
-:What is played by XMMS2. This can be a file (mp3, ogg vorbis, WAVE) or network stream (mp3 streaming over HTTP)
+==== Stream ====
+What is played by XMMS2. This can be a file (mp3, ogg vorbis, WAVE) or network stream (mp3 streaming over HTTP)
 
-;Medialib
-:A library containing metadata read from streams played by XMMS2. Clients may modify or add to this metadata.
+==== Medialib ====
+A library containing metadata read from streams played by XMMS2. Clients may modify or add to this metadata.
 
-;''xmms2d''
-:The XMMS2 daemon. Referred to interchangeably as 'server' and 'daemon' here.
+==== ''xmms2d'' ====
+The XMMS2 daemon. Referred to interchangeably as 'server' and 'daemon' here.
 
 == System Overview ==
 
-;Client-Server model
+==== Client-Server model ====
 The XMMS2 system is split into two main components: the server, and multiple clients. There are a few reasons for this architectural model:
 * It's the ultimate form of loose coupling between the part responsible for playing audio and the part controlling the former part. Therefore, users aren't restricted simply to modifying 'skins', they can interact with the player in various other ways.
 * There isn't a 1:1 mapping between the player and the controller interface - the user can run as many or as few interfaces as he chooses.
@@ -94,11 +94,11 @@ As explained above, the client library mainly provides an interface to clients a
 ==== Communication modes ====
 An XMMS2 client may communicate with the daemon in one of two modes:
 
-;Synchronously (sync)
-:The client requests a command, waits for the result, then continues processing. This mode suits some interactive clients, such as shell-type clients.
+==== Synchronously (sync) ====
+The client requests a command, waits for the result, then continues processing. This mode suits some interactive clients, such as shell-type clients.
 
-;Asynchronously (async)
-:The client requests one or more commands, sets notifiers for the results of those commands, then enters a mainloop where it makes sure to push data to, or read data from, the daemon when the IPC file descriptor is ready. As data comes in (in the form of results or signals), the client library executes the result notifiers previously set - these notifiers may do actions such as updating graphical widgets, and so on. This mode especially suits graphical clients, where the process can handle events from multiple sources at various times in an asynchronous manner.
+==== Asynchronously (async) ====
+The client requests one or more commands, sets notifiers for the results of those commands, then enters a mainloop where it makes sure to push data to, or read data from, the daemon when the IPC file descriptor is ready. As data comes in (in the form of results or signals), the client library executes the result notifiers previously set - these notifiers may do actions such as updating graphical widgets, and so on. This mode especially suits graphical clients, where the process can handle events from multiple sources at various times in an asynchronous manner.
 
 It is not a good idea to mix the two modes of communication on the same connection. If the two modes ''are'' mixed, results from commands may trigger their associated callbacks in an inappropriate or unpredictable sequence.
 

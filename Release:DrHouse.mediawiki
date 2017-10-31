@@ -10,17 +10,17 @@ The db will be upgraded. It shouldn't kill the db this time. Note that we have c
 
 ==== Feature additions ====
 
-;<mantis>1105</mantis>
-;<mantis>519</mantis>
-;<mantis>1147</mantis>
-;<mantis>1153</mantis>
+* <mantis>1105</mantis>
+* <mantis>519</mantis>
+* <mantis>1147</mantis>
+* <mantis>1153</mantis>
 
 ==== Bug fixes ====
 
-;<mantis>1169</mantis>
-;<mantis>1193</mantis>
-;<mantis>1227</mantis>
-;<mantis>1116</mantis>
+* <mantis>1169</mantis>
+* <mantis>1193</mantis>
+* <mantis>1227</mantis>
+* <mantis>1116</mantis>
 
 === New platforms ===
 
@@ -32,75 +32,75 @@ Nothing
 
 === Notes to xform authors ===
 
-;<mantis>1158</mantis>
+* <mantis>1158</mantis>
 
 === Full ChangeLog ===
 
 ==== From TEST1 to TEST2 ====
 '''Anders Gustafsson'''
-;<mantis>1250</mantis>
-;<mantis>1256</mantis>
-;<mantis>1260</mantis>
-;<mantis>1266</mantis>
-;<mantis>1268</mantis>
-;<mantis>1269</mantis>
+* <mantis>1250</mantis>
+* <mantis>1256</mantis>
+* <mantis>1260</mantis>
+* <mantis>1266</mantis>
+* <mantis>1268</mantis>
+* <mantis>1269</mantis>
 '''Rob Hoelz'''
-;<mantis>1255</mantis>
+* <mantis>1255</mantis>
 '''Sham Chukoury'''
-;<mantis>1253</mantis>
+* <mantis>1253</mantis>
 '''Tobias Rundstrom'''
-;<mantis>1252</mantis>
-;<mantis>1254</mantis>
-;<mantis>1270</mantis>
-;<mantis>1271</mantis>
+* <mantis>1252</mantis>
+* <mantis>1254</mantis>
+* <mantis>1270</mantis>
+* <mantis>1271</mantis>
 
 
 ==== From [[Release:DrGonzo]] to TEST1 ====
 '''Alexander Botero-Lowry'''
-;<mantis>1176</mantis>
+* <mantis>1176</mantis>
 '''Anders Gustafsson'''
-;<mantis>1137</mantis>
-;<mantis>1147</mantis>
-;<mantis>1152</mantis>
-;<mantis>1154</mantis>
-;<mantis>1158</mantis>
-;<mantis>1163</mantis>
-;<mantis>1171</mantis>
-;<mantis>1222</mantis>
-;<mantis>1227</mantis>
-;<mantis>1234</mantis>
-;<mantis>1241</mantis>
+* <mantis>1137</mantis>
+* <mantis>1147</mantis>
+* <mantis>1152</mantis>
+* <mantis>1154</mantis>
+* <mantis>1158</mantis>
+* <mantis>1163</mantis>
+* <mantis>1171</mantis>
+* <mantis>1222</mantis>
+* <mantis>1227</mantis>
+* <mantis>1234</mantis>
+* <mantis>1241</mantis>
 '''Cole Thompson'''
-;<mantis>1171</mantis>
+* <mantis>1171</mantis>
 '''Daniel Chokola'''
-;<mantis>1189</mantis>
+* <mantis>1189</mantis>
 '''Daniel Svensson'''
-;<mantis>1153</mantis>
-;<mantis>1159</mantis>
-;<mantis>1171</mantis>
-;<mantis>1174</mantis>
-;<mantis>1249</mantis>
+* <mantis>1153</mantis>
+* <mantis>1159</mantis>
+* <mantis>1171</mantis>
+* <mantis>1174</mantis>
+* <mantis>1249</mantis>
 '''Florian Ragwitz'''
-;<mantis>1031</mantis>
+* <mantis>1031</mantis>
 '''Juho Vähä-Herttua'''
-;<mantis>116</mantis>
-;<mantis>168</mantis>
-;<mantis>1105</mantis>
-;<mantis>1137</mantis>
-;<mantis>1165</mantis>
-;<mantis>1166</mantis>
-;<mantis>1167</mantis>
-;<mantis>1169</mantis>
-;<mantis>1177</mantis>
+* <mantis>116</mantis>
+* <mantis>168</mantis>
+* <mantis>1105</mantis>
+* <mantis>1137</mantis>
+* <mantis>1165</mantis>
+* <mantis>1166</mantis>
+* <mantis>1167</mantis>
+* <mantis>1169</mantis>
+* <mantis>1177</mantis>
 '''Sham Chukoury'''
-;<mantis>1149</mantis>
-;<mantis>1160</mantis>
+* <mantis>1149</mantis>
+* <mantis>1160</mantis>
 '''Tobias Rundstrom'''
-;<mantis>519</mantis>
-;<mantis>867</mantis>
-;<mantis>1193</mantis>
-;<mantis>1220</mantis>
+* <mantis>519</mantis>
+* <mantis>867</mantis>
+* <mantis>1193</mantis>
+* <mantis>1220</mantis>
 '''Todd Bayley'''
-;<mantis>1233</mantis>
+* <mantis>1233</mantis>
 
 

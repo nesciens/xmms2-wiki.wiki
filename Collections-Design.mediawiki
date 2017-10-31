@@ -291,16 +291,16 @@ scratch.
 
 = Implementation TODO =
 
-:&#10003; Collection struct
-::&#10003; Definition
-::&#10003; Functions to create, modify, delete collection structures
-::&#10003; Support in IPC
-::&#10003; Implementation testing
-:&#10063; Server work
-::&#10003; Deserialisation of collection objects
-::&#10003; Collection querying
-::&#10003; Playlists
-::&#10003; Persistent storage
-::&#10063; Testing of the different modules
+* Collection struct
+** Definition
+** Functions to create, modify, delete collection structures
+** Support in IPC
+** Implementation testing
+* Server work
+** Deserialisation of collection objects
+** Collection querying
+** Playlists
+** Persistent storage
+** Testing of the different modules
 
 

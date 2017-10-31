@@ -15,17 +15,17 @@ Finally, this new architecture should position XMMS2 as an innovative alternativ
 
 = Deliverables =
 
-:&#10063; The Specifications of the [[Collections_Concept|concept of Collections]] (informal description).
-:&#10063; The [[Collections_Design|Design Document]] describing the technical implementation of the specifications (formal description).
-:&#10063; Implementation of collections as C data structures (used both server and client side).
-:&#10063; Implementation in the server of the concept and features described in the specifications; connection with the current medialibrary or a new storage system, to be discussed.
-:&#10063; New API functions in the clientlib to manage collections (with documentation).
-:&#10063; Simple commands to test collections in the xmms2 cli.
+* The Specifications of the [[Collections_Concept|concept of Collections]] (informal description).
+* The [[Collections_Design|Design Document]] describing the technical implementation of the specifications (formal description).
+* Implementation of collections as C data structures (used both server and client side).
+* Implementation in the server of the concept and features described in the specifications; connection with the current medialibrary or a new storage system, to be discussed.
+* New API functions in the clientlib to manage collections (with documentation).
+* Simple commands to test collections in the xmms2 cli.
 
 ==Optional:==
-:&#10063; Bindings for the collections API (esp. C++).
-:&#10063; Documentation about Collections for client developers.
-:&#10063; API function to generate a collection structure from a string given a determined, Google-like search syntax.
+* Bindings for the collections API (esp. C++).
+* Documentation about Collections for client developers.
+* API function to generate a collection structure from a string given a determined, Google-like search syntax.
 
 
 = History =

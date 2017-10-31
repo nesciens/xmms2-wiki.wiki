@@ -1,5 +1,5 @@
 
-;Note:
+Note:
 ''This page is kept in sync with the [http://git.xmms2.org/xmms2/xmms2-stable/tree/README README] file distributed with the XMMS2 source code (as per [[Release Checklist]]).''
 
 ==XMMS2==

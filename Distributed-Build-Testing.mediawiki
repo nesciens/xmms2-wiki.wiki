@@ -25,7 +25,7 @@ Passes any patches for testing to donor machines and coordinates their build res
 ==== Example ====
 Envision three machines and three possible plugins in their particular tree.
 
-;Machine 1:
+* Machine 1:
  Name: Korv
  Architecture: i386
  OS: Linux
@@ -33,7 +33,7 @@ Envision three machines and three possible plugins in their particular tree.
  Disabled plugins: alsa, esound
  Build status: success
 
-;Machine 2:
+* Machine 2:
  Name: Apan
  Architecture: i386
  OS: Linux
@@ -41,7 +41,7 @@ Envision three machines and three possible plugins in their particular tree.
  Disabled plugins: esound
  Build status: success
 
-;Machine 3:
+* Machine 3:
  Name: Tutar
  Architecture: PPC
  OS: FreeBSD
@@ -49,7 +49,7 @@ Envision three machines and three possible plugins in their particular tree.
  Disabled plugins: alsa, esound
  Build status: success
 
-;Results:
+* Results:
  alsa: success on i386/Linux; untested on PPC/FreeBSD
  oss: success on i386/Linux; success on PPC/FreeBSD
  esound; untested on i386/Linux; untested on PPC/FreeBSD

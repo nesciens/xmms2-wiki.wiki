@@ -14,7 +14,7 @@ C++ bindings for the client library.
 ** [http://www.boost.org/libs/type_traits/index.html boost.type_traits] headers
 ** [http://www.boost.org/libs/signals/index.html boost.signals] library
 * Standard conformant C++ compiler such as G++ 3.3 or later.
-: We use the preferred syntax of boost.function and boost.signal so any compiler that doesn't handle that won't work, they're listed [http://www.boost.org/doc/html/signals/tutorial.html#id2731333 here]
+We use the preferred syntax of boost.function and boost.signal so any compiler that doesn't handle that won't work, they're listed [http://www.boost.org/doc/html/signals/tutorial.html#id2731333 here]
 
 == Building ==
 

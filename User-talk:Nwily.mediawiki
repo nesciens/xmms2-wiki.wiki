@@ -21,7 +21,7 @@ The point of the [[History]] page is exactly what the title suggests - a page to
 
 The sidebar can be edited at [[Mediawiki:Sidebar]]. Indeed, the link to [[Users]] read as 'Information for: Users' in [[Template:Navbar]] which we decided to deprecate in favour of the sidebar - this process has not yet been completed.
 
-;''You might want to consider some kind of global resource to tell you who is actively working on what. If I show up and have an idea, I'd like to know that someone is actually working on it, or that no one is.'': Sounds like a great idea, suggestions on how we could implement this without impeding the development workflow too much?
+''You might want to consider some kind of global resource to tell you who is actively working on what. If I show up and have an idea, I'd like to know that someone is actually working on it, or that no one is.'': Sounds like a great idea, suggestions on how we could implement this without impeding the development workflow too much?
 
 Regarding the updating of the wiki at release time - this is indeed done, as per [[Release Checklist]]. Or maybe I'm misunderstanding what you really mean by 'updating the wiki'.
 

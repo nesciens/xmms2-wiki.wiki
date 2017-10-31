@@ -2,7 +2,7 @@
 
 please note that this project will probably _not_ be accepted by google, there faq clearly states the work should be code and nothing else! See http://code.google.com/soc/studentfaq.html#27 [[User:Progster|Progster]]
 
-:Yes, you're right, SoC is about coding projects. Note that 1) the ''XMMS2 Wiki'' task didn't specify a documentation-only task, 2) the items on the [[Summer of Code 2006]] page are only '''proposed''' projects - they're not a matter of "this is what you need to do - take it or leave it". It's up to the individual applicant (student) to submit a fully specified proposal with a detailed description, deliverables and schedule. To further clarify this particular task, here's an excerpt from an e-mail I sent to an interested student:
+Yes, you're right, SoC is about coding projects. Note that 1) the ''XMMS2 Wiki'' task didn't specify a documentation-only task, 2) the items on the [[Summer of Code 2006]] page are only '''proposed''' projects - they're not a matter of "this is what you need to do - take it or leave it". It's up to the individual applicant (student) to submit a fully specified proposal with a detailed description, deliverables and schedule. To further clarify this particular task, here's an excerpt from an e-mail I sent to an interested student:
 
 <pre>
 There are quite a few things on the to-do list for the XMMS2 wiki - we intend to make it the 

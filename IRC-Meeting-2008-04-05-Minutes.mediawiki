@@ -35,18 +35,23 @@
 
 == Topics ==
 === Visualizations Checkup ===
-;Action:
+==== Action ====
 * make SHM *nix-only
 * use UDP ping only to suspend data transmission, not for disconnect
-;Notes: [[Component:Visualization]]
+==== Notes ====
+[[Component:Visualization]]
 
 === Plugin Priority ===
-;Action: merge a simple version to enable mpg123 merge
-;Notes: After some further discussion in the main channel afterwards, it looks like configuration for indata type will be based on named types that default to <mimetype>:<urltype> or just <mimetype> if not specified.
+==== Action ====
+merge a simple version to enable mpg123 merge
+==== Notes ====
+After some further discussion in the main channel afterwards, it looks like configuration for indata type will be based on named types that default to <mimetype>:<urltype> or just <mimetype> if not specified.
 
 === [[User:nesciens|Nesciens]]' Sqlite Optimizations ===
-;Action: merge at will
-;Notes: merge these or [[User:theefer|theefer]]'s sqloptims branch--they do the same
+==== Action ====
+merge at will
+==== Notes ====
+merge these or [[User:theefer|theefer]]'s sqloptims branch--they do the same
 
 == Full Transcript ==
 A full transcript is available off-site [http://exodus.xmms.se/~puzzles/xmms2-meeting/2008-04-05/transcript.txt here].

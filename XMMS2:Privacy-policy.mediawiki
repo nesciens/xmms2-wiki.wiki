@@ -1,6 +1,6 @@
 Some services associated with the XMMS2 Project may require some personal or other information from you. This is how we collect and use this information.
 
-;Note:
+Note:
 ''This is not a legal document, and has not been approved by any legal counsel. However, we believe it outlines good-faith measures to inform users of web sites and services associated with the XMMS2 Project about how their personal information may be collected and used.''
 
 == Information Collected ==

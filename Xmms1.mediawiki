@@ -14,7 +14,7 @@ probably this one aswell
 
 bugs.xmms.org/show_bug.cgi?id=2179
 
-:I think that most of the problems with the GL plugin relates to people that have shot themselves in the foot, often by using the wrong version of libGL.  On the other hand, I wouldn't be sad to see the GL plugin go.  It would be nice to pacage it separately if we do though. - havardk
+I think that most of the problems with the GL plugin relates to people that have shot themselves in the foot, often by using the wrong version of libGL.  On the other hand, I wouldn't be sad to see the GL plugin go.  It would be nice to pacage it separately if we do though. - havardk
 
 == time bug(s) ==
 this ought to be sorted out, which are mad plugins, which are caused by the "old" time bug that's bee around in the cvs since _after_ the release of 1.2.10 (you know the one you fixed the other day)
@@ -25,7 +25,7 @@ bugs.xmms.org/show_bug.cgi?id=2075
 bugs.xmms.org/show_bug.cgi?id=2297
 bugs.xmms.org/show_bug.cgi?id=2351
 
-:I'm quite confident that we don't have a problem with this any more -havardk
+I'm quite confident that we don't have a problem with this any more -havardk
 
 == Important ==
 
