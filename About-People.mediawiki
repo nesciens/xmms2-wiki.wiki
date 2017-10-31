@@ -1,5 +1,5 @@
 == Lead Developers ==
-* [[Tobias RundstrÃ¶m]]
+* [[Tobias Rundström]]
 * [[User:Anders Gustafsson|Anders Gustafsson]]
 
 == Contributors and Hangarounds ==
@@ -7,14 +7,14 @@
 * [[Thomas Nilsson]]
 * [[Michael Lindgren]]
 * [[Daniel Svensson]]
-* [[Olle HÃ¤llnÃ¤s]]
+* [[Olle Hällnäs]]
 * [[Chris Morgan]]
 * [[Tilman Sauerbeck]]
 * [[Christopher Rosell]]
 * [[Kristian Benoit]]
 * [[Sham Chukoury]]
 * [[Alexander Botero-Lowry]]
-* [[Juho VÃ¤hÃ¤-Herttua]]
+* [[Juho Vähä-Herttua]]
 * [[Daniel Pearson]]
 * [[Jens Taprogge]]
 * [[Tuure Laurinolli]]
@@ -25,7 +25,7 @@
 * [[Dan Chokola]]
 * [[Karsten Krispin]]
 * [[Jonne Lehtinen]]
-* [[SÃ©bastien Cevey]]
+* [[Sébastien Cevey]]
 * [[User:VxJasonxV | Jason Salaz]]
 * [[Johannes Heimansberg]]
 * [[Sebastian Noack]]

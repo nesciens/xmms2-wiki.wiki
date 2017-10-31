@@ -113,7 +113,7 @@ The only change that affects plugin authors is the split of name and version in 
 * {{Bug|699}} - Make sure xmms_output_open() unlocks the API mutex.
 * {{Bug|705}} - Fixed a typemap bug in the Java bindings.
 * {{Bug|707}} - Use g_usleep() instead of nanosleep() in the null plugin.
-'''Tobias RundstrÃ¶m'''
+'''Tobias Rundström'''
 * {{Bug|658}} - Fix complation for C89 compilers.
 * {{Bug|652}} - rename xmmsc_main_status() -> xmmsc_main_stats()
 * {{Bug|662}} - Optimization for SQLite

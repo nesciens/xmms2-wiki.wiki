@@ -23,9 +23,9 @@ That's temporary place to unload mess from the brain to.
 ** reading bytes and sending them to upper layer, it's GenIPC work to split stream into packets
 ** forcing disconnection
 * Serialization to basic types:
-** Â«int32Â» and Â«uint32Â» â€” should be sent in network-byte order
-** Â«stringÂ» â€” should be sent in UTF-8 encoding
-** Â«dataÂ» â€” some set of bytes that should fit in memory, sending DVD images over XMMS2 is not the best idea
+** «int32» and «uint32» – should be sent in network-byte order
+** «string» – should be sent in UTF-8 encoding
+** «data» – some set of bytes that should fit in memory, sending DVD images over XMMS2 is not the best idea
 
 === Will be legacy API generated? ===
 '''NO''', it makes things too low-level.

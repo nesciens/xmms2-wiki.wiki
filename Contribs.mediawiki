@@ -14,7 +14,7 @@ Scripts and other miscellaneous contributions to XMMS2. If you think you have so
 Good for using in hotkeys(specially if you have a multimedia keyboard ;) )
 | moreinfo=CLI: $ xmms2 toggleplay | files=* [http://xmms2.xmms.se/contrib/files/play-pause.py play-pause.py]}}
 
-{{Contrib | title=Play-Pause toggle client (C) | author=Dean Scarff | description=Pauses playback if xmms2 is currently playing, otherwise starts playback | moreinfo=An alternative to the python script by VinÃ­cius Dias dos Santos, for those who do not have/want python | files=* [http://scarff.id.au/file/xmms2-pp.c xmms2-pp.c]}}
+{{Contrib | title=Play-Pause toggle client (C) | author=Dean Scarff | description=Pauses playback if xmms2 is currently playing, otherwise starts playback | moreinfo=An alternative to the python script by Vinícius Dias dos Santos, for those who do not have/want python | files=* [http://scarff.id.au/file/xmms2-pp.c xmms2-pp.c]}}
 
 {{Contrib | title=Gnome metacity multimedia keyboard shortcuts | author=Tobias Bengtsson | description=Gnome metacity multimedia keyboard shortcuts: 
 * Open gconf-editor and edit keys for /apps/metacity/keybinding_commands/ to xmms2 play (or the above script), next, prev etc. keys you may have on your keyboard. 
@@ -22,7 +22,7 @@ Good for using in hotkeys(specially if you have a multimedia keyboard ;) )
 
 {{Contrib| title=XChat2 info script| author=[[Sham Chukoury]]| description=XChat 2 python script that displays the title and artist of the currently playing song. Supports querying of xmms2 daemons running on different IPC paths.| moreinfo=http://eleusis.f2o.org/projects/xmms2/| files=* [http://eleusis.f2o.org/projects/xmms2/xmms2-indirect.tar.bz2 xmms2-indirect.tar.bz2]}}
 
-{{Contrib| title=Bash tab completion for the xmms2 client| author=RÃ©mi Vanicat| description=A bash script for tab completion in the shell. Once you have source it into bash use TAB to complete what your are typing. Original ideas from [[Bash tab completion for the CLI]]| moreinfo=http://aspellfr.free.fr/xmms2/| files=* [http://aspellfr.free.fr/xmms2/xmms2_completion xmms2_completion]}}
+{{Contrib| title=Bash tab completion for the xmms2 client| author=Rémi Vanicat| description=A bash script for tab completion in the shell. Once you have source it into bash use TAB to complete what your are typing. Original ideas from [[Bash tab completion for the CLI]]| moreinfo=http://aspellfr.free.fr/xmms2/| files=* [http://aspellfr.free.fr/xmms2/xmms2_completion xmms2_completion]}}
 
 {{Contrib| title=Daemon updating Gajim status on XMMS2 events| author=Bart Kreska| description=Simple daemon written in Python that updates status message in Gajim each time XMMS2 changes its state (ie. jumps to another track). Status message may look like this: '''Now listening: Rolling Stones, It's Only Rock 'n Roll''' but the format is highly customizable.| moreinfo=For more information see man page| files=* [http://www.smlw.pl/~wytnijto/projects/xmms/ xmms2-gajim-status]}}
 

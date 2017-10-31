@@ -3,7 +3,7 @@ __NOTOC__
 
 = 2002 =
 == (Late 2002) ==
-[[Tobias RundstrÃ¶m]] and Peter Alm talk about making a "kickass player" during a boring day at work. The idea is to build a C++ project as a library which could be embedded into different clients.
+[[Tobias Rundström]] and Peter Alm talk about making a "kickass player" during a boring day at work. The idea is to build a C++ project as a library which could be embedded into different clients.
 
 = 2003 =
 == January ==
@@ -138,14 +138,14 @@ Five students are accepted to work on XMMS2 as part of Google's [[Summer of Code
 
 * [[SoC:DAAP | Support for DAAP]]
 ** '''Student''': Cole Thompson
-** '''Mentor''': Tobias RundstrÃ¶m
+** '''Mentor''': Tobias Rundström
 
 * [[SoC:TurboX2 | TurboX2 Release Engineering and Development]]
 ** '''Student''': Alexander Botero-Lowry
-** '''Mentor''': Tobias RundstrÃ¶m
+** '''Mentor''': Tobias Rundström
 
 * [[Collections]]
-** '''Student''': SÃ©bastien Cevey
+** '''Student''': Sébastien Cevey
 ** '''Mentor''': Anders Gustafsson
 
 * [[SoC:AirTunes | Support Apple Lossless Audio Codec (ALAC) and remote streaming to Airport Express in XMMS2]]

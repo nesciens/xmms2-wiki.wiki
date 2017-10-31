@@ -37,8 +37,8 @@ Quotes from 2006
  <tilman> just delete the stupid xmms2-et app before firing up xmms2d o_O
  <puzzles> yeah, you really can disable it before you do anything
  <puzzles> or just delete the symlink in your ~/.config/xmms2/startup.d
- <theefer> blackpenguin: I think you made a typo, you meant to write â€œCould
- you make xmms2-et optional or prompt the user before enabling it?â€.
+ <theefer> blackpenguin: I think you made a typo, you meant to write "Could
+ you make xmms2-et optional or prompt the user before enabling it?".
  <VxJasonxV> a new application uses the internet
  <puzzles> and it won't be installed again on upgrade, either
  <VxJasonxV> QUICK IT'S A SPAMMER

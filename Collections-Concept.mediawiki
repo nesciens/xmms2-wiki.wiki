@@ -347,14 +347,14 @@ Create the collection structure pictured above, by taking the union of all media
 
 Save that node (4) on the server under the name "Interesting" (displayed as (5) on the graph), in the ''Playlists'' namespace.
 
-== Create a "Some BjÃ¶rk" collection containing all music by BjÃ¶rk in Flac format except the songs found in playlist "Foo". ==
+== Create a "Some Björk" collection containing all music by Björk in Flac format except the songs found in playlist "Foo". ==
 
 [[Image:Collection-diagram-usecase-4.png|frame|center|Use case 4]]
 
-Create the collection structure pictured above, by taking the intersection of all media by BjÃ¶rk in Flac format and the complement of playlist "Foo" (thus excluding its content).
+Create the collection structure pictured above, by taking the intersection of all media by Björk in Flac format and the complement of playlist "Foo" (thus excluding its content).
 
 Save that <code>and</code> node (5) on the server under the name "Some
-BjÃ¶rk", in the ''Collections'' namespace.
+Björk", in the ''Collections'' namespace.
 
 == Find all playlists containing songs from the album "Felt Mountain" by Goldfrapp. ==
 

@@ -254,7 +254,7 @@ XMMS_PATH is now handled in the clientlib, passing NULL as path will use XMMS_PA
 ** <git norepo=1 repo='xmms2-devel.git'>48a6c6d9992abc9a943c9b69111a40b1fbee6faf</git>
 * <mantis>1624</mantis>
 ** <git norepo=1 repo='xmms2-devel.git'>789a1115b82cc86d11dee30443c1ecec89f51ef1</git>
-'''Juho VÃ¤hÃ¤-Herttua'''
+'''Juho Vähä-Herttua'''
 * <mantis>1674</mantis>
 ** <git norepo=1 repo='xmms2-devel.git'>54786c1bf4bcc3318d1e3a185b4a1600ad770154</git>
 * <mantis>1485</mantis>
@@ -316,7 +316,7 @@ XMMS_PATH is now handled in the clientlib, passing NULL as path will use XMMS_PA
 ** <git norepo=1 repo='xmms2-devel.git'>f1c7d21de3890f3f985a1b4f7f9cad7ee4868283</git>
 * <mantis>1801</mantis>
 ** <git norepo=1 repo='xmms2-devel.git'>70711dd524154404d1ae1e8a8b0888d873991174</git>
-'''Tobias RundstrÃ¶m'''
+'''Tobias Rundström'''
 * <mantis>1778</mantis>
 ** <git norepo=1 repo='xmms2-devel.git'>9fb1c0d8878abb5acb416d31808665486270c81f</git>
 

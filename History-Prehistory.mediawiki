@@ -37,7 +37,7 @@ GTK+ 2.0 is released, superceding GTK+ 1, on which XMMS is based. However, the X
 
 == Late 2002 - 2003 ==
 * As the number of applications using (or switching to) GTK2 grows, users grow dissatisfied with the XMMS team's intertia, regarding GTK2 support. Milosz Derezynski forks XMMS to begin the Beep Media Player project, while Mohammed Sameer does the same and names his effort 'XMMS2'. Sameer's project is eventually abandoned, and he relinquishes the 'XMMS2' name.
-* Peter Alm and Tobias RundstrÃ¶m begin conceptualising XMMS2. See [[History/Ancient]].
+* Peter Alm and Tobias Rundström begin conceptualising XMMS2. See [[History/Ancient]].
 * Meanwhile, other open source music player projects start growing and gaining popularity, especially those inspired by iTunes on Mac OS X and Windows. These projects include Rhythmbox (which uses GTK2 and is targetted at GNOME users) and amaroK (using Qt and targetted at KDE users).
 
 = 2003 =

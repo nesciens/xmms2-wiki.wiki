@@ -34,7 +34,7 @@ Support has been added for [http://en.wikipedia.org/wiki/TTA_(codec) True Audio 
 
 The clientlib has undergone a drastic refactoring & cleanup. A detailed explanation of rv-split is available [http://bytes.inso.cc/wp/2008/12/09/upgrade-to-rv-split-now/ on theefer's blog] (warning: possibly not up-to-date with latest function renames), but the bottom line is that the actual values returned by the server have been factored out of the xmmsc_result_t structure in which they resided until now. xmmsc_result_t is now only used to manage the results (sync wait, async callback setup, etc), whereas a new xmmsv_t structure has been introduced to wrap all typed values (int, string, collection, dict, list, etc).
 
-Also note that propdicts have been replaced by dict-of-dicts (of the form {$source => {$key => $value}} â€“ ''xmmsv_propdict_to_dict'' can be used to convert them to simple {$key => $value} dicts).
+Also note that propdicts have been replaced by dict-of-dicts (of the form {$source => {$key => $value}} ‒ ''xmmsv_propdict_to_dict'' can be used to convert them to simple {$key => $value} dicts).
 
 * '''vis'''
 
@@ -402,7 +402,7 @@ config callbacks have changed to xmmsv. But instead use first argument for getti
 ** <git norepo=1 repo='xmms2-devel.git'>5e22f248473deb15ab0b5b583339e0081c1e1320</git>
 * <mantis>2009</mantis>
 ** <git norepo=1 repo='xmms2-devel.git'>84ecbf4549b62c8e20efd5247a83f862d89bf60f</git>
-'''Juho VÃ¤hÃ¤-Herttua'''
+'''Juho Vähä-Herttua'''
 * <mantis>1990</mantis>
 ** <git norepo=1 repo='xmms2-devel.git'>3becf7d2793ba4cabe6b1a58828c1613d6b49acb</git>
 * <mantis>2053</mantis>
@@ -434,7 +434,7 @@ config callbacks have changed to xmmsv. But instead use first argument for getti
 ** <git norepo=1 repo='xmms2-devel.git'>890d1f3f2112dbc3254c526f4a2132b9e4ec0e62</git>
 * <mantis>2085</mantis>
 ** <git norepo=1 repo='xmms2-devel.git'>8883975adbe52fd3da08f7f1e5ca1151df85ae87</git>
-'''RaphaÃ«l Bois'''
+'''Raphaël Bois'''
 * <mantis>2024</mantis>
 ** <git norepo=1 repo='xmms2-devel.git'>69076737c49a9be4cf8356b4902be7f37a218188</git>
 '''Sebastien Cevey'''

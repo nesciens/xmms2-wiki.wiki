@@ -8,13 +8,13 @@ p.s. Please note that our mailing list is currently down. If you need to contact
 
 Scratch that. Turns out we made it in after all! If you're a student, you might want to take a look at our [[Summer of Code 2006]] ideas page and consider sending in your application. ;)}}
 
-{{Newsitem|date=27 March 2006 CLST (2006-03-27)| author=[[Tobias RundstrÃ¶m]]| title=Cute and cuddly| text=Holy handgranates! It's release time again! Much earlier than expected and much cooler than the critics claim! XMMS2 Team announces [[Release:DrDoolittle | Dr. Doolittle]]. This release is forged by the wormholes of Stargate, Swedish schlager music, Chilean beaches and a lament for a loved one. DrDoolittle is a minor-feature-addition and bug-fix release instead of the expected major-break-the-world release. We decided that enough critical fixes and small features were available to make a release. You can watch the new [[Roadmap]] in order to see what's going on with future releases.
+{{Newsitem|date=27 March 2006 CLST (2006-03-27)| author=[[Tobias Rundström]]| title=Cute and cuddly| text=Holy handgranates! It's release time again! Much earlier than expected and much cooler than the critics claim! XMMS2 Team announces [[Release:DrDoolittle | Dr. Doolittle]]. This release is forged by the wormholes of Stargate, Swedish schlager music, Chilean beaches and a lament for a loved one. DrDoolittle is a minor-feature-addition and bug-fix release instead of the expected major-break-the-world release. We decided that enough critical fixes and small features were available to make a release. You can watch the new [[Roadmap]] in order to see what's going on with future releases.
 
 Note that some of the API calls have been changed in this release (details in [[Release:DrDoolittle#Full_ChangeLog | full release notes]]) and clients need to be upgraded. The API breaking will (hopefully) stop when Dr. releases end.
 
 XMMS2 Team would like to thank everyone involved in this release, your efforts are appreciated as always.}}
 
-{{Newsitem|date=21 Febrary 2006 CLST (2006-02-21)| author=[[Tobias RundstrÃ¶m]]| title=So how's that coma going for ya there?| text=Good news everyone. New release from the XMMS2 Team. [[Release:DrCox | DrCox]] is a bugfix / regression release which focuses on stability and some smaller feature enhancements. All users are recommended to upgrade to DrCox. The XMMS2 community is still growing with new users and contributors, just like any opensource project your involvement is necessary to bring the project forward. Please join us on IRC or our Maillist to participate.
+{{Newsitem|date=21 Febrary 2006 CLST (2006-02-21)| author=[[Tobias Rundström]]| title=So how's that coma going for ya there?| text=Good news everyone. New release from the XMMS2 Team. [[Release:DrCox | DrCox]] is a bugfix / regression release which focuses on stability and some smaller feature enhancements. All users are recommended to upgrade to DrCox. The XMMS2 community is still growing with new users and contributors, just like any opensource project your involvement is necessary to bring the project forward. Please join us on IRC or our Maillist to participate.
 
 Source is available for download from [http://sf.net/projects/xmms2 sourceforge].
 
@@ -25,7 +25,7 @@ Next release is [[Release:DrDoolittle|DrDoolittle]] which (despite the name) pro
 
 {{Newsitem|date=13 January 2006 (2006-01-13)| author=[[User:Anders Gustafsson]]| title=The tiger took my family| text=Friday 13th is a good day for a release. [[Release:DrBombay|XMMS2 0.2 DrBombay]] has just been released! It is a bugfix release for [[Release:DrAlban|DrAlban]], and fixes a few annoyances. Source is available for download from [http://sf.net/projects/xmms2 sourceforge]. Debian packages will be available in a few days as usual.}}
 
-{{Newsitem|date=18 December 2005 (2005-12-18) CET| author=[[Tobias RundstrÃ¶m]]| title=Hello XMMS2, tell me how you're doing!| text=Good news everyone! [[Release:DrAlban|XMMS2 0.2 DrAlban]] was just released! Long overdue and not really following our release often, release early scheme. To make up for this we have tons of features. Please visit the release page to get more information. Source is available at [http://sf.net/projects/xmms2 sourceforce] as usual. Debian packages will be available in a few days as usual.
+{{Newsitem|date=18 December 2005 (2005-12-18) CET| author=[[Tobias Rundström]]| title=Hello XMMS2, tell me how you're doing!| text=Good news everyone! [[Release:DrAlban|XMMS2 0.2 DrAlban]] was just released! Long overdue and not really following our release often, release early scheme. To make up for this we have tons of features. Please visit the release page to get more information. Source is available at [http://sf.net/projects/xmms2 sourceforce] as usual. Debian packages will be available in a few days as usual.
 }}
 
 {{Newsitem|date=08 December 2005 (2005-12-08) WST| author=[[Sham Chukoury]]| title=Configuration file format changes| text=The configuration file format for ''xmms2d'' (''xmms2.conf'') was changed recently. However ''xmms2d'' will not automatically preserve your configuration settings - instead, it will revert to default settings and subsequently overwrite the configuration file. If you want to preserve your settings, try this command:
@@ -37,10 +37,10 @@ and add a 'version' attribute to the root ''<xmms>'' tag:
  <xmms version="0.02">
 }}
 
-{{Newsitem|date=05 December 2005 (2005-12-05) CET|author=[[Tobias RundstrÃ¶m]]|title=GFX artist needed!|text=XMMS2 project seeks a GFX / Web graphic artist. We need to lay down a graphic profile for everything XMMS2 related. Are you interested? Please [[About#Contact_info|contact]] us!
+{{Newsitem|date=05 December 2005 (2005-12-05) CET|author=[[Tobias Rundström]]|title=GFX artist needed!|text=XMMS2 project seeks a GFX / Web graphic artist. We need to lay down a graphic profile for everything XMMS2 related. Are you interested? Please [[About#Contact_info|contact]] us!
 }}
 
-{{Newsitem|date=19 October 2005 (2005-10-19) CLST|author=[[Tobias RundstrÃ¶m]]|title=Not dead yet.|text=We are not dead, the [[Release:DR3|Developer Release 3]] is still being worked on. There are quite a few important fixes in [[User:Anders Gustafsson|anders']] [http://git.xmms.se/?p=xmms2-anders.git;a=summary tree] that will soon end up in -devel and then we'll hopefully make a push to get DR3 out of the door. Keep the patches and [[About#Contact_info|feedback]] coming!
+{{Newsitem|date=19 October 2005 (2005-10-19) CLST|author=[[Tobias Rundström]]|title=Not dead yet.|text=We are not dead, the [[Release:DR3|Developer Release 3]] is still being worked on. There are quite a few important fixes in [[User:Anders Gustafsson|anders']] [http://git.xmms.se/?p=xmms2-anders.git;a=summary tree] that will soon end up in -devel and then we'll hopefully make a push to get DR3 out of the door. Keep the patches and [[About#Contact_info|feedback]] coming!
 }}
 
 {{Newsitem|date=07 September 2005 (2005-09-07) WST|author=[[Sham Chukoury]]|title=Developer Release 2.2|text=More good news everyone! The XMMS2 Team is releasing another bugfix release of the current Developer Release ([[Release:DR2|DR2]]) called [[Release:DR2.2 | DR2.2]]. 
@@ -61,7 +61,7 @@ To fix this, go back to page A, append '?action=purge' (without quotes) to the U
 If you still have any other problems with the wiki (or other XMMS2 pages), please drop by #xmms2 on irc.freenode.net and let us know.
 
 Thanks for your patience.}}
-{{Newsitem|date=19 August 2005 (2005-08-19) CET|author=[[Tobias RundstrÃ¶m]]|title=Developer Release 2.1|text=Good news everyone! The XMMS2 Team is releasing a bugfix release of the current Developer Release ([[Release:DR2|DR2]]) called [[Release:DR2.1|DR2.1]]. This corrects some annoyances found by the community, the most prominent of those being an ID3v2.3 parsing error.
+{{Newsitem|date=19 August 2005 (2005-08-19) CET|author=[[Tobias Rundström]]|title=Developer Release 2.1|text=Good news everyone! The XMMS2 Team is releasing a bugfix release of the current Developer Release ([[Release:DR2|DR2]]) called [[Release:DR2.1|DR2.1]]. This corrects some annoyances found by the community, the most prominent of those being an ID3v2.3 parsing error.
 
 This release is compatible with DR2 and will not break the plugin API, medialib or client communication (we think).
 
@@ -69,23 +69,23 @@ Source is available at [[Download XMMS2#Source | sourceforge]] as usual.
 
 Now have a nice day!}}
 
-{{Newsitem|date=4 August 2005 (2005-08-04) CET|author=[[Tobias RundstrÃ¶m]]|title=Developer Release 2|text=Hello intrawebb. The XMMS2 Team is happy to announce the release of XMMS2 [[Release:DR2|Developer Release 2]]. Delayed for a couple of weeks due to summer, beer, (plastic) women and other real life nonsense, we release a feature-packed second version of XMMS2. This release is the direct result of feedback from DR1 on both APIs, functionality and behaviour. We would like to thank everyone who provided us with feedback, patches and encouragement.
+{{Newsitem|date=4 August 2005 (2005-08-04) CET|author=[[Tobias Rundström]]|title=Developer Release 2|text=Hello intrawebb. The XMMS2 Team is happy to announce the release of XMMS2 [[Release:DR2|Developer Release 2]]. Delayed for a couple of weeks due to summer, beer, (plastic) women and other real life nonsense, we release a feature-packed second version of XMMS2. This release is the direct result of feedback from DR1 on both APIs, functionality and behaviour. We would like to thank everyone who provided us with feedback, patches and encouragement.
 
 To review the ChangeLog please check the [[Release:DR2|Release Page]] and to download source code please surf to the [[Download XMMS2|Download]] page.}}
 
-{{Newsitem|date=30 June 2005 (2005-06-30) CET|author=[[Tobias RundstrÃ¶m]]|title=XMMS2 and the Snake|text=Hello all. We are soon going to release [[Release:DR2|DR2]]. In the mean time you can checkout the [http://www.tobi.nu/ slides] from my presentation I held at [http://www.europython.org EuroPython] about XMMS2. We are also starting to hammer out the offical client. Here is a [http://people.0x63.nu/~andersg/snap-050630-132322.png teaser].}}
+{{Newsitem|date=30 June 2005 (2005-06-30) CET|author=[[Tobias Rundström]]|title=XMMS2 and the Snake|text=Hello all. We are soon going to release [[Release:DR2|DR2]]. In the mean time you can checkout the [http://www.tobi.nu/ slides] from my presentation I held at [http://www.europython.org EuroPython] about XMMS2. We are also starting to hammer out the offical client. Here is a [http://people.0x63.nu/~andersg/snap-050630-132322.png teaser].}}
 
 {{Newsitem|date=2 June 2005 (2005-06-02) WST|author=[[Sham Chukoury]]|title=XMMS2 on LWN|text=Hot on the heels of DR1.1, the XMMS2 article on LWN.net is now available to non-subscribers: http://lwn.net/Articles/137333/ :)}}
 
-{{Newsitem|date=1 June 2005 (2005-06-01) CET|author=[[Tobias RundstrÃ¶m]]|title=DR1.1 Released|text=We are happy to announce that [[Release:DR1.1|DR1.1]] has been released! This adresses over 20 issues in the first release. Look at the release page to see the changes. The team will now focus on [[Release:DR2|DR2]], with new, exciting features.}}
+{{Newsitem|date=1 June 2005 (2005-06-01) CET|author=[[Tobias Rundström]]|title=DR1.1 Released|text=We are happy to announce that [[Release:DR1.1|DR1.1]] has been released! This adresses over 20 issues in the first release. Look at the release page to see the changes. The team will now focus on [[Release:DR2|DR2]], with new, exciting features.}}
 
-{{Newsitem|date=29 May 2005 (2005-05-29) CET|author=[[Tobias RundstrÃ¶m]]|title=DR1 Aftermath|text=Since the release of [[Release:DR1|DR1]] the team has been focused on fixing bugs found by the community. We are planing on releasing [[Release:DR1.1|DR1.1]] real soon. Do you have any outstanding issues with XMMS2? Please [[Reporting bugs|report]] them!
+{{Newsitem|date=29 May 2005 (2005-05-29) CET|author=[[Tobias Rundström]]|title=DR1 Aftermath|text=Since the release of [[Release:DR1|DR1]] the team has been focused on fixing bugs found by the community. We are planing on releasing [[Release:DR1.1|DR1.1]] real soon. Do you have any outstanding issues with XMMS2? Please [[Reporting bugs|report]] them!
 
 We have also started to think about [[Release:DR2|DR2]]. Add your feature requests to the bug-reporting page and maybe we will include them in DR2.
 
 In other news we note that XMMS2 DR1 appered in LWN (http://www.lwn.net).}}
 
-{{Newsitem|date=20 may 2005 (2005-05-20) CET|author=[[Tobias RundstrÃ¶m]]|title=Developer Release 1|text=After over two years of development, the XMMS Team releases the first
+{{Newsitem|date=20 may 2005 (2005-05-20) CET|author=[[Tobias Rundström]]|title=Developer Release 1|text=After over two years of development, the XMMS Team releases the first
 preview of the next generation XMMS. XMMS2 is a complete rewrite of
 the XMMS codebase and has been focusing on portability, code
 separation and stability. An advanced feature of XMMS2 is that the
@@ -109,9 +109,9 @@ We are also happy to include a music clip donated by industrial act Dismantled (
 
 Download at http://prdownloads.sourceforge.net/xmms2/xmms2-0.1DR1.tar.gz
 }}
-{{Newsitem|date=24 April 2005 (2005-04-24) CET|author=[[Tobias RundstrÃ¶m]]|title=XMMS2 <3 Dismantled|text=Still closing on DR1 and we have wonderful news to tell you. [http://dismantled.org/ Dismantled] offered a clip to use as intro song in XMMS2, this will ship with all XMMS2 sources and is a very nice clip of a great song. Thanks a lot Gary.}}
-{{Newsitem|date=5 April 2005 (2005-04-05) CET|author=[[Tobias RundstrÃ¶m]]|title=Getting close to DR1|text=So finally we are cleaning up for a Developer Release. This will be exciting, all the team is confident that the current codebase is really neat. Keep an eye out as the [[Release:DR1 | Developer Release 1]] todo list items get taken care of. :)}}
-{{Newsitem|date=8 March 2005 (2005-03-08) CET|author=[[Tobias RundstrÃ¶m]]|title=Big changes|text=Good news, after a month of almost no code committed to the XMMS2 trees there are now a lot of big updates in the main tree. Anders finally merged his sample_t changes and I got around to change the xmms_ipc_msg_t struct. Next big thing is the playlist update that should be comming soon. There will soon be a wrap-up meeting about the first DR release. Stay tuned.}}
+{{Newsitem|date=24 April 2005 (2005-04-24) CET|author=[[Tobias Rundström]]|title=XMMS2 <3 Dismantled|text=Still closing on DR1 and we have wonderful news to tell you. [http://dismantled.org/ Dismantled] offered a clip to use as intro song in XMMS2, this will ship with all XMMS2 sources and is a very nice clip of a great song. Thanks a lot Gary.}}
+{{Newsitem|date=5 April 2005 (2005-04-05) CET|author=[[Tobias Rundström]]|title=Getting close to DR1|text=So finally we are cleaning up for a Developer Release. This will be exciting, all the team is confident that the current codebase is really neat. Keep an eye out as the [[Release:DR1 | Developer Release 1]] todo list items get taken care of. :)}}
+{{Newsitem|date=8 March 2005 (2005-03-08) CET|author=[[Tobias Rundström]]|title=Big changes|text=Good news, after a month of almost no code committed to the XMMS2 trees there are now a lot of big updates in the main tree. Anders finally merged his sample_t changes and I got around to change the xmms_ipc_msg_t struct. Next big thing is the playlist update that should be comming soon. There will soon be a wrap-up meeting about the first DR release. Stay tuned.}}
 {{Newsitem|date=21 February 2005 (2005-02-21) WST|author=[[Sham Chukoury]]|title=Logo proposals|text=Considering the recent trickle of new logo proposals, I've made a [[Logo]] page to keep track of it all. Got any cooler designs? Send it in! ;)}}
 {{Newsitem|date=10 February 2005 (2005-02-10) WST|author=[[Sham Chukoury]]|title=Wiki got a facelift|text=I've finished giving the wiki a bit of an overhaul, with gratuitous use of templates to implement all kinds of funky things like:
 * This news section

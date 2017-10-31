@@ -141,7 +141,7 @@ Many bugs were fixed, and probably more introduced. See the full Changelog below
 '''Kyle Kramer'''
 * <mantis>2306</mantis>
 ** <git norepo=1 repo='xmms2-devel.git'>b70cd7c75b279155c143df7c249605610e48e9fd</git>
-'''RaphaÃ«l Bois'''
+'''Raphaël Bois'''
 * <mantis>2208</mantis>
 ** <git norepo=1 repo='xmms2-devel.git'>0566e35b3c994074e7a9f7cfe4b59ed693acb04d</git>
 * <mantis>2297</mantis>

@@ -1,7 +1,7 @@
 * [[Proposed Graphic Competition|Graphics design contest]]
 * [[XMMS2Forge]]
 * [[Request for pull mailbot]]
-* Possible XMMS2 and [http://amarok.kde.org/ Amarok] collaboration (re: [[Tobias RundstrÃ¶m|tru]] @ GSoC mentor summit)
+* Possible XMMS2 and [http://amarok.kde.org/ Amarok] collaboration (re: [[Tobias Rundström|tru]] @ GSoC mentor summit)
 * Collaboration ideas ([[Daniel Chokola|puzzles]])
 * [[Collections]] in -devel
 * Other outstanding issues:

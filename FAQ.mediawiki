@@ -8,7 +8,7 @@
 : XMMS is an old project (started in 1997) and was not expected to become as popular as it did. The internal design of XMMS is somewhat ... troublesome, if not completely broken. Also, the frameworks around XMMS have changed a lot. The general opinion among the developers was that if ANYTHING should happen, it would be a complete rewrite.
 
 ===Who is responsible for XMMS2?===
-: [[Peter Alm]] (original author of XMMS) did the first designs and the initial code. Most of the code is written by [[Tobias RundstrÃ¶m]] and [[User:Anders Gustafsson|Anders Gustafsson]]. The project is being maintained by Tobias and Anders. A big thanks goes out to [[Thomas Nilsson]] too, he bitches well. (''See also: [[About/People|People involved]]'')
+: [[Peter Alm]] (original author of XMMS) did the first designs and the initial code. Most of the code is written by [[Tobias Rundström]] and [[User:Anders Gustafsson|Anders Gustafsson]]. The project is being maintained by Tobias and Anders. A big thanks goes out to [[Thomas Nilsson]] too, he bitches well. (''See also: [[About/People|People involved]]'')
 
 ===Those are not the same developers who maintain XMMS?===
 : That's true. XMMS2 is a separate project. Rest assured, XMMS will live on for a long long time. XMMS2 will not be ready any time soon to take over from XMMS1.

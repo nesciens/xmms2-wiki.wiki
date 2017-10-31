@@ -4,7 +4,7 @@ This is a maintenance release, fixing bugs found in [[Release:DR1]]. This shows 
 
 == ChangeLog - Short Version ==
 Since DR1 we have fixed over 20 bugs. Here is some of the outstanding issues we corrected:
-* Tobias RundstrÃ¶m <tru@xmms.org>
+* Tobias Rundström <tru@xmms.org>
 ** Fixed a bug that generated wrong contents of the pkg-config files.
 ** Fix bug #173, shuffle problems with playlist
 ** Fix bug #179, don't move entries outside the playlist.
@@ -31,7 +31,7 @@ Since DR1 we have fixed over 20 bugs. Here is some of the outstanding issues we 
 **    Change logfile name patch.
 
 == ChangeLog ==
-* Tobias RundstrÃ¶m <tru@xmms.org>
+* Tobias Rundström <tru@xmms.org>
 ** Fixed a bug that generated wrong contents of the pkg-config files.
 ** Fixed a bug where ringbuffer was created with size 0 if there was no configfile available.
 ** Fix bug #173, shuffle problems with playlist

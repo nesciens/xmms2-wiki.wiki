@@ -8,7 +8,7 @@ name our Developer Release after known "Doctors". The current release is DrAlban
 
 ==Noteworthy feature additions==
 === {{Bug|273}}: Added AAC/MP4 plugin ===
-Juho VÃ¤hÃ¤-Herttua contributed an AAC/MP4 plugin based on libfaad.
+Juho Vähä-Herttua contributed an AAC/MP4 plugin based on libfaad.
 
 === {{Bug|428}}: Added MusePack Plugin ===
 Daniel Svensson contributed a MusePack plugin.
@@ -24,13 +24,13 @@ Anders Gustafsson removed the deamonisation from ''xmms2d''. You now use
 xmms2-launcher to put xmms2d in the background.
 
 === {{Bug|190}}: Remove gigantic SQLite3 lock. ===
-Tobias RundstrÃ¶m removed the gigantic SQLite lock. We can now have
+Tobias Rundström removed the gigantic SQLite lock. We can now have
 concurrent SQLite connection at the same time. Will improve preformance for
 most operations. Please note that old SQLite3 versions can be buggy with
 this change. Make sure you are using SQLite version 3.2.6 or higher.
 
 === {{Bug|282}}: Added support for writing data to medialib from clients. ===
-Tobias RundstrÃ¶m also added support to write data to the medialib from
+Tobias Rundström also added support to write data to the medialib from
 clients. You can now associate own values with entries in the medialib.
 Opens a lot of new functionallity for clients.
 

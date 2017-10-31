@@ -63,7 +63,7 @@ These are the trees found at http://git.xmms2.org
 * [http://git.xmms2.org/xmms2/xmms2-tilman/ xmms2-tilman]
 ** [[Tilman Sauerbeck | Tilman]]'s tree - where some code ninja happens.
 * [http://git.xmms2.org/xmms2/xmms2-tru/ xmms2-tru]
-** [[Tobias RundstrÃ¶m | Tobias]]'s tree - where even more code ninja happens.
+** [[Tobias Rundström | Tobias]]'s tree - where even more code ninja happens.
 
 
 == See Also ==

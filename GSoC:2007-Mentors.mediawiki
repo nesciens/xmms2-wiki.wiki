@@ -1,4 +1,4 @@
-==Tobias RundstrÃ¶m==
+==Tobias Rundström==
 :GSoC Admin
 :Mentors projects in these areas
 :* Esperanza development

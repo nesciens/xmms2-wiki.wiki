@@ -1,6 +1,6 @@
 {{GSoCProject
 |student=[[User:zeegeek|Ning Shi]]
-|mentor=[[S%C3%A9bastien_Cevey|SÃ©bastien Cevey]]
+|mentor=[[S%C3%A9bastien_Cevey|Sébastien Cevey]]
 |cmilestone=Creating Bindings
 |nmilestone=
 

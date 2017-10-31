@@ -169,7 +169,7 @@ None that we can think of.
 '''Florian Ragwitz'''
 * <mantis>1442</mantis>
 ** <git norepo=1 repo='xmms2-devel.git'>5505a80f6e08ce1b439b90761154aca9dad02cf2</git>
-'''Juho VÃ¤hÃ¤-Herttua'''
+'''Juho Vähä-Herttua'''
 * <mantis>1446</mantis>
 ** <git norepo=1 repo='xmms2-devel.git'>b9d1f5ce7531c08eee0e7046fd9b145042160db2</git>
 '''Tilman Sauerbeck'''
@@ -396,7 +396,7 @@ None that we can think of.
 ** <git norepo=1 repo='xmms2-devel.git'>51795229daafb895be3b5bc9856b4b30d603f0a0</git>
 * <mantis>1391</mantis>
 ** <git norepo=1 repo='xmms2-devel.git'>6f27c78028378fce85e464a124e38dcd8fc4c0e1</git>
-'''Juho VÃ¤hÃ¤-Herttua'''
+'''Juho Vähä-Herttua'''
 * <mantis>1421</mantis>
 ** <git norepo=1 repo='xmms2-devel.git'>47a5a25f4e5bc05df02681dd4084d90009b6cf33</git>
 * <mantis>1279</mantis>

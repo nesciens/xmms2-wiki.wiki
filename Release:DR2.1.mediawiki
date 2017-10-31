@@ -32,7 +32,7 @@ Now have a nice day!
 ** Added srand before rand. {{Bug|315}}
 * Jens Taprogge:
 ** Fixed ruby compilation. {{Bug|294}}
-* SÃ©bastien Cevey:
+* Sébastien Cevey:
 ** Fixed some incorrect documentation. {{Bug|308}}
 * Tobias Rundstrom:
 ** Handle exception on UTF-8 convertion error. {{Bug|325}}

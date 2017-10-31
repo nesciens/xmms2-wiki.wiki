@@ -58,7 +58,7 @@ Select five random songs from the 'Rock' genre:
    5 | Rock | Fix you          | Coldplay
   84 | Rock | Rosor & Palmblad | Kent
   14 | Rock | Til Kingdom come | Coldplay
-  80 | Rock | JÃ¤rnspÃ¶ken       | Kent
+  80 | Rock | Järnspöken       | Kent
   10 | Rock | Low              | Coldplay
 
 (yeah, coldplay is not rock.. i'll update that tag asap ;)
@@ -81,9 +81,9 @@ An example of what you might find in the property table for a medialib entry:
           FROM Media 
           WHERE id=252;
   252| added       | 1119380208
-  252| album       | Med Solen I Ã–gonen
+  252| album       | Med Solen I Ögonen
   252| album_id    | 6688440a-58f8-4995-aec2-7444ef8c9100
-  252| artist      | Lars WinnerbÃ¤ck
+  252| artist      | Lars Winnerbäck
   252| artist_id   | 1723c867-d5c5-4a61-a40b-8c04fa7acf1b
   252| bitrate     | 256
   252| duration    | 298000
@@ -91,10 +91,10 @@ An example of what you might find in the property table for a medialib entry:
   252| lmod        | 1092834093
   252| mime        | application/ogg
   252| resolved    | 1
-  252| title       | Pollenchock & StjÃ¤rnfall
+  252| title       | Pollenchock & Stjärnfall
   252| track_id    | 5faafcbc-a286-4168-91a1-d14fa98b3fc1
   252| tracknr     | 6
-  252| url         | file:///music/Lars WinnerbÃ¤ck/Med Solen I Ã–gonen/06-Pollenchock & StjÃ¤rnfall.ogg
+  252| url         | file:///music/Lars Winnerbäck/Med Solen I Ögonen/06-Pollenchock & Stjärnfall.ogg
 
 (Note that this data differs from entry to entry)
 

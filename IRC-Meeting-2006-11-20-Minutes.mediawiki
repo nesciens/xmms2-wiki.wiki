@@ -2,7 +2,7 @@
 ;[[User:Anders Gustafsson | anders]]
 * TODO: Look at getting xmms2 running on neuros OSD.
 
-;[[SÃ©bastien Cevey | theefer]]
+;[[Sébastien Cevey | theefer]]
 * TODO
 ** Fix remaining FIXME's in [[Collections | collection]] code (details)
 ** Code the C++ collection bindings

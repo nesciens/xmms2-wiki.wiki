@@ -168,7 +168,7 @@ Upgrading should be smooth.
 ** <git norepo=1 repo='xmms2-devel.git'>a7a8aff87588283b3497ecd49a6dc13fd193a1d2</git>
 * <mantis>1728</mantis>
 ** <git norepo=1 repo='xmms2-devel.git'>85e939ff4f5561ebeacecb96c128b47a60570d51</git>
-'''Juho VÃ¤hÃ¤-Herttua'''
+'''Juho Vähä-Herttua'''
 * <mantis>1938</mantis>
 ** <git norepo=1 repo='xmms2-devel.git'>844158e9a4488c152d8a9e2ab67c916fda4d3783</git>
 * <mantis>1817</mantis>

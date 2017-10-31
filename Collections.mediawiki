@@ -12,7 +12,7 @@ It is also related to the [[Smart_playlists]] page. It just extends the discussi
 === What's a collection anyway? ===
 
 
-:'''Definition: Â« A collection is a subset of the Library. Â»'''
+:'''Definition: « A collection is a subset of the Library. »'''
 
 
 Notes:
@@ -45,7 +45,7 @@ Note: all three collection types can actually be implemented as medialib queries
 
 These different classes are important. Or rather, their separation in classes is not, but the ''possibility they offer'' is.  There is nothing more frustrating than to have collections that correspond to a query but which you cannot add songs to or remove from.  Surprisingly, that's how dynamic playlists (see below for ''collection vs playlist'' discussion) work in iTunes, Winamp5 & co.  To my knowledge, [http://madman.sourceforge.net/ Madman] is the only player that allows edition of dynamic collections.
 
-So if we agree on the idea that Â« a collection is a subset of the Library, Â» let's move on and see how it fits with existing concepts of music players.
+So if we agree on the idea that « a collection is a subset of the Library, » let's move on and see how it fits with existing concepts of music players.
 
 
 === Ain't it a playlist? ===

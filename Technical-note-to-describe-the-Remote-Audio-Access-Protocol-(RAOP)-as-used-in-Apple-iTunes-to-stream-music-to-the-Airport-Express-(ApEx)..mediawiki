@@ -50,7 +50,7 @@ Audio-Jack-Status: connected; type=analog<br>
 ----
 
 As can be seen the iTunes client provides its version number and a randomly generated<br>
- 22-byte cryptographic â€œchallengeâ€œ to the ApEx in the Apple-Challenge parameter.<br>
+ 22-byte cryptographic "challenge" to the ApEx in the Apple-Challenge parameter.<br>
 The ApEx replies with a response (Apple-Response) which is the challenge encrypted <br>
 using the private key stored in the ApEx. iTunes verifies this value using its public <br>
 key part of the assymmetric key-pair. Note that this step is performed by iTunes to <br>

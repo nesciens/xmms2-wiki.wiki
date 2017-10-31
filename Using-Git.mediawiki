@@ -90,7 +90,7 @@ If you pull -devel a merge changeset M will be created, like this: (this will ha
 
 If you instead use rebase your local changes will be forwardported like this:
 
-                            Aâ€™--Bâ€™--Câ€™ you
+                            A'--B'--C' you
                            /
               D---E---F---G 
 

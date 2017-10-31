@@ -1,6 +1,6 @@
 {{GSoCProject
 |student=[[User:ypnos|Johannes Jordan]]
-|mentor=[[User:TobiasRundstrÃ¶m|Tobias RundstrÃ¶m]]
+|mentor=[[User:TobiasRundström|Tobias Rundström]]
 |cmilestone=libvisual client works
 |nmilestone=get UDP to work 100%
 

@@ -68,7 +68,7 @@ Nope.
 '''Daniel Svensson'''
 ;<mantis>1121</mantis>
 
-'''Tobias RundstrÃ¶m'''
+'''Tobias Rundström'''
 ;<mantis>1124</mantis>
 ;<mantis>1125</mantis>
 
@@ -77,7 +77,7 @@ Nope.
 ;<mantis>1108</mantis>
 '''Jonne Lehtinen'''
 ;<mantis>1106</mantis>
-'''Tobias RundstrÃ¶m'''
+'''Tobias Rundström'''
 ;<mantis>1109</mantis>
 
 === Full ChangeLog (TEST2) from TEST1 ===
@@ -90,7 +90,7 @@ Nope.
 ;<mantis>1102</mantis>
 '''Tilman Sauerbeck'''
 ;<mantis>1100</mantis>
-'''Tobias RundstrÃ¶m'''
+'''Tobias Rundström'''
 ;<mantis>775</mantis>
 ;<mantis>1098</mantis>
 ;<mantis>1101</mantis>
@@ -145,7 +145,7 @@ Nope.
 '''Jonne Lehtinen'''
 ;<mantis>967</mantis>
 ;<mantis>1008</mantis>
-'''Juho VÃ¤hÃ¤-Herttua'''
+'''Juho Vähä-Herttua'''
 ;<mantis>352</mantis>
 ;<mantis>507</mantis>
 ;<mantis>970</mantis>
@@ -153,7 +153,7 @@ Nope.
 ;<mantis>363</mantis>
 ;<mantis>796</mantis>
 ;<mantis>974</mantis>
-'''SÃ©bastien Cevey'''
+'''Sébastien Cevey'''
 ;<mantis>1023</mantis>
 '''Sham Chukoury'''
 ;<mantis>656</mantis>
@@ -178,7 +178,7 @@ Nope.
 ;<mantis>1034</mantis>
 ;<mantis>1035</mantis>
 ;<mantis>1093</mantis>
-'''Tobias RundstrÃ¶m'''
+'''Tobias Rundström'''
 ;<mantis>148</mantis>
 ;<mantis>354</mantis>
 ;<mantis>373</mantis>

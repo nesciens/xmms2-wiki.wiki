@@ -35,14 +35,14 @@ p.s. Maybe there's some confusion with the terms 'proposal' and 'proposed task'.
 
 * [[SoC:DAAP | Support for DAAP]]
 ** '''Student''': Cole Thompson
-** '''Mentor''': Tobias RundstrÃ¶m
+** '''Mentor''': Tobias Rundström
 
 * [[SoC:TurboX2 | TurboX2 Release Engineering and Development]]
 ** '''Student''': Alexander Botero-Lowry
-** '''Mentor''': Tobias RundstrÃ¶m
+** '''Mentor''': Tobias Rundström
 
 * [[SoC:Collections | Collections]]
-** '''Student''': SÃ©bastien Cevey
+** '''Student''': Sébastien Cevey
 ** '''Mentor''': Anders Gustafsson
 
 * [[SoC:AirTunes | Support Apple Lossless Audio Codec (ALAC) and remote streaming to Airport Express in XMMS2]]

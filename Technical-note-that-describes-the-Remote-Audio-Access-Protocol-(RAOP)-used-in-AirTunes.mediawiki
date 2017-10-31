@@ -55,7 +55,7 @@ jrH1Moqz+yG0KmKJyP8WoehJPhfW1da4YJSW2qAahQZRgJ7x7M3KUGEhzut8pf6CP/U1FRJqj7KFMTwT
 ----
 
 As can be seen the iTunes client provides its version number and a randomly generated 22-byte 
-cryptographic â€œchallengeâ€œ to the ApEx in the Apple-Challenge parameter. The ApEx replies with a 
+cryptographic "challenge" to the ApEx in the Apple-Challenge parameter. The ApEx replies with a 
 response (Apple-Response) which is the challenge encrypted using the private key stored in the ApEx.
 iTunes verifies this value using its public key part of the assymmetric key-pair. Note that this 
 step is performed by iTunes to verify if it is talking to a real ApEx. The connection is tore down 

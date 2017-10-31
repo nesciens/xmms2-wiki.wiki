@@ -82,7 +82,7 @@ Nothing
 ;<mantis>1249</mantis>
 '''Florian Ragwitz'''
 ;<mantis>1031</mantis>
-'''Juho VÃ¤hÃ¤-Herttua'''
+'''Juho Vähä-Herttua'''
 ;<mantis>116</mantis>
 ;<mantis>168</mantis>
 ;<mantis>1105</mantis>

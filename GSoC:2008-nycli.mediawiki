@@ -1,6 +1,6 @@
 {{GSoCProject
 |student=[[user:greafine|Igor Ribeiro de Assis]]
-|mentor=[[user:theefer|SÃ©bastien Cevey]]
+|mentor=[[user:theefer|Sébastien Cevey]]
 |cmilestone=[[Summer of Code 2008/nycli/Async-Sync mode|Async-sync mode]]
 |nmilestone=[[Summer of Code 2008/nycli/Configuration file support|Configuration file support]]
 |description=

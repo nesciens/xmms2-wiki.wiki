@@ -23,7 +23,7 @@ to describe in details the syntax of the patterns. For now, you can simply
 stick to the following, simple use of the pattern syntax:
 
  PATTERN := FILTER PATTERN
- FILTER  := property:value | value | Ã¸
+ FILTER  := property:value | value | ø
 
 where property is the name of any media property (artist, album,
 tracknr, etc). If the property is omitted, the value is searched in

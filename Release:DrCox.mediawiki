@@ -72,7 +72,7 @@ No big changes for the API in this release. Some additions were made.
 * {{Bug|612}} -  Extract year from APEv2 tags.
 * {{Bug|618}} -  in xmms2 list only increase total_playtime with valid values.
 * {{Bug|382}} -  Don't mix async/sync in xmms2 cli status
-'''Juho VÃ¤hÃ¤-Herttua'''
+'''Juho Vähä-Herttua'''
 * {{Bug|608}} -  Fix faad plugin to handle MusicBrainz tags.
 '''Sebastien Cevey'''
 * {{Bug|615}} -  xmmsc_init now takes a const char* instead of a char*.
@@ -88,7 +88,7 @@ No big changes for the API in this release. Some additions were made.
 * {{Bug|600}} - Ruby bindings for the new mediainfo reader calls.
 '''Tobias Nygren'''
 * {{Bug|619}} -  HP-UX portability.
-'''Tobias RundstrÃ¶m'''
+'''Tobias Rundström'''
 * {{Bug|579}} -  Add topsongs command to CLI client.
 * {{Bug|580}} -  Let callback based plugins propagate error from the status_method.
 * {{Bug|590}} -  Check medialib id before adding it to playlist.

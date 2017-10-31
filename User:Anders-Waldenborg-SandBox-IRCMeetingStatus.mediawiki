@@ -9,7 +9,7 @@
 |
 |
 |-
-|[[SÃ©bastien Cevey | theefer]]
+|[[Sébastien Cevey | theefer]]
 |
 |
 * Fix remaining FIXME's in [[Collections | collection]] code (details)

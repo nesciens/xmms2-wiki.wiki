@@ -2,7 +2,7 @@
 |name=Promoe
 |image=Client-Promoe.png
 |author=Thomas Frauendorfer
-|author2=Tobias RundstrÃ¶m
+|author2=Tobias Rundström
 |author3=Daniel Svensson
 |website=[http://git.xmms2.org git.xmms2.org]
 |version=0.1.1
