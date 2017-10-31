@@ -1,5 +1,3 @@
-__NOTOC__
-__NOEDITSECTION__
 = XMMS2 - The Cross-platform Music Multiplexing System =
 
 <div class="split-half">

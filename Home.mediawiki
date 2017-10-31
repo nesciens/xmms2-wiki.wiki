@@ -1,5 +1,3 @@
-__NOTOC__
-__NOEDITSECTION__
 
 === Get Started! ===
 [[Getting Started|Getting started]] with XMMS2 is as easy as: [[Download XMMS2|download]], [[Install instructions|install]], [[Using the application|use]]!

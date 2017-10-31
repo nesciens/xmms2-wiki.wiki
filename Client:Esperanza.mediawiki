@@ -1,4 +1,3 @@
-__NOTOC__
 {{Client | name=Esperanza| author=Tobias Rundström| website=(this page)| version=0.4.0| devlanguage=C++| ui=Qt4| screenshots=See [[#Features|below]]| description=
 == Intro ==
 Esperanza is a client written with C++ / Qt4 and aims to be cross-platform goodness for everyone. The client is written by [[User:TobiasRundström|Tobias Rundström]].
