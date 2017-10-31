@@ -1,4 +1,0 @@
-{{warning
- | caption = Confirm your e-mailaddress
- | msg = We will not accept this change before you confirm your e-mailaddress. You can confirm your e-mailaddress from [[Special:Preferences| {{int:mypreferences}}]].
-}}
