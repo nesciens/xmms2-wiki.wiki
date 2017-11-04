@@ -4,7 +4,7 @@
 * Next milestone: ''add link to next milestone here''
 
 ''add description here''
-[[{{PAGENAME}}/Details|Detailed description of project]]
+[[GSoC:2008 New medialib backend/Details|Detailed description of project]]
 
 
 ''add links to other subpages here''

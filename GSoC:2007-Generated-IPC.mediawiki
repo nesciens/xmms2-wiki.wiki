@@ -8,7 +8,7 @@ A high-level description of this functionality would be created and used to gene
 The server-side consists of generating code that can serialize/deserialize commands and arguments from the client side and properly dispatch them to the correct code inside the server.
 
 I will then need to test the C binding extensively for problems as the rest of the bindings depend on its correctness. The language I will be using for generating the code is Python.
-[[{{PAGENAME}}/Details|Detailed description of project]]
+[[GSoC:2007 Generated IPC/Details|Detailed description of project]]
 
 ...
 [http://thisnukes4u.net/blog/archives/cat_2/index.html Project blog]

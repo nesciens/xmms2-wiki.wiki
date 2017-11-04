@@ -9,7 +9,7 @@ providing a very powerful command-line interface, and new ideas
 are always welcome! The base code is ready, but not all commands
 are yet implemented, options must be added, along with
 configuration file support, advanced search pattern, etc.
-[[{{PAGENAME}}/Details|Detailed description of project]]
+[[GSoC:2008 nycli/Details|Detailed description of project]]
 
 
 *[[Summer of Code 2008/nycli/Roadmap|Roadmap]]

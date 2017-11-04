@@ -13,7 +13,7 @@ I believe that focusing on a language-agnostic model will make
 developers more likely to implement tests since it won't require them to
 write a test in a language that they are uncomfortable with or isn't
 suited for that sort of test.
-[[{{PAGENAME}}/Details|Detailed description of project]]
+[[GSoC:2007 Testing Framework/Details|Detailed description of project]]
 
 ...
 Link to blog here
