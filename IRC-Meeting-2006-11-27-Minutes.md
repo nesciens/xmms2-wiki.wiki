@@ -3,14 +3,14 @@ Status
 
 | Who                                  | DONE                            | TODO                                                                          | BLOCKED                                                         | DISCUSS                  |
 |--------------------------------------|---------------------------------|-------------------------------------------------------------------------------|-----------------------------------------------------------------|--------------------------|
-| [[anders|User:Anders Waldenborg]]    | Built XMMS2 for Neuros OSD.     | NMS output plugin                                                             |                                                                 | "stable" fork?           |
-| [[tru|Tobias Rundstr&ouml;m]]        | Various fixes for DrHouse-TEST1 | <ul><li>DrHouse TEST2</li><li>Waf integration</li><li>Esperanza 0.3</li></ul> | <ul><li>DrHouse</li><li>xmmsclient++ with collections</li></ul> | Anything more for TEST2? |
-| [[dangertools|Georg Schild]]         |                                 |                                                                               |                                                                 |
-| [[puzzles|User:Puzzles]]             |                                 |                                                                               |                                                                 |
-| [[theefer|S&eacute;bastien Cevey]]   |                                 | Review nesciens' patch for <mantis>1265</mantis>                              |                                                                 |                          |
-| [[tilman|User:Tilman Sauerbeck]]     |                                 |                                                                               |                                                                 |
-| [[nano|User:Daniel Svensson]]        |                                 | <ul><li>Last.FM browsing</li><li>Win32 build script updates</li></ul>         | <ul><li>browsing API</li><li>Waf</li></ul>                      |                          |
-| [[DraX|User:Alexander Botero Lowry]] | tested XMMS2 with libthr        | make XMMS2 FreeBSD port bitch if sqlite3 isn't compiled with threading        |                                                                 |                          |
+| [[anders\|User:Anders Waldenborg]]    | Built XMMS2 for Neuros OSD.     | NMS output plugin                                                             |                                                                 | "stable" fork?           |
+| [[tru\|Tobias Rundstr&ouml;m]]        | Various fixes for DrHouse-TEST1 | <ul><li>DrHouse TEST2</li><li>Waf integration</li><li>Esperanza 0.3</li></ul> | <ul><li>DrHouse</li><li>xmmsclient++ with collections</li></ul> | Anything more for TEST2? |
+| [[dangertools\|Georg Schild]]         |                                 |                                                                               |                                                                 |
+| [[puzzles\|User:Puzzles]]             |                                 |                                                                               |                                                                 |
+| [[theefer\|S&eacute;bastien Cevey]]   |                                 | Review nesciens' patch for <mantis>1265</mantis>                              |                                                                 |                          |
+| [[tilman\|User:Tilman Sauerbeck]]     |                                 |                                                                               |                                                                 |
+| [[nano\|User:Daniel Svensson]]        |                                 | <ul><li>Last.FM browsing</li><li>Win32 build script updates</li></ul>         | <ul><li>browsing API</li><li>Waf</li></ul>                      |                          |
+| [[DraX\|User:Alexander Botero Lowry]] | tested XMMS2 with libthr        | make XMMS2 FreeBSD port bitch if sqlite3 isn't compiled with threading        |                                                                 |                          |
 
 Topics
 ------

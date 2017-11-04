@@ -3,10 +3,10 @@ Status
 
 | Who                               | DONE                                                                         | TODO                                                          | BLOCKED                     | DISCUSS                                                             |
 |-----------------------------------|------------------------------------------------------------------------------|---------------------------------------------------------------|-----------------------------|---------------------------------------------------------------------|
-| [[anders|User:Anders Waldenborg]] | <ul><li>merged some stuff</li><li>cleaned up GME</li><li>vis stuff</li></ul> | <ul><li>finish vis merge</li><li>[[GSoC|GSoC:2008]]</li></ul> |                             | blockers in [[nesciens|User:nesciens]]' sqlite optimizations branch |
-| [[puzzles|User:puzzles]]          |                                                                              | propdict\#inspect                                             |                             |                                                                     |
-| [[FoPref|User:ypnos]]             | up-to-date vis stuff in my tree                                              | work on the vis TODO                                          |                             | vis client disconnect handling                                      |
-| [[rafl|User:rafl]]                | <mantis>1927</mantis>                                                        |                                                               | making it user-configurable |                                                                     |
+| [[anders\|User:Anders Waldenborg]] | <ul><li>merged some stuff</li><li>cleaned up GME</li><li>vis stuff</li></ul> | <ul><li>finish vis merge</li><li>[[GSoC\|GSoC:2008]]</li></ul> |                             | blockers in [[nesciens\|User:nesciens]]' sqlite optimizations branch |
+| [[puzzles\|User:puzzles]]          |                                                                              | propdict\#inspect                                             |                             |                                                                     |
+| [[FoPref\|User:ypnos]]             | up-to-date vis stuff in my tree                                              | work on the vis TODO                                          |                             | vis client disconnect handling                                      |
+| [[rafl\|User:rafl]]                | <mantis>1927</mantis>                                                        |                                                               | making it user-configurable |                                                                     |
 
 Topics
 ------

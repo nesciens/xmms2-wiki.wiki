@@ -3,10 +3,10 @@ Status
 
 | Who                               | DONE                       | TODO                                                                                | BLOCKED                             | DISCUSS                                              |
 |-----------------------------------|----------------------------|-------------------------------------------------------------------------------------|-------------------------------------|------------------------------------------------------|
-| [[anders|User:Anders Waldenborg]] | merged stuff, OSD mainloop | Python docs                                                                         |                                     | Pyrex                                                |
-| [[puzzles|User:Puzzles]]          |                            |                                                                                     |                                     |                                                      |
-| [[dangertools|Georg Schild]]      |                            |                                                                                     | <ul><li>waf</li><li>exams</li></ul> |                                                      |
-| [[Rafl|Florian Ragwitz]]          |                            | <ul><li>MPD bridge</li><li>pir/pasm bindings</li><li>Java/Waf integration</li></ul> | exams                               | <ul><li>testing</li><li>libxmmsclient-easy</li></ul> |
+| [[anders\|User:Anders Waldenborg]] | merged stuff, OSD mainloop | Python docs                                                                         |                                     | Pyrex                                                |
+| [[puzzles\|User:Puzzles]]          |                            |                                                                                     |                                     |                                                      |
+| [[dangertools\|Georg Schild]]      |                            |                                                                                     | <ul><li>waf</li><li>exams</li></ul> |                                                      |
+| [[Rafl\|Florian Ragwitz]]          |                            | <ul><li>MPD bridge</li><li>pir/pasm bindings</li><li>Java/Waf integration</li></ul> | exams                               | <ul><li>testing</li><li>libxmmsclient-easy</li></ul> |
 ||
 
 Topics
