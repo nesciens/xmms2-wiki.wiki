@@ -175,7 +175,9 @@ Static data members:
  xmmsc_result_t *xmmsc_broadcast_configval_changed (xmmsc_connection_t *c);
 
 === Stats ===
-{{Update}}
+'''This article or section needs to be updated.'''
+Parts of this article or section have been identified as no longer being up to date. Please update the article to reflect recent events, and remove this text when finished.
+
 
 === Medialib ===
 Static methods:
@@ -214,7 +216,10 @@ Static data members:
 * binstring data[string keys]<br>readonly
 
 === Service client registration API ===
-{{Update}}
+'''This article or section needs to be updated.'''
+Parts of this article or section have been identified as no longer being up to date. Please update the article to reflect recent events, and remove this text when finished.
+
 
 === Collections ===
-{{Update}}
+'''This article or section needs to be updated.'''
+Parts of this article or section have been identified as no longer being up to date. Please update the article to reflect recent events, and remove this text when finished.

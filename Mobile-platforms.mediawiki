@@ -2,5 +2,6 @@ Since XMMS2 is designed to be as portable as possible, it should be able to run 
 
 <!-- This page should be moved out of the 'Developer ideas' category if it becomes substantial, perhaps into 'Technical details' -->
 
-{{Gee-whiz}}
+''This is a '''"Gee-whiz, it would be nice"''' page. You can help XMMS2 by implementing the ideas outlined here.''
+
 

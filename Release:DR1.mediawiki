@@ -17,10 +17,10 @@ http://prdownloads.sourceforge.net/xmms2/xmms2-0.1DR1.tar.gz
 * Fix [[Component:Medialib | Medialib]] logging
 * Fix ''python_loop'' in python bindings
 * ''Maybe'' fix ''scons install'' hang issue
-* Don't quit when we don't get the output inited {{Bug|157}}
-* Fix so that we don't crash on quit {{Bug|158}}
+* Don't quit when we don't get the output inited Bug <mantis>157</mantis>
+* Fix so that we don't crash on quit Bug <mantis>158</mantis>
 * FLAC updated to sample_t
-* Fix include files {{Bug|93}}
+* Fix include files Bug <mantis>93</mantis>
 
 === 2005-04-20 ===
 * Huge debug message cleanup

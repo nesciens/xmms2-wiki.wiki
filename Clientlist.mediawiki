@@ -6,66 +6,120 @@ All current clients should be found here, but not every entry in this list is up
 
 {| class="wikitable"
 !                  Name         || Kind || Language || Status || Description
-{{ClientTableEntry|Abraca       | Graphical / GTK | C | in development | Usable client with collection support }}
-{{ClientTableEntry|ccx2         | Console / ncurses | Python | development stalled (2010-03) | Customizable console client with good support for playlists and searching }}
-{{ClientTableEntry|daixmms2client | Graphical / Qt5 | Python | in development (2016) | Simple client designed to easily manage playlists with 15 band equalizer and id3 tag editing}}
-{{ClientTableEntry|eq           | Graphical / GTK | Python | in development | Simple equalizer frontend }}
-{{ClientTableEntry|Etude        | Graphical / GTK | Python | in development | Client with graphical collection editor }}
-{{ClientTableEntry|Euphoria     | Graphical / EFL | Ruby | rewrite | Slick themeable client }}
-{{ClientTableEntry|Flexmms2     | Graphical / GTK | Python | development stalled (2010-03) | Main goal is to create a powerful and customizable mediabrowser (already usable) }}
-{{ClientTableEntry|GIMME        | Emacs-based | Elisp | in development | Client that focuses on dealing with collections }}
-{{ClientTableEntry|gkrellxmms2  | GKrellM2 Plugin | C | in development | feature-rich enhancement of GKrellM2 }}
-{{ClientTableEntry|gxmms2       | Graphical / GTK | C | in development | Lightweight, basic player with playlist editor }}
-{{ClientTableEntry|Harald       | Mobile Phone / Bluetooth | JavaME/C | in development | Player running on Java capable mobile phone }}
-{{ClientTableEntry|j. xmms(2)viewer | console / curses | C++ | development stalled (2010-12) | simple playlist viewer (no editing) }}
-{{ClientTableEntry|Konfetka     | Graphical / Qt4 | C++ | in development | The kid of XMMS1 and Amarok that spent too much time around Yakuake. }}
-{{ClientTableEntry|kuechenstation| console / curses | Python | in development | text mode client with scrolling title, playlist and medialib query }}
-{{ClientTableEntry|LWXC         | Graphical / GTK | Python | in development | Client with focus on Keyboard usability. }}
-{{ClientTableEntry|LXMusic      | Graphical / GTK | C | development stalled (2010-04) | Very simple player, integrated into LXDE }}
-{{ClientTableEntry|nymp         | console / curses | Python | in development | A graphical cli client providing a tree view on your collection.  }}
-{{ClientTableEntry|Octopus      | Graphical / GTK | C, Javascript | in development | Intuitive graphical client based on browsing album art }}
-{{ClientTableEntry|Oritide      | Handheld / Web | Python, Javascript (Sproutcore) | development stalled (2010-08) | Mobile web client for iPhone and Android devices }}
-{{ClientTableEntry|Promoe       | Graphical / QT4 (Skinnable) | C++ | development stalled (2010-03) | Clone of classic Winamp / XMMS }}
-{{ClientTableEntry|Remuco       | Mobile Phone / MIDP | JavaME, Python | in development | Remote control of XMMS2 with mobile devices supporting Bluetooth or WiFi and JavaME }}
-{{ClientTableEntry|SeaSerpent   | Graphical / QT4 | Python | development stalled (2010-09) | In version 1.0; stable - should not crash.  Always in development since always looking for new features ;-) }}
-{{ClientTableEntry|shelfelf | Browser / Webclient | PHP, JavaScript | development stalled (2011-11) | complex web interface designed for tablets like the iPad, but working in most browsers }}
-{{ClientTableEntry|sisy         | Console | C | development stalled (2010-08) | Simple syntax collection pattern parser }}
-{{ClientTableEntry|Sonus        | Graphical / QT4 | Python | development stalled (2010-02) | Simple, yet full-featured player }}
-{{ClientTableEntry|Spring       | Graphical / Qt4 | Python | development stalled (2010-03) | multi-featured client with different media browsers }}
-{{ClientTableEntry|XMMS2 CLI client| console | C | in development | feature-rich, basic client that comes with XMMS2 }}
-{{ClientTableEntry|xmms2swi     | Browser / Webclient | PHP | development stalled (2010-04) | Simple web interface, small and works well with ALL browsers! }}
-{{ClientTableEntry|XMMS2tray    | Tray Icon / GTK | Python | development stalled (2010-11) | *nix GTK+2 system tray integration }}
-{{ClientTableEntry|xmms2-xaw    | Graphical / Xaw | C | in development | Lightweight with a player and a playlist window  }}
+|-
+| [[Client:Abraca|Abraca]] || Graphical / GTK || C || in development || Usable client with collection support
+|-
+| [[Client:ccx2|ccx2]] || Console / ncurses || Python || development stalled (2010-03) || Customizable console client with good support for playlists and searching
+|-
+| [[Client:daixmms2client|daixmms2client]] || Graphical / Qt5 || Python || in development (2016) || Simple client designed to easily manage playlists with 15 band equalizer and id3 tag editing
+|-
+| [[Client:eq|eq]] || Graphical / GTK || Python || in development || Simple equalizer frontend
+|-
+| [[Client:Etude|Etude]] || Graphical / GTK || Python || in development || Client with graphical collection editor
+|-
+| [[Client:Euphoria|Euphoria]] || Graphical / EFL || Ruby || rewrite || Slick themeable client
+|-
+| [[Client:Flexmms2|Flexmms2]] || Graphical / GTK || Python || development stalled (2010-03) || Main goal is to create a powerful and customizable mediabrowser (already usable)
+|-
+| [[Client:GIMME|GIMME]] || Emacs-based || Elisp || in development || Client that focuses on dealing with collections
+|-
+| [[Client:gkrellxmms2|gkrellxmms2]] || GKrellM2 Plugin || C || in development || feature-rich enhancement of GKrellM2
+|-
+| [[Client:gxmms2|gxmms2]] || Graphical / GTK || C || in development || Lightweight, basic player with playlist editor
+|-
+| [[Client:Harald|Harald]] || Mobile Phone / Bluetooth || JavaME/C || in development || Player running on Java capable mobile phone
+|-
+| [[Client:j. xmms(2)viewer|j. xmms(2)viewer]] || console / curses || C++ || development stalled (2010-12) || simple playlist viewer (no editing)
+|-
+| [[Client:Konfetka|Konfetka]] || Graphical / Qt4 || C++ || in development || The kid of XMMS1 and Amarok that spent too much time around Yakuake.
+|-
+| [[Client:kuechenstation|kuechenstation]] || console / curses || Python || in development || text mode client with scrolling title, playlist and medialib query
+|-
+| [[Client:LWXC|LWXC]] || Graphical / GTK || Python || in development || Client with focus on Keyboard usability.
+|-
+| [[Client:LXMusic|LXMusic]] || Graphical / GTK || C || development stalled (2010-04) || Very simple player, integrated into LXDE
+|-
+| [[Client:nymp|nymp]] || console / curses || Python || in development || A graphical cli client providing a tree view on your collection.
+|-
+| [[Client:Octopus|Octopus]] || Graphical / GTK || C, Javascript || in development || Intuitive graphical client based on browsing album art
+|-
+| [[Client:Oritide|Oritide]] || Handheld / Web || Python, Javascript (Sproutcore) || development stalled (2010-08) || Mobile web client for iPhone and Android devices
+|-
+| [[Client:Promoe|Promoe]] || Graphical / QT4 (Skinnable) || C++ || development stalled (2010-03) || Clone of classic Winamp / XMMS
+|-
+| [[Client:Remuco|Remuco]] || Mobile Phone / MIDP || JavaME, Python || in development || Remote control of XMMS2 with mobile devices supporting Bluetooth or WiFi and JavaME
+|-
+| [[Client:SeaSerpent|SeaSerpent]] || Graphical / QT4 || Python || development stalled (2010-09) || In version 1.0; stable - should not crash.  Always in development since always looking for new features ;-)
+|-
+| [[Client:shelfelf|shelfelf]] || Browser / Webclient || PHP, JavaScript || development stalled (2011-11) || complex web interface designed for tablets like the iPad, but working in most browsers
+|-
+| [[Client:sisy|sisy]] || Console || C || development stalled (2010-08) || Simple syntax collection pattern parser
+|-
+| [[Client:Sonus|Sonus]] || Graphical / QT4 || Python || development stalled (2010-02) || Simple, yet full-featured player
+|-
+| [[Client:Spring|Spring]] || Graphical / Qt4 || Python || development stalled (2010-03) || multi-featured client with different media browsers
+|-
+| [[Client:XMMS2 CLI client|XMMS2 CLI client]] || console || C || in development || feature-rich, basic client that comes with XMMS2
+|-
+| [[Client:xmms2swi|xmms2swi]] || Browser / Webclient || PHP || development stalled (2010-04) || Simple web interface, small and works well with ALL browsers!
+|-
+| [[Client:XMMS2tray|XMMS2tray]] || Tray Icon / GTK || Python || development stalled (2010-11) || *nix GTK+2 system tray integration
+|-
+| [[Client:xmms2-xaw|xmms2-xaw]] || Graphical / Xaw || C || in development || Lightweight with a player and a playlist window
 |}
 
 = Stalled =
 
 {| class="wikitable"
 !                  Name         || Kind || Language || Status || Description
-{{ClientTableEntry|Azucar        | Graphical / GTK | Python | development stalled (2012-04) | A Minimalist XMMS2 Client }}
-{{ClientTableEntry|Muxic        | Graphical / Cocoa | Obj-C | development stalled (2009-11) | Minimal windowshade for Mac OS X }}
-{{ClientTableEntry|xmms2-cdinfo | Console | C++ | development stalled (2012-09) | CD database client, updates cdda:// medialib entries}}
-{{ClientTableEntry|xmms2-hotkey | Hotkeys (X11/console) | C++ | stable (since 2009-08) | Control XMMS2 via X11 and/or console keys/mouse, supports multi-key combinations }}
-{{ClientTableEntry|Azrael       | Graphical / GTK | C | development stalled (2009-07) | Basic player with nice additions }}
-{{ClientTableEntry|lagn         | Emacs Mode | emacs-lisp | development stalled (2009-07) | Control XMMS2 within emacs }}
-{{ClientTableEntry|gx2ctl       | Gnome x2 control | C | development stalled (2009-01) - "works for her" | the Drag'n'Drop client for your girlfriend }}
-{{ClientTableEntry|JukX         | Graphical / GTK | Python | development stalled (2009-01) | touchscreen orientated  concept }}
-{{ClientTableEntry|SAXm2s       | Graphical / QT | Python | development stalled (2008-10) | Simplicistic player }}
-{{ClientTableEntry|vimxmms2     | Vim Plugin | Python | development stalled (2008-09) | A XMMS2 client for Vim }}
-{{ClientTableEntry|GNOME Do     | GNOME Do plugin| C# | development stalled (2008-07) | Allows xmms2 to be accessed and controlled by GNOME Do }}
-{{ClientTableEntry|Crystalxmms  | Graphical | Java | development stalled (2008-02) | Look based on crystal icons }}
-{{ClientTableEntry|Insanity     | Graphical / GTK | Python | development stalled (2007-11) | Simple but complete player }}
-{{ClientTableEntry|Chalyx       | Library | Python | development stalled (2007-10) | Flexible modular library for XMMS2/MPD clients }}
-{{ClientTableEntry|XmmsDeskbar  | Gnome Deskbar Plugin | Python | development stalled (2007-10) | When typing in the input field of deskbar, albums, songs and artists are queried }}
-{{ClientTableEntry|Esperanza    | Graphical / QT4 | C++ | development stalled (2007-08) | Lightweight, basic player }}
-{{ClientTableEntry|Blastwave    | Graphical / GTK | C | development stalled (2007-06)| Experimental XMMS2 client }}
-{{ClientTableEntry|Sopran       | Graphical / GTK | Ruby | development stalled (2007-06) | Simple player with plugin system }}
-{{ClientTableEntry|gx2osd       | On-Screen Display (GTK) | C++ | development stalled (2007-05) | Skinnable on-screen display }}
-{{ClientTableEntry|radiobar     | Graphical / GTK | Ruby | development stalled (2007-05) | Simple toolbar for radio dj usage. }}
-{{ClientTableEntry|Cocopapa     | Console | C | development stalled (2007-04) | Complex Collection Pattern Parser }}
-{{ClientTableEntry|Eloquence    | Plugin for E17 | C | development stalled (2006-12) | themeable desktop module }}
-{{ClientTableEntry|snett        | Graphical / GTK | Ruby | development stalled (2006-10) | Desktop icon providing simple operations }}
-{{ClientTableEntry|TurboX2      | Browser / Webclient | Python, JS | development stalled (2006-ish) | Lets you control XMMS2 via your Webbrowser }}
+|-
+| [[Client:Azucar|Azucar]] || Graphical / GTK || Python || development stalled (2012-04) || A Minimalist XMMS2 Client
+|-
+| [[Client:Muxic|Muxic]] || Graphical / Cocoa || Obj-C || development stalled (2009-11) || Minimal windowshade for Mac OS X
+|-
+| [[Client:xmms2-cdinfo|xmms2-cdinfo]] || Console || C++ || development stalled (2012-09) || CD database client, updates cdda:// medialib entries
+|-
+| [[Client:xmms2-hotkey|xmms2-hotkey]] || Hotkeys (X11/console) || C++ || stable (since 2009-08) || Control XMMS2 via X11 and/or console keys/mouse, supports multi-key combinations
+|-
+| [[Client:Azrael|Azrael]] || Graphical / GTK || C || development stalled (2009-07) || Basic player with nice additions
+|-
+| [[Client:lagn|lagn]] || Emacs Mode || emacs-lisp || development stalled (2009-07) || Control XMMS2 within emacs
+|-
+| [[Client:gx2ctl|gx2ctl]] || Gnome x2 control || C || development stalled (2009-01) - "works for her" || the Drag'n'Drop client for your girlfriend
+|-
+| [[Client:JukX|JukX]] || Graphical / GTK || Python || development stalled (2009-01) || touchscreen orientated  concept
+|-
+| [[Client:SAXm2s|SAXm2s]] || Graphical / QT || Python || development stalled (2008-10) || Simplicistic player
+|-
+| [[Client:vimxmms2|vimxmms2]] || Vim Plugin || Python || development stalled (2008-09) || A XMMS2 client for Vim
+|-
+| [[Client:GNOME Do|GNOME Do]] || GNOME Do plugin || C# || development stalled (2008-07) || Allows xmms2 to be accessed and controlled by GNOME Do
+|-
+| [[Client:Crystalxmms|Crystalxmms]] || Graphical || Java || development stalled (2008-02) || Look based on crystal icons
+|-
+| [[Client:Insanity|Insanity]] || Graphical / GTK || Python || development stalled (2007-11) || Simple but complete player
+|-
+| [[Client:Chalyx|Chalyx]] || Library || Python || development stalled (2007-10) || Flexible modular library for XMMS2/MPD clients
+|-
+| [[Client:XmmsDeskbar|XmmsDeskbar]] || Gnome Deskbar Plugin || Python || development stalled (2007-10) || When typing in the input field of deskbar, albums, songs and artists are queried
+|-
+| [[Client:Esperanza|Esperanza]] || Graphical / QT4 || C++ || development stalled (2007-08) || Lightweight, basic player
+|-
+| [[Client:Blastwave|Blastwave]] || Graphical / GTK || C || development stalled (2007-06) || Experimental XMMS2 client
+|-
+| [[Client:Sopran|Sopran]] || Graphical / GTK || Ruby || development stalled (2007-06) || Simple player with plugin system
+|-
+| [[Client:gx2osd|gx2osd]] || On-Screen Display (GTK) || C++ || development stalled (2007-05) || Skinnable on-screen display
+|-
+| [[Client:radiobar|radiobar]] || Graphical / GTK || Ruby || development stalled (2007-05) || Simple toolbar for radio dj usage.
+|-
+| [[Client:Cocopapa|Cocopapa]] || Console || C || development stalled (2007-04) || Complex Collection Pattern Parser
+|-
+| [[Client:Eloquence|Eloquence]] || Plugin for E17 || C || development stalled (2006-12) || themeable desktop module
+|-
+| [[Client:snett|snett]] || Graphical / GTK || Ruby || development stalled (2006-10) || Desktop icon providing simple operations
+|-
+| [[Client:TurboX2|TurboX2]] || Browser / Webclient || Python, JS || development stalled (2006-ish) || Lets you control XMMS2 via your Webbrowser
 
 |}
 
@@ -73,20 +127,34 @@ All current clients should be found here, but not every entry in this list is up
 
 {| class="wikitable"
 !                  Name         || Kind || Language || Status || Description
-{{ClientTableEntry|lxmms2       | IR remote control (LIRC) | C | in development | Control XMMS2 with your remote control }}
-{{ClientTableEntry|Wmxmms2      | Dockapp | C | stable | Client dockapp for WindowMaker or any other dockapp-capable windowmanager }}
-{{ClientTableEntry|x2c          | console | ruby | stable (since 2007-06) | little rubyistic console client with advanced features}}
-{{ClientTableEntry|XMMS2Musica  | Graphical / Cairo (skinnable) | Python | in development | Template-alike simple skinned player }}
-{{ClientTableEntry|xmms2-mpris-bridge| console / dbus | Python | in development | Provides a MPRIS interface for XMMS2 }}
-{{ClientTableEntry|xmms2-notify| Graphical / libnotify | C | in development | Provides desktop notifications }}
-{{ClientTableEntry|xmms2-osd| On-Screen Display / XOSD | Python | rewrite, in development | Simple song info on-screen display }}
-{{ClientTableEntry|xmms2-pidgin| Pidgin Plugin | C | mostly stable | Pidgin plugin to display current song }}
-{{ClientTableEntry|xmms2-web| Browser / Webclient | Python | mostly stable | Web 1.0 interface suitable for text clients. }}
-{{ClientTableEntry|xmms2_jump| Quick Search (GTK/curses) | C++ | in development | Let's you search your playlist in real time. }}
-{{ClientTableEntry|XMMS2-Scrobbler| AudioScrobbler | Ruby | in development | Submits playing data to AudioScrobbler/Last.FM }}
-{{ClientTableEntry|XMMS2 Webterface| Browser / Webclient | Ruby | in development | eRuby templated, skinnable, simple web 1.0 client}}
-{{ClientTableEntry|Xmms Weighted Shuffle| Non Interactive/Playlist | Ruby | in development | Manage a playlist as a party shuffle with complex rules  }}
-{{ClientTableEntry|PBXMMS2client| Graphical | C++ | in development | Client for control XMMS2 on PocketBook e-book readers  }}
+|-
+| [[Client:lxmms2|lxmms2]] || IR remote control (LIRC) || C || in development || Control XMMS2 with your remote control
+|-
+| [[Client:Wmxmms2|Wmxmms2]] || Dockapp || C || stable || Client dockapp for WindowMaker or any other dockapp-capable windowmanager
+|-
+| [[Client:x2c|x2c]] || console || ruby || stable (since 2007-06) || little rubyistic console client with advanced features
+|-
+| [[Client:XMMS2Musica|XMMS2Musica]] || Graphical / Cairo (skinnable) || Python || in development || Template-alike simple skinned player
+|-
+| [[Client:xmms2-mpris-bridge|xmms2-mpris-bridge]] || console / dbus || Python || in development || Provides a MPRIS interface for XMMS2
+|-
+| [[Client:xmms2-notify|xmms2-notify]] || Graphical / libnotify || C || in development || Provides desktop notifications
+|-
+| [[Client:xmms2-osd|xmms2-osd]] || On-Screen Display / XOSD || Python || rewrite, in development || Simple song info on-screen display
+|-
+| [[Client:xmms2-pidgin|xmms2-pidgin]] || Pidgin Plugin || C || mostly stable || Pidgin plugin to display current song
+|-
+| [[Client:xmms2-web|xmms2-web]] || Browser / Webclient || Python || mostly stable || Web 1.0 interface suitable for text clients.
+|-
+| [[Client:xmms2_jump|xmms2_jump]] || Quick Search (GTK/curses) || C++ || in development || Let's you search your playlist in real time.
+|-
+| [[Client:XMMS2-Scrobbler|XMMS2-Scrobbler]] || AudioScrobbler || Ruby || in development || Submits playing data to AudioScrobbler/Last.FM
+|-
+| [[Client:XMMS2 Webterface|XMMS2 Webterface]] || Browser / Webclient || Ruby || in development || eRuby templated, skinnable, simple web 1.0 client
+|-
+| [[Client:Xmms Weighted Shuffle|Xmms Weighted Shuffle]] || Non Interactive/Playlist || Ruby || in development || Manage a playlist as a party shuffle with complex rules
+|-
+| [[Client:PBXMMS2client|PBXMMS2client]] || Graphical || C++ || in development || Client for control XMMS2 on PocketBook e-book readers
 |}
 
 = Unknown State =
@@ -96,19 +164,32 @@ Please move the following clients according to their actual state!
 
 {| class="wikitable"
 ! Name || Kind || Language || Status || Description
-{{ClientTableEntry|AlbumThing| Graphical / GTK | Python | website unreachable | Simple, Album oriented client }}
-{{ClientTableEntry|Camio| Graphical / GTK | Python | website unreachable | Small dock with basic commands }}
-{{ClientTableEntry|ixmms2| Irssi Plugin | Perl | website unreachable | Control and query xmms2 within irssi }}
-{{ClientTableEntry|juxtapose| Graphical / GTK | Python | development stalled(?) | very simple, basic player }}
-{{ClientTableEntry|perlamp| ? | ? | Vaporware? | should be a front-end supporting Wxxamp modern skins }}
-{{ClientTableEntry|Shellac| Graphical / GTK | Python | Last update over two years ago | highly customizable player }}
-{{ClientTableEntry|xmms2_blue| Mobile Phone / Bluetooth | C | probably abandoned | Player working with SonyEriccson mobile phone }}
-{{ClientTableEntry|XMMS2-AMP| Graphical / Skinnable | ? | vaporware | Resembles good ol' XMMS }}
-{{ClientTableEntry|exmms2| Graphical/ EWL/EFL | C | website password locked? | usable, but edit makefile, basic functionality }}
-{{ClientTableEntry|xmms2joystick| Joystick | C | website unreachable | Control XMMS2 with a joystick device }}
-{{ClientTableEntry|Dabra| Graphical / libnotify | C | website unreachable | Provides desktop notifications }}
-{{ClientTableEntry|EkoXMMS2| X-Chat Plugin | C | webiste overwritten? | Small player integrated into X-Chat }}
-{{ClientTableEntry|xmms2Plugin| Plugin for irssi | C++ | website unreachable | Control and query xmms2 within irssi }}
+|-
+| [[Client:AlbumThing|AlbumThing]] || Graphical / GTK || Python || website unreachable || Simple, Album oriented client
+|-
+| [[Client:Camio|Camio]] || Graphical / GTK || Python || website unreachable || Small dock with basic commands
+|-
+| [[Client:ixmms2|ixmms2]] || Irssi Plugin || Perl || website unreachable || Control and query xmms2 within irssi
+|-
+| [[Client:juxtapose|juxtapose]] || Graphical / GTK || Python || development stalled(?) || very simple, basic player
+|-
+| [[Client:perlamp|perlamp]] || ? || ? || Vaporware? || should be a front-end supporting Wxxamp modern skins
+|-
+| [[Client:Shellac|Shellac]] || Graphical / GTK || Python || Last update over two years ago || highly customizable player
+|-
+| [[Client:xmms2_blue|xmms2_blue]] || Mobile Phone / Bluetooth || C || probably abandoned || Player working with SonyEriccson mobile phone
+|-
+| [[Client:XMMS2-AMP|XMMS2-AMP]] || Graphical / Skinnable || ? || vaporware || Resembles good ol' XMMS
+|-
+| [[Client:exmms2|exmms2]] || Graphical/ EWL/EFL || C || website password locked? || usable, but edit makefile, basic functionality
+|-
+| [[Client:xmms2joystick|xmms2joystick]] || Joystick || C || website unreachable || Control XMMS2 with a joystick device
+|-
+| [[Client:Dabra|Dabra]] || Graphical / libnotify || C || website unreachable || Provides desktop notifications
+|-
+| [[Client:EkoXMMS2|EkoXMMS2]] || X-Chat Plugin || C || webiste overwritten? || Small player integrated into X-Chat
+|-
+| [[Client:xmms2Plugin|xmms2Plugin]] || Plugin for irssi || C++ || website unreachable || Control and query xmms2 within irssi
 |}
 
 = Abandoned/Deprecated Clients =
@@ -117,23 +198,40 @@ The following clients aren't worked on anymore, and might not work out of the bo
 
 {| class="wikitable"
 ! Name || Kind || Language || Status || Description
-{{ClientTableEntry|nyello       | console, interactive | C++ | discontinued | powerful pseudo-shell interface, now being merged with the [[New_korving_CLI | new korving CLI]] }}
-{{ClientTableEntry|bluegroove| Graphical / GTK | Ruby | discontinued | Typical player with queueing support }}
-{{ClientTableEntry|fvwm2xmms| Plugin for FVWM | C | website is gone | Basic display to be integrated into FVWM desktop }}
-{{ClientTableEntry|medialib-ui| Graphical / Qt | Python | abandoned | Standalone medialib and playlist client.}}
-{{ClientTableEntry|nxmms2| console / ncurses | C | doesn't compile anymore | rudimentary player functionality }}
-{{ClientTableEntry|RXmms2| Graphical / GTK+2 (Skinnable) | Ruby | deprecated (use Euphoria) | XMMS/Winamp/BMP clone }}
-{{ClientTableEntry|SeMMiX| Graphical / GTK | C | abandonned | Client for media servers with xmms2 support. It allows to connect to several servers at the same time. }}
-{{ClientTableEntry|Shhh| Graphical / GNUStep | C | unavailable | Little Player for the GNUStep desktop }}
-{{ClientTableEntry|x2cp| console / ncurses | C++ | last version May 2006 | rudimentary player functionality }}
-{{ClientTableEntry|X4X| Graphical / XWidgets | Java | discontinued | Almost complete player, works with Java Webstart }}
-{{ClientTableEntry|xmms2curses| console / curses | C | abandoned? | curses client }}
-{{ClientTableEntry|xmms2play| Graphical / GTK | C | abandoned | Minimalist GTK2 xmms2 client written in C.}}
-{{ClientTableEntry|xmms2-shell| console | Python | abandoned | Interactive shell client for XMMS2 }}
-{{ClientTableEntry|XMMS2Curse| console / ncurses | Python | abandoned | Client with ncurses UI }}
-{{ClientTableEntry|XMMS2www| Web | PHP | vaporware | Unknown }}
-{{ClientTableEntry|XMMS2 xml-rpc| Web? | Ruby | haunted | Client that acts as an xml-rpc server }}
-{{ClientTableEntry|XMMbaSh2     | console | bash | in development | A single line bash client, enables all features of current XMMS2 CLI client}}
+|-
+| [[Client:nyello|nyello]] || console, interactive || C++ || discontinued || powerful pseudo-shell interface, now being merged with the [[New_korving_CLI | new korving CLI]]
+|-
+| [[Client:bluegroove|bluegroove]] || Graphical / GTK || Ruby || discontinued || Typical player with queueing support
+|-
+| [[Client:fvwm2xmms|fvwm2xmms]] || Plugin for FVWM || C || website is gone || Basic display to be integrated into FVWM desktop
+|-
+| [[Client:medialib-ui|medialib-ui]] || Graphical / Qt || Python || abandoned || Standalone medialib and playlist client.
+|-
+| [[Client:nxmms2|nxmms2]] || console / ncurses || C || doesn't compile anymore || rudimentary player functionality
+|-
+| [[Client:RXmms2|RXmms2]] || Graphical / GTK+2 (Skinnable) || Ruby || deprecated (use Euphoria) || XMMS/Winamp/BMP clone
+|-
+| [[Client:SeMMiX|SeMMiX]] || Graphical / GTK || C || abandonned || Client for media servers with xmms2 support. It allows to connect to several servers at the same time.
+|-
+| [[Client:Shhh|Shhh]] || Graphical / GNUStep || C || unavailable || Little Player for the GNUStep desktop
+|-
+| [[Client:x2cp|x2cp]] || console / ncurses || C++ || last version May 2006 || rudimentary player functionality
+|-
+| [[Client:X4X|X4X]] || Graphical / XWidgets || Java || discontinued || Almost complete player, works with Java Webstart
+|-
+| [[Client:xmms2curses|xmms2curses]] || console / curses || C || abandoned? || curses client
+|-
+| [[Client:xmms2play|xmms2play]] || Graphical / GTK || C || abandoned || Minimalist GTK2 xmms2 client written in C.
+|-
+| [[Client:xmms2-shell|xmms2-shell]] || console || Python || abandoned || Interactive shell client for XMMS2
+|-
+| [[Client:XMMS2Curse|XMMS2Curse]] || console / ncurses || Python || abandoned || Client with ncurses UI
+|-
+| [[Client:XMMS2www|XMMS2www]] || Web || PHP || vaporware || Unknown
+|-
+| [[Client:XMMS2 xml-rpc|XMMS2 xml-rpc]] || Web? || Ruby || haunted || Client that acts as an xml-rpc server
+|-
+| [[Client:XMMbaSh2|XMMbaSh2]] || console || bash || in development || A single line bash client, enables all features of current XMMS2 CLI client
 |}
 
 

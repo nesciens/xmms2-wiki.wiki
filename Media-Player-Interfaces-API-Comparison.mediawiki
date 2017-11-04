@@ -4,26 +4,26 @@
 ! Action !! XMMS2 !! MPD !! BMPx
 |-
 !Playback Start
-| {{EpydocXMMS|playback_start}} || {{MPDCmd|play}} || PlayCurrent
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playback_start playback_start] || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#play play] || PlayCurrent
 |-
 !Playback Stop
-| {{EpydocXMMS|playback_stop}} || {{MPDCmd|stop}} || PlayStop
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playback_stop playback_stop] || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#stop stop] || PlayStop
 |-
 !Playback Pause
-| {{EpydocXMMS|playback_pause}} || {{MPDCmd|pause}} || PlayPause
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playback_pause playback_pause] || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#pause pause] || PlayPause
 |-
 !Playback Seek Milliseconds
-| {{EpydocXMMS|playback_seek_ms}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playback_seek_ms playback_seek_ms] || ||
 |-
 !Playback Seek Seconds
-| || {{MPDCmd|seek}}/{{MPDCmd|seekid}} || Seek
+| || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#seek seek]/[http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#seekid seekid] || Seek
 |-
 !Playback Seek Samples
-| {{EpydocXMMS|playback_seek_samples}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playback_seek_samples playback_seek_samples] || ||
 |-
 !Start playback of playlist item #
-| {{EpydocXMMS|playlist_set_next}} && <br /> {{EpydocXMMS|playback_tickle}} && <br /> {{EpydocXMMS|playback_start}}
-| {{MPDCmd|play}} || PlayTrack
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playlist_set_next playlist_set_next] && <br /> [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playback_tickle playback_tickle] && <br /> [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playback_start playback_start]
+| [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#play play] || PlayTrack
 |}
 
 === Playlist control ===
@@ -32,82 +32,82 @@
 ! Action !! XMMS2 !! MPD !! BMPx
 |-
 ! Playlist Add URL
-| {{EpydocXMMS|playlist_add}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playlist_add playlist_add] || ||
 |-
 ! Playlist Add From Library
-| {{EpydocXMMS|playlist_add_id}} || {{MPDCmd|add}}/{{MPDCmd|addid}} ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playlist_add_id playlist_add_id] || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#add add]/[http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#addid addid] ||
 |-
 ! Playlist Add Multiple
 | || || AddUriList
 |-
 ! Playlist Add Recursive
-| {{EpydocXMMS|playlist_radd}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playlist_radd playlist_radd] || ||
 |-
 ! Playlist Remove
-| {{EpydocXMMS|playlist_remove}} || {{MPDCmd|delete}} ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playlist_remove playlist_remove] || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#delete delete] ||
 |-
 ! Playlist Remove Multiple
 | || || TracklistRemoveItems
 |-
 ! Playlist Remove all with ID
-| || {{MPDCmd|deleteid}} ||
+| || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#deleteid deleteid] ||
 |-
 ! Playlist Save (to URL)
-| {{EpydocXMMS|medialib_playlist_save_current}} &amp;&amp; <br /> {{EpydocXMMS|medialib_playlist_export}} || || ExportTracklist?
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#medialib_playlist_save_current medialib_playlist_save_current] &amp;&amp; <br /> [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#medialib_playlist_export medialib_playlist_export] || || ExportTracklist?
 |-
 ! Playlist Load (from URL)
-| {{EpydocXMMS|medialib_playlist_import}} &amp;&amp; <br /> {{EpydocXMMS|medialib_playlist_load}} || || (AddUriList)
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#medialib_playlist_import medialib_playlist_import] &amp;&amp; <br /> [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#medialib_playlist_load medialib_playlist_load] || || (AddUriList)
 |-
 ! Playlist Next
-| {{EpydocXMMS|playlist_set_next_rel}} &amp;&amp; {{EpydocXMMS|playback_tickle}} || {{MPDCmd|next}} || PlayNext
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playlist_set_next_rel playlist_set_next_rel] &amp;&amp; [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playback_tickle playback_tickle] || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#next next] || PlayNext
 |-
 ! Playlist Previous
-| {{EpydocXMMS|playlist_set_next_rel}} &amp;&amp; {{EpydocXMMS|playback_tickle}} || {{MPDCmd|previous}} || PlayPrev
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playlist_set_next_rel playlist_set_next_rel] &amp;&amp; [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playback_tickle playback_tickle] || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#previous previous] || PlayPrev
 |-
 ! Playlist Set Next
-| {{EpydocXMMS|playlist_set_next}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playlist_set_next playlist_set_next] || ||
 |-
 ! Playlist Set Next Relative
-| {{EpydocXMMS|playlist_set_next_rel}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playlist_set_next_rel playlist_set_next_rel] || ||
 |-
 ! Playlist go to Next
-| {{EpydocXMMS|playback_tickle}} || (implicit in next) || (implicit in PlayNext)
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playback_tickle playback_tickle] || (implicit in next) || (implicit in PlayNext)
 |-
 ! Playlist Clear
-| {{EpydocXMMS|playlist_clear}} || {{MPDCmd|clear}} ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playlist_clear playlist_clear] || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#clear clear] ||
 |-
 ! Playlist Insert URL
-| {{EpydocXMMS|playlist_insert}} || || (AddUriList)
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playlist_insert playlist_insert] || || (AddUriList)
 |-
 ! Playlist Insert From Library
-| {{EpydocXMMS|playlist_insert_id}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playlist_insert_id playlist_insert_id] || ||
 |-
 ! Playlist List
-| {{EpydocXMMS|playlist_list}} || {{MPDCmd|playlistinfo}}/{{MPDCmd|playlistid}} ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playlist_list playlist_list] || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#playlistinfo playlistinfo]/[http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#playlistid playlistid] ||
 |-
 ! Playlist Move
-| {{EpydocXMMS|playlist_move}} || {{MPDCmd|move}}/{{MPDCmd|moveid}} ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playlist_move playlist_move] || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#move move]/[http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#moveid moveid] ||
 |-
 ! Playlist Shuffle (modifies playlist)
-| {{EpydocXMMS|playlist_shuffle}} || {{MPDCmd|shuffle}} ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playlist_shuffle playlist_shuffle] || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#shuffle shuffle] ||
 |-
 ! Playlist Shuffle (play in shuffle order)
-| || {{MPDCmd|random}} || ShuffleSet/ShuffleGet
+| || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#random random] || ShuffleSet/ShuffleGet
 |-
 ! Playlist Sort
-| {{EpydocXMMS|playlist_sort}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playlist_sort playlist_sort] || ||
 |-
 ! Playlist Diff
-| || {{MPDCmd|plchanges}} ||
+| || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#plchanges plchanges] ||
 |-
 ! Playlist Swap
-| || {{MPDCmd|swap}}/{{MPDCmd|swapid}} ||
+| || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#swap swap]/[http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#swapid swapid] ||
 |-
 ! Playlist Repeat All
-| {{EpydocXMMS|configval_set}} || {{MPDCmd|repeat}} ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#configval_set configval_set] || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#repeat repeat] ||
 |-
 ! Playlist Repeat One
-| {{EpydocXMMS|configval_set}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#configval_set configval_set] || ||
 |}
 
 === Current information ===
@@ -116,19 +116,19 @@
 ! Action !! XMMS2 !! MPD !! BMPx
 |-
 ! Info Playtime
-| {{EpydocXMMS|playback_playtime}} || {{MPDCmd|status}} ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playback_playtime playback_playtime] || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#status status] ||
 |-
 ! Info Playback Status
-| {{EpydocXMMS|playback_status}} || {{MPDCmd|status}} || SendStatus?
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playback_status playback_status] || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#status status] || SendStatus?
 |-
 ! Info Current ID
-| {{EpydocXMMS|playback_current_id}} || {{MPDCmd|currentsong}} ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playback_current_id playback_current_id] || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#currentsong currentsong] ||
 |-
 ! Info Playlist Position
-| {{EpydocXMMS|playlist_current_pos}} || {{MPDCmd|status}} ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playlist_current_pos playlist_current_pos] || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#status status] ||
 |-
 ! Info Current Song
-| {{EpydocXMMS|medialib_get_info}}({{EpydocXMMS|playback_current_id}}) || {{MPDCmd|currentsong}} ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#medialib_get_info medialib_get_info]([https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playback_current_id playback_current_id]) || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#currentsong currentsong] ||
 |}
 
 === Configuration control ===
@@ -137,16 +137,16 @@
 ! Action !! XMMS2 !! MPD !! BMPx
 |-
 ! Config Property Get
-| {{EpydocXMMS|configval_get}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#configval_get configval_get] || ||
 |-
 ! Config Property Set
-| {{EpydocXMMS|configval_set}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#configval_set configval_set] || ||
 |-
 ! Config Property List
-| {{EpydocXMMS|configval_list}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#configval_list configval_list] || ||
 |-
 ! Config Property Register
-| {{EpydocXMMS|configval_register}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#configval_register configval_register] || ||
 |}
 
 === Library control ===
@@ -155,55 +155,55 @@
 ! Action !! XMMS2 !! MPD !! BMPx
 |-
 ! Library Add Entry (URL)
-| {{EpydocXMMS|medialib_add_entry}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#medialib_add_entry medialib_add_entry] || ||
 |-
 ! Library Add To Playlist (query)
-| {{EpydocXMMS|medialib_add_to_playlist}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#medialib_add_to_playlist medialib_add_to_playlist] || ||
 |-
 ! Library Get ID (of URL)
-| {{EpydocXMMS|medialib_get_id}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#medialib_get_id medialib_get_id] || ||
 |-
 ! Library Get Info (of ID)
-| {{EpydocXMMS|medialib_get_info}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#medialib_get_info medialib_get_info] || ||
 |-
 ! Library Import Metadata
-| {{EpydocXMMS|medialib_path_import}} || (implicit in starting MPD) ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#medialib_path_import medialib_path_import] || (implicit in starting MPD) ||
 |-
 ! Library Export Playlist
-| {{EpydocXMMS|medialib_playlist_export}} || {{MPDCmd|save}} ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#medialib_playlist_export medialib_playlist_export] || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#save save] ||
 |-
 ! Library Import Playlist
-| {{EpydocXMMS|medialib_playlist_import}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#medialib_playlist_import medialib_playlist_import] || ||
 |-
 ! Library Load Playlist
-| {{EpydocXMMS|medialib_playlist_load}} || {{MPDCmd|load}} ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#medialib_playlist_load medialib_playlist_load] || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#load load] ||
 |-
 ! Library Save Current Playlist
-| {{EpydocXMMS|medialib_playlist_save_current}} || {{MPDCmd|save}} ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#medialib_playlist_save_current medialib_playlist_save_current] || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#save save] ||
 |-
 ! Library Remove Playlist
-| {{EpydocXMMS|medialib_playlist_remove}} || {{MPDCmd|rm}} ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#medialib_playlist_remove medialib_playlist_remove] || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#rm rm] ||
 |-
 ! Library List Playlists
-| {{EpydocXMMS|medialib_playlists_list}} || {{MPDCmd|lsinfo}} (returns info about dirs as well) ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#medialib_playlists_list medialib_playlists_list] || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#lsinfo lsinfo] (returns info about dirs as well) ||
 |-
 ! Library Rehash
-| {{EpydocXMMS|medialib_rehash}} || {{MPDCmd|update}} ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#medialib_rehash medialib_rehash] || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#update update] ||
 |-
 ! Library Query
-| {{EpydocXMMS|medialib_select}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#medialib_select medialib_select] || ||
 |-
 ! Library Find
-| {{EpydocXMMS|medialib_select}} || {{MPDCmd|find}}/{{MPDCmd|search}} ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#medialib_select medialib_select] || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#find find]/[http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#search search] ||
 |-
 ! Library List Key Values of Type
-| {{EpydocXMMS|medialib_select}} (depends on query) || {{MPDCmd|list}} ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#medialib_select medialib_select] (depends on query) || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#list list] ||
 |-
 ! Library List All Files
-| || {{MPDCmd|listall}} (recursive) ||
+| || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#listall listall] (recursive) ||
 |-
 ! Library List All Files with Info
-| || {{MPDCmd|listallinfo}} (recursive) ||
+| || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#listallinfo listallinfo] (recursive) ||
 |}
 
 === Session control ===
@@ -212,19 +212,19 @@
 ! Action !! XMMS2 !! MPD !! BMPx
 |-
 ! Connect
-| {{EpydocXMMS|connect}} || (socket connection sufficient) ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#connect connect] || (socket connection sufficient) ||
 |-
 ! Connect with Password
-| {{EpydocXMMS|connect}} || {{MPDCmd|password}} ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#connect connect] || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#password password] ||
 |-
 ! Ping
-| || {{MPDCmd|ping}} ||
+| || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#ping ping] ||
 |-
 ! Daemon quit
-| {{EpydocXMMS|quit}} || {{MPDCmd|kill}} ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#quit quit] || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#kill kill] ||
 |-
 ! End Session
-| || {{MPDCmd|close}} ||
+| || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#close close] ||
 |}
 
 === Signals ===
@@ -233,31 +233,31 @@
 ! Action !! XMMS2 !! MPD !! BMPx
 |-
 ! Signal Config Property Change
-| {{EpydocXMMS|broadcast_configval_changed}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#broadcast_configval_changed broadcast_configval_changed] || ||
 |-
 ! Signal Library Entry Change
-| {{EpydocXMMS|broadcast_medialib_entry_changed}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#broadcast_medialib_entry_changed broadcast_medialib_entry_changed] || ||
 |-
 ! Signal Playlist Loaded from Library
-| {{EpydocXMMS|broadcast_medialib_playlist_loaded}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#broadcast_medialib_playlist_loaded broadcast_medialib_playlist_loaded] || ||
 |-
 ! Signal Current Stream ID
-| {{EpydocXMMS|broadcast_playback_current_id}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#broadcast_playback_current_id broadcast_playback_current_id] || ||
 |-
 ! Signal Playback Status Change
-| {{EpydocXMMS|broadcast_playback_status}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#broadcast_playback_status broadcast_playback_status] || ||
 |-
 ! Signal Playlist Change
-| {{EpydocXMMS|broadcast_playlist_changed}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#broadcast_playlist_changed broadcast_playlist_changed] || ||
 |-
 ! Signal Playlist Position Change
-| {{EpydocXMMS|broadcast_playlist_current_pos}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#broadcast_playlist_current_pos broadcast_playlist_current_pos] || ||
 |-
 ! Signal Playtime
-| {{EpydocXMMS|signal_playback_playtime}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#signal_playback_playtime signal_playback_playtime] || ||
 |-
 ! Signal Visualisation
-| {{EpydocXMMS|signal_visualisation_data}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#signal_visualisation_data signal_visualisation_data] || ||
 |}
 
 === I/O control ===
@@ -266,19 +266,19 @@
 ! Action !! XMMS2 !! MPD !! BMPx
 |-
 ! IO Loop
-| {{EpydocXMMS|loop}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#loop loop] || ||
 |-
 ! IO Exit Loop
-| {{EpydocXMMS|exit_loop}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#exit_loop exit_loop] || ||
 |-
 ! IO In
-| {{EpydocXMMS|ioin}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#ioin ioin] || ||
 |-
 ! IO Out
-| {{EpydocXMMS|ioout}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#ioout ioout] || ||
 |-
 ! IO Get FD
-| {{EpydocXMMS|get_fd}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#get_fd get_fd] || ||
 |}
 
 === Output control ===
@@ -287,25 +287,25 @@
 ! Action !! XMMS2 !! MPD !! BMPx
 |-
 ! Output Disable
-| || {{MPDCmd|disableoutput}} ||
+| || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#disableoutput disableoutput] ||
 |-
 ! Output Enable
-| || {{MPDCmd|enableoutput}} ||
+| || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#enableoutput enableoutput] ||
 |-
 ! Mute (Output enable/disable toggle)
 | || ||
 |-
 ! Output Info
-| || {{MPDCmd|outputs}} ||
+| || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#outputs outputs] ||
 |-
 ! Output Crossfade
-| || {{MPDCmd|crossfade}} ||
+| || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#crossfade crossfade] ||
 |-
 ! Output Set Volume
-| {{EpydocXMMS|playback_volume_set}} || {{MPDCmd|setvol}} ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playback_volume_set playback_volume_set] || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#setvol setvol] ||
 |-
 ! Output Get Volume
-| {{EpydocXMMS|playback_volume_get}} || {{MPDCmd|status}} ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#playback_volume_get playback_volume_get] || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#status status] ||
 |}
 
 === Binary data storage ===
@@ -314,13 +314,13 @@
 ! Action !! XMMS2 !! MPD !! BMPx
 |-
 ! Data Store
-| {{EpydocXMMS|bindata_store}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#bindata_store bindata_store] || ||
 |-
 ! Data Remove
-| {{EpydocXMMS|bindata_remove}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#bindata_remove bindata_remove] || ||
 |-
 ! Data Get
-| {{EpydocXMMS|bindata_retrieve}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#bindata_retrieve bindata_retrieve] || ||
 |}
 
 === Other ===
@@ -329,14 +329,14 @@
 ! Action !! XMMS2 !! MPD !! BMPx
 |-
 ! Plugin List
-| {{EpydocXMMS|plugin_list}} || ||
+| [https://xmms2.org/epydoc/public/xmmsclient.XMMS-class.html#plugin_list plugin_list] || ||
 |-
 ! Clear Error
-| || {{MPDCmd|clearerror}} ||
+| || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#clearerror clearerror] ||
 |-
 ! Commandlist
-| || {{MPDCmd|commands}} ||
+| || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#commands commands] ||
 |-
 ! Denied Commandlist
-| || {{MPDCmd|notcommands}} ||
+| || [http://mpd.wikia.com/wiki/MusicPlayerDaemonCommands#notcommands notcommands] ||
 |}

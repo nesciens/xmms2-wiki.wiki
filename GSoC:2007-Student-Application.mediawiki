@@ -1,4 +1,5 @@
-{{Template:Discussion}}
+This page contains discussion about a certain issue or technical concept - feel free to edit and add comments. Once the issue has been resolved and/or the relevant details have been worked out, the comments and discussion will be moved to the [[Talk:{{PAGENAME}}|talk page]] and this page will be finalised.
+
 
 So you want to get on the XMMS2 love-boat? Try to answer as many of these questions you find relevant on the Google application form as possible. An answer to the first question is REQUIRED. Everything else is optional, but the more information you provide, the better chance you have to get accepted. Send it as an email to soc@xmms.se and also submit it in your application on Google's web app. If it doesn't all fit because of the character limit, you can just put a summary.
 

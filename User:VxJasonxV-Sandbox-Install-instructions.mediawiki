@@ -1,4 +1,4 @@
-{{MergeNextRelease|Install instructions}}
+This page or section needs to be merged with [[Install instructions]] at, or prior to the next release.
 
 This page covers the process of installing XMMS2 from source code. You may also use [[Download XMMS2#Binary_Packages | binary packages]] if you want.
 

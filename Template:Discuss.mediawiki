@@ -1,1 +1,0 @@
-<small class="editlink noprint">[{{SERVER}}{{localurl:Talk:{{{1}}}}} Discuss {{{2}}}]</small>

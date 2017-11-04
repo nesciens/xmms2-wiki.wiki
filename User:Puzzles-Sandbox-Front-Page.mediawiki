@@ -17,5 +17,10 @@ On top of that, XMMS2 supports a few revolutionary new concepts. [[Collections C
 
 <div class="visualClear">
 == News ==
-{{ShortNews}}
-</div>
+<rss number=1 title="off" text>https://www.blogger.com/feeds/1933091218488489059/posts/default?alt=rss</rss>
+
+[https://xmms2-news.blogspot.com/ More news]
+
+[https://xmms2-news.blogspot.com/feeds/posts/default Subscribe to atom feed]
+
+[[Template:OLDNews|Older news (before blogspot)]]</div>

@@ -14,16 +14,16 @@ Now have a nice day!
 
 ==Bugs fixed==
 * G. Gallino:
-** Added checking for negative gain value. {{Bug|297}}
+** Added checking for negative gain value. Bug <mantis>297</mantis>
 * Sebastien Cevey:
-** Fixed buggy xmmsc_result_list_first {{Bug|342}}
+** Fixed buggy xmmsc_result_list_first Bug <mantis>342</mantis>
 * Tilman Sauerbeck:
-** Fix refcounting for ruby clientbindings {{Bug|187}}
-** Fix refcounting problems in Python clientbindings. {{Bug|349}}
-** Fixed a memory leak in results that store lists. {{Bug|353}}
+** Fix refcounting for ruby clientbindings Bug <mantis>187</mantis>
+** Fix refcounting problems in Python clientbindings. Bug <mantis>349</mantis>
+** Fixed a memory leak in results that store lists. Bug <mantis>353</mantis>
 * Tobias Rundstrom:
-** Fix bad documentation in xmmsclient python bindings. {{Bug|328}}
-** Plug memory leak in xmms_object_emit_f {{Bug|341}}
+** Fix bad documentation in xmmsclient python bindings. Bug <mantis>328</mantis>
+** Plug memory leak in xmms_object_emit_f Bug <mantis>341</mantis>
 
 ==Other Changes==
 * Tilman Sauerbeck:

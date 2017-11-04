@@ -1,4 +1,6 @@
-{{update}}
+'''This article or section needs to be updated.'''
+Parts of this article or section have been identified as no longer being up to date. Please update the article to reflect recent events, and remove this text when finished.
+
 
 This page tries to list all properties that different clients write into the medialib and that can be useful for other clients too.
 

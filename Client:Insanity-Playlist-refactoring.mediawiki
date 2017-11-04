@@ -27,7 +27,7 @@ There are a number of ways we can handle this:
 
 === Columns ===
 
-We have a number of columns visible by default: ''Title'', ''Artist'', ''Album'', ''Duration'', but we want to give the user the ability to see any other set of columns, for example, track number, bitrate, etc. (This issue is currently being tracked as {{Bug|996}}.) Additionally, Insanity needs to remember the order in which the columns are arranged, as well as their widths as set by the user.
+We have a number of columns visible by default: ''Title'', ''Artist'', ''Album'', ''Duration'', but we want to give the user the ability to see any other set of columns, for example, track number, bitrate, etc. (This issue is currently being tracked as Bug <mantis>996</mantis>.) Additionally, Insanity needs to remember the order in which the columns are arranged, as well as their widths as set by the user.
 
 There are a number of ways the user could be allowed to modify the columns shown:
 # A context menu when right clicking on the treeview, or (even better) on a column header. The context menu could simply list all the columns available (e.g. all unique properties available in the medialib) with checkbox menu items.

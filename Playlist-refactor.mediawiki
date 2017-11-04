@@ -25,5 +25,10 @@ possible api:
 
 == See Also ==
 * [[Collections]]
-{{Playlist Collections Discussion}}
-
+# [http://people.xmms2.org/~andersg/playlists-and-stuff.txt How I Learned to Stop Worrying and Love Collections]
+# [http://people.xmms2.org/~theefer/reply-anders-collections.txt Continued Thoughts on Collections]
+# [http://people.xmms2.org/~andersg/playlists-and-stuff-reply-reply.txt Reply to 'Continued Thoughts on Collections']
+# [http://people.xmms2.org/~theefer/second-reply-anders-collections.txt Reply to "Reply to 'Continued Thoughts on Collections'"]
+# [http://people.xmms2.org/~andersg/playlists-and-stuff-reply-reply-reply-reply.txt Reply to "Reply to 'Reply to 'Continued Thoughts on Collections''"]
+# [http://people.xmms2.org/~theefer/third-reply-anders-collections.txt Reply to « Reply to "Reply to 'Reply to 'Continued Thoughts on Collections''" »]
+# [http://people.xmms2.org/~andersg/playlists-and-stuff-reply-reply-reply-reply-reply-reply.txt Subsequent Reply]

@@ -1,6 +1,6 @@
 The accepted projects can be found on the [[Summer of Code 2007]] page!
 
-Also check leftovers from [[Summer of Code 2006/Proposed projects]]. And the long term wishlist in {{Bug|520}}.
+Also check leftovers from [[Summer of Code 2006/Proposed projects]]. And the long term wishlist in Bug <mantis>520</mantis>.
 
 
 {{SoCItem| title=[[Generated IPC | Auto-generated API and bindings]]| description=Currently, the C client library and the bindings (Python, Ruby, etc) have to be manually updated whenever a new function is introduced on the server. This work is tedious and mechanical, and the whole client API could in fact be automatically generated from a high-level description of the functions. The goal is therefore to determine the semantics of these descriptions (possibly using XML), and then use them to generate the different API source files. There is already some proof of concept.| lang=Python / XML| level=Advanced| mentor=[[User:Anders Gustafsson | Anders Gustafsson]]}}
@@ -10,7 +10,7 @@ Also check leftovers from [[Summer of Code 2006/Proposed projects]]. And the lon
 {{SoCItem| title=Support for more formats/stream types| description=New formats can be supported by writing decoder modules for the server using our [[Transforms]] plugin interface, coupled with existing decoding libraries. Possible formats include, for instance:
 * [http://zakalwe.virtuaalipalvelin.net/uade/ Amiga format] ([[List_of_features_required_for_proper_sub-tune_support|subtunes support]])
 * [http://www.shorten.org Shorten]
-* MTP {{Bug|1330}}
+* MTP Bug <mantis>1330</mantis>
 ''Just implementing one new format which already has a library might not be a task that will give a full summer of code''| lang=C| level=Medium to Advanced| mentor=[[User:TobiasRundström|Tobias Rundström]]}}
 
 {{SoCItem| title=Service clients implementation| description=A specialized type of client that is designed to accept commands from other clients to do specialized tasks like tag a file, or lookup certain types of metadata like data from MusicBrainz.org. This project would be to implement the mechanism for registering service clients and their commands, as well as implementing a service client to demonstrate the API.| lang=C, any language a client can be written in| level=Medium to Advanced| mentor=[[User:Theefer | Sébastien Cevey]], [[Alexander Botero-Lowry | Alexander Botero-Lowry]]}}

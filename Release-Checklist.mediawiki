@@ -15,7 +15,7 @@ This is a list of things that should be done or checked before, and when doing a
 ** README in sync with 'Read me first!' wiki page
 ** INSTALL in sync with 'Installation instructions' wiki page
 ** news post [[Template:News]], [[Template:ShortNews]]
-** release status box [[Template:ReleaseStatus]]
+** release status box [[Project Status]]
 * Version number set
 * Release snapshot ready (use release.py) & uploaded to sourceforge
 * Update freshmeat page

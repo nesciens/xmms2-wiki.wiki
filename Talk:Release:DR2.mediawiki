@@ -1,71 +1,71 @@
 ==New Features==
 * Alexander Botero-Lowry:
-** Added man pages. {{Bug|272}}
-** NetBSD support {{Bug|225}}
+** Added man pages. Bug <mantis>272</mantis>
+** NetBSD support Bug <mantis>225</mantis>
 * Alexander Rigbo:
-** Add xmmsc_medialib_playlists_list command. {{Bug|229}}
-** Added clientlib function to delete a playlist. {{Bug|221}}
+** Add xmmsc_medialib_playlists_list command. Bug <mantis>229</mantis>
+** Added clientlib function to delete a playlist. Bug <mantis>221</mantis>
 * Magnus Bjernstad:
-** translate numeric genres to names. {{Bug|237}}
-** Added medialib_path_import to PythonAPI {{Bug|240}}
-** Added medialib_get_id to PythonAPI {{Bug|240}}
-** added playlist_remove to PythonAPI {{Bug|240}}
-** Added playlists_list command. {{Bug|240}}
-** Add configval_register to python bindings {{Bug|232}}
+** translate numeric genres to names. Bug <mantis>237</mantis>
+** Added medialib_path_import to PythonAPI Bug <mantis>240</mantis>
+** Added medialib_get_id to PythonAPI Bug <mantis>240</mantis>
+** added playlist_remove to PythonAPI Bug <mantis>240</mantis>
+** Added playlists_list command. Bug <mantis>240</mantis>
+** Add configval_register to python bindings Bug <mantis>232</mantis>
 * Tilman Sauerbeck:
-** Updated to new xmmsclient API. Removed typed methods to retrieve result value, use Result#value instead. {{Bug|235}}
+** Updated to new xmmsclient API. Removed typed methods to retrieve result value, use Result#value instead. Bug <mantis>235</mantis>
 * Tobias Rundstrom:
-** Added medialib_playlist_loaded method to Python. {{Bug|280}}
-** Added medialib_playlist_loaded signal. {{Bug|280}}
-** Added a command in the cli for instant loading of playlists. {{Bug|220}}
-** Added support for integers in medialib. {{Bug|254}}
-** Report bitrate in bps instead of kbps. {{Bug|246}}
-** Updated Python bindings to new list / dict API. {{Bug|235}}
-** Make lists and dicts able to carry ints as well as strings in the same resultset. {{Bug|235}}
+** Added medialib_playlist_loaded method to Python. Bug <mantis>280</mantis>
+** Added medialib_playlist_loaded signal. Bug <mantis>280</mantis>
+** Added a command in the cli for instant loading of playlists. Bug <mantis>220</mantis>
+** Added support for integers in medialib. Bug <mantis>254</mantis>
+** Report bitrate in bps instead of kbps. Bug <mantis>246</mantis>
+** Updated Python bindings to new list / dict API. Bug <mantis>235</mantis>
+** Make lists and dicts able to carry ints as well as strings in the same resultset. Bug <mantis>235</mantis>
 * Tuure Laurinolli:
-** Partial windows support for clientlib {{Bug|116}}
+** Partial windows support for clientlib Bug <mantis>116</mantis>
 * Vegard Nossum:
-** Added new URL parser that also supports IPv6 {{Bug|245}}
+** Added new URL parser that also supports IPv6 Bug <mantis>245</mantis>
 ==Bugs fixed==
 * Alexander Botero-Lowry:
-** Use the correct symbol in ossaudio-test. {{Bug|288}}
-** Added a flush command in the OSS driver to fix sampleformat changes. {{Bug|248}}
-** Make it build on OpenBSD. {{Bug|214}}
+** Use the correct symbol in ossaudio-test. Bug <mantis>288</mantis>
+** Added a flush command in the OSS driver to fix sampleformat changes. Bug <mantis>248</mantis>
+** Make it build on OpenBSD. Bug <mantis>214</mantis>
 * Anders Gustafsson:
-** Fix to UCS2 encoded text frames in id3v2.2/2.3 {{Bug|290}}
-** Don't steal another xmms2d's ipc unix-socket. {{Bug|283}}
-** Fix get_mediainfo in flac by actually using mode flag in init. {{Bug|258}}
-** Give startup/shutdown.d-scripts full environment. {{Bug|285}}
-** Call init in decoders before get_mediainfo, mode arg to init. {{Bug|128}}
+** Fix to UCS2 encoded text frames in id3v2.2/2.3 Bug <mantis>290</mantis>
+** Don't steal another xmms2d's ipc unix-socket. Bug <mantis>283</mantis>
+** Fix get_mediainfo in flac by actually using mode flag in init. Bug <mantis>258</mantis>
+** Give startup/shutdown.d-scripts full environment. Bug <mantis>285</mantis>
+** Call init in decoders before get_mediainfo, mode arg to init. Bug <mantis>128</mantis>
 * Ma Xuan:
-** Make sure that ringbuffer data is correct after seeking. {{Bug|243}}
+** Make sure that ringbuffer data is correct after seeking. Bug <mantis>243</mantis>
 * Michael Lindgren:
-** Better errorhandling in html export command. {{Bug|222}}
+** Better errorhandling in html export command. Bug <mantis>222</mantis>
 * Sham Chukoury:
-** Allow config file to be specified as command line option {{Bug|256}}
-** Fix output.plugin config property not registered when plugin specified on cmd line {{Bug|253}}
-** Fix log init sequence, remove unused log regexp {{Bug|234}}
+** Allow config file to be specified as command line option Bug <mantis>256</mantis>
+** Fix output.plugin config property not registered when plugin specified on cmd line Bug <mantis>253</mantis>
+** Fix log init sequence, remove unused log regexp Bug <mantis>234</mantis>
 * Tilman Sauerbeck:
-** Updated Wave plugin to new decoder plugin API. {{Bug|128}}
+** Updated Wave plugin to new decoder plugin API. Bug <mantis>128</mantis>
 * Tobias Rundstrom:
-** Add 64bytes ints on file operations. {{Bug|270}}
-** Remove EXTINFO parser from m3u plugin since it often gives us bad data. {{Bug|262}}
-** Fixed some strange things in ipc layer that could cause busy-loops on disconnect. {{Bug|261}}
-** Validate all strings inserted into DB to be UTF-8 {{Bug|265}}
+** Add 64bytes ints on file operations. Bug <mantis>270</mantis>
+** Remove EXTINFO parser from m3u plugin since it often gives us bad data. Bug <mantis>262</mantis>
+** Fixed some strange things in ipc layer that could cause busy-loops on disconnect. Bug <mantis>261</mantis>
+** Validate all strings inserted into DB to be UTF-8 Bug <mantis>265</mantis>
 ** FIxed a bug in medialib that could return wild integers if property was not found.
-** Fix position problems with sorting. {{Bug|264}}
-** Bugfix output plugin configvalue. {{Bug|253}}
-** Fixed a deadlock in the transport layer. {{Bug|233}}
-** Fixed a stupid bug with config value changed signal. Changed from list to a dict. {{Bug|242}}
-** g_direct_hash on string keys are *not* a good idea {{Bug|241}}
-** xmms2d now handle long strings. {{Bug|228}}
-** Fixed so that we signal before we quit if IPC failed. {{Bug|217}}
-** SO_REUSEADDR was moved to a better place. {{Bug|226}}
-** Better error handling in log functions. {{Bug|216}}
-** Passing the environ to scons {{Bug|215}}
+** Fix position problems with sorting. Bug <mantis>264</mantis>
+** Bugfix output plugin configvalue. Bug <mantis>253</mantis>
+** Fixed a deadlock in the transport layer. Bug <mantis>233</mantis>
+** Fixed a stupid bug with config value changed signal. Changed from list to a dict. Bug <mantis>242</mantis>
+** g_direct_hash on string keys are *not* a good idea Bug <mantis>241</mantis>
+** xmms2d now handle long strings. Bug <mantis>228</mantis>
+** Fixed so that we signal before we quit if IPC failed. Bug <mantis>217</mantis>
+** SO_REUSEADDR was moved to a better place. Bug <mantis>226</mantis>
+** Better error handling in log functions. Bug <mantis>216</mantis>
+** Passing the environ to scons Bug <mantis>215</mantis>
 ** Fix bug #189 by removing entries from the playlist that are not valid.
 * Vegard Nossum:
-** Fixed NULL strings to msg_put_string {{Bug|211}}
+** Fixed NULL strings to msg_put_string Bug <mantis>211</mantis>
 
 ==Clientlib Changes==
 * Tilman Sauerbeck:
