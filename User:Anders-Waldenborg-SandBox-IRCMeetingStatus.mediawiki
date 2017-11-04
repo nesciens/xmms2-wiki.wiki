@@ -1,7 +1,7 @@
 {| class="wikitable" border="1" valign="top"
 |+ Status
 |-
-| Who || DONE || TODO || BLOCKED || DISCUSS
+! Who || DONE || TODO || BLOCKED || DISCUSS
 |-
 |[[User:Anders Gustafsson | anders]]
 |
