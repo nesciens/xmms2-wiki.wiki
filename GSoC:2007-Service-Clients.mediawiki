@@ -1,26 +1,22 @@
-{{GSoCProject
-|student=[[User:zeegeek|Ning Shi]]
-|mentor=[[S%C3%A9bastien_Cevey|Sébastien Cevey]]
-|cmilestone=Creating Bindings
-|nmilestone=
+* Student: [[User:zeegeek|Ning Shi]]
+* Mentor: [[S%C3%A9bastien_Cevey|Sébastien Cevey]]
+* Current milestone: Creating Bindings
+* Next milestone: 
 
-|description=
 Service client idea empowers XMMS2 with unlimited expendibility.  Different service clients can register themselves to the server so that when normal clients want to tag a music file for example, the service client will know what to do.  Or normal clients want to look up some data from MusicBrainz.org, service client can perform the search and return the results to the normal clients.  In this way, normal clients can share additional features provided by different service clients without having to implement them in every normal client over and over again.
+[[{{PAGENAME}}/Details|Detailed description of project]]
 
-|links=
 ...
-[[{{PAGENAME}}/Schedule|Rough schedule]]
+[[GSoC:2007 Service Clients/Schedule|Rough schedule]]
 ... 
-[[{{PAGENAME}}/Progress|Recent progress]]
+[[GSoC:2007 Service Clients/Progress|Recent progress]]
 ...
-[[{{PAGENAME}}/Design|Design]]
+[[GSoC:2007 Service Clients/Design|Design]]
 ...
-[[{{PAGENAME}}/scm|Manager]]
+[[GSoC:2007 Service Clients/scm|Manager]]
 ...
-[[{{PAGENAME}}/Tutorial|Tutorial]]
+[[GSoC:2007 Service Clients/Tutorial|Tutorial]]
 ...
-[[{{PAGENAME}}/Ideas|Service client ideas]]
+[[GSoC:2007 Service Clients/Ideas|Service client ideas]]
 ...
 [http://eblog.zeegeek.cn Blog]
-
-}}

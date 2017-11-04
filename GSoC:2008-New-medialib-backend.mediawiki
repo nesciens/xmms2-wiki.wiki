@@ -1,13 +1,10 @@
-{{GSoCProject
-|student=''enter student name here''
-|mentor=''enter mentor name here''
-|cmilestone=''add link to latest accopmlished milestone here''
-|nmilestone=''add link to next milestone here''
-|description=
-''add description here''
+* Student: ''enter student name here''
+* Mentor: ''enter mentor name here''
+* Current milestone: ''add link to latest accopmlished milestone here''
+* Next milestone: ''add link to next milestone here''
 
-|links=
+''add description here''
+[[{{PAGENAME}}/Details|Detailed description of project]]
+
 
 ''add links to other subpages here''
-
-}}

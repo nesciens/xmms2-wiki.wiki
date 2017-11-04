@@ -1,10 +1,8 @@
-{{GSoCProject
-|student=Florian Ragwitz
-|mentor=Alexander Botero-Lowry
-|cmilestone=Student accepted \o/
-|nmilestone=Setup development environment
+* Student: Florian Ragwitz
+* Mentor: Alexander Botero-Lowry
+* Current milestone: Student accepted \o/
+* Next milestone: Setup development environment
 
-|description=
 
 XMMS2 has an extensive and diverse code base where the only kind of
 testing done is ``it works for me'' testing. In the past attempts have
@@ -15,9 +13,7 @@ I believe that focusing on a language-agnostic model will make
 developers more likely to implement tests since it won't require them to
 write a test in a language that they are uncomfortable with or isn't
 suited for that sort of test.
+[[{{PAGENAME}}/Details|Detailed description of project]]
 
-|links=
 ...
 Link to blog here
-
-}}

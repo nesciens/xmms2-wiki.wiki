@@ -1,17 +1,15 @@
-{{GSoCProject
-|student=[[User:darkk|Leonid Evdokimov]]
-|mentor=[[User:Anders Gustafsson|Anders Waldenborg]]
-|cmilestone=[[Summer of Code 2008/GenIPC/Milestones#Student_accepted|Student accepted]]
-|nmilestone=[[http://xmms2.org/wiki/Summer_of_Code_2008/GenIPC/Milestones#C_clientlib|C clientlib]]
-|description=
-client library code generator that should ease consistent API definition.
+* Student: [[User:darkk|Leonid Evdokimov]]
+* Mentor: [[User:Anders Gustafsson|Anders Waldenborg]]
+* Current milestone: [[Summer of Code 2008/GenIPC/Milestones#Student_accepted|Student accepted]]
+* Next milestone: [[http://xmms2.org/wiki/Summer_of_Code_2008/GenIPC/Milestones#C_clientlib|C clientlib]]
 
-|links=
+client library code generator that should ease consistent API definition.
+[[{{PAGENAME}}/Details|Detailed description of project]]
+
 
 [[Talk:Summer_of_Code_2007/Generated_IPC|Ancient scroll]]
 
 [[Design_of_XMMS2#Client_library|Legacy library]]
-}}
 
 That's temporary place to unload mess from the brain to.
 
