@@ -4,7 +4,7 @@
 * Next milestone: [[http://xmms2.org/wiki/Summer_of_Code_2008/GenIPC/Milestones#C_clientlib|C clientlib]]
 
 client library code generator that should ease consistent API definition.
-[[{{PAGENAME}}/Details|Detailed description of project]]
+[[GSoC:2008 GenIPC/Details|Detailed description of project]]
 
 
 [[Talk:Summer_of_Code_2007/Generated_IPC|Ancient scroll]]

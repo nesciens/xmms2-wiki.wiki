@@ -4,7 +4,7 @@
 * Next milestone: [[Summer of Code 2008/Collections 2.0/Milestones#TBD|TBD]]
 
 Collections are xmms2 medialib querying interface. The current implementation has its limitations and lacks some commands to allow full access to medialib information. This project aims to mend these limitations and to extend the collections-concepts, as well as improve the infrastructure around the central concept.
-[[{{PAGENAME}}/Details|Detailed description of project]]
+[[GSoC:2008 Collections 2.0/Details|Detailed description of project]]
 
 
 *[[Summer of Code 2008/Collections 2.0/Source-preference|Something on source-preference]]

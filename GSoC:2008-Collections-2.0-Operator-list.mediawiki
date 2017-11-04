@@ -1,176 +1,140 @@
 == General operators ==
 
-{{Summer of Code 2008/Collections 2.0/Operator
-| name=Universe
-| type=XMMS_COLLECTION_TYPE_UNIVERSE
-| result=All mediaids in the medialibrary
-| attributes=''none''
-| operands=''none''
-}}
+==== Universe ====
+* Type: <code>XMMS_COLLECTION_TYPE_UNIVERSE</code>
+* Result: All mediaids in the medialibrary
+* Attributes: ''none''
+* Operands: ''none''
 
-{{Summer of Code 2008/Collections 2.0/Operator
-| name=Idlist
-| type=XMMS_COLLECTION_TYPE_IDLIST
-| result=A medialist containing the mediaids in the <code>idlist</code> found within the operator.
-| attributes=
-* <code>type</code>: The type of playlist. Typically <code>list</code>, <code>queue</code> or <code>pshuffle</code>. The default value is <code>list</code>.
-* ''any''
-| operands=Zero or one
-}}
+==== Idlist ====
+* Type: <code>XMMS_COLLECTION_TYPE_IDLIST</code>
+* Result: A medialist containing the mediaids in the <code>idlist</code> found within the operator.
+* Attributes: 
+** <code>type</code>: The type of playlist. Typically <code>list</code>, <code>queue</code> or <code>pshuffle</code>. The default value is <code>list</code>.
+** ''any''
+* Operands: Zero or one
 
-{{Summer of Code 2008/Collections 2.0/Operator
-| name=Reference
-| type=XMMS_COLLECTION_TYPE_REFERENCE
-| result=All mediaids in the collection identified by the <code>namespace</code> and <code>reference</code> attributes
-| attributes=
-* <code>namespace</code>: The namespace of the referenced collection, e.g. <code>Playlists</code> or <code>Collections</code>
-* <code>reference</code>: The name of the referenced, e.g. <code>Muse</code>, <code>Never Played</code>, <code>That grand Opeth album</code> or just <code>Default</code>
-| operands=''none'' (except on the daemon-side, where the referenced collection can be attached as an operand to the reference-operator)
-}}
+==== Reference ====
+* Type: <code>XMMS_COLLECTION_TYPE_REFERENCE</code>
+* Result: All mediaids in the collection identified by the <code>namespace</code> and <code>reference</code> attributes
+* Attributes: 
+** <code>namespace</code>: The namespace of the referenced collection, e.g. <code>Playlists</code> or <code>Collections</code>
+** <code>reference</code>: The name of the referenced, e.g. <code>Muse</code>, <code>Never Played</code>, <code>That grand Opeth album</code> or just <code>Default</code>
+* Operands: ''none'' (except on the daemon-side, where the referenced collection can be attached as an operand to the reference-operator)
 
 == Combining operators ==
 
-{{Summer of Code 2008/Collections 2.0/Operator
-| name=Complement
-| type=XMMS_COLLECTION_TYPE_COMPLEMENT
-| result=All mediaids in medialibrary, except those in the operand.
-| attributes=''none''
-| operands=Exactly one
-}}
+==== Complement ====
+* Type: <code>XMMS_COLLECTION_TYPE_COMPLEMENT</code>
+* Result: All mediaids in medialibrary, except those in the operand.
+* Attributes: ''none''
+* Operands: Exactly one
 
-{{Summer of Code 2008/Collections 2.0/Operator
-| name=Intersection
-| type=XMMS_COLLECTION_TYPE_INTERSECTION
-| result=The mediaids that appear in all operands
-| attributes=''none''
-| operands=One or more
-}}
+==== Intersection ====
+* Type: <code>XMMS_COLLECTION_TYPE_INTERSECTION</code>
+* Result: The mediaids that appear in all operands
+* Attributes: ''none''
+* Operands: One or more
 
-{{Summer of Code 2008/Collections 2.0/Operator
-| name=Union
-| type=XMMS_COLLECTION_TYPE_UNION
-| result=The mediaids that appear in any of the operands
-| attributes=''none''
-| operands=One or more
-}}
+==== Union ====
+* Type: <code>XMMS_COLLECTION_TYPE_UNION</code>
+* Result: The mediaids that appear in any of the operands
+* Attributes: ''none''
+* Operands: One or more
 
-{{Summer of Code 2008/Collections 2.0/Operator
-| name=Concatenation
-| type=XMMS_COLLECTION_TYPE_CONCATENATION
-| result=A medialist of the operands behind each other
-| attributes=''none''
-| operands=One or more medialists
-}}
+==== Concatenation ====
+* Type: <code>XMMS_COLLECTION_TYPE_CONCATENATION</code>
+* Result: A medialist of the operands behind each other
+* Attributes: ''none''
+* Operands: One or more medialists
 
-{{Summer of Code 2008/Collections 2.0/Operator
-| name=Intersection Ordered (soon too be abolished in favour of Intersection)
-| type=XMMS_COLLECTION_TYPE_INTERSECTION_ORDERED
-| result=The first operand, but only with the mediaids that are also in the second operand
-| attributes=''none''
-| operands=Exactly two
-}}
+==== Intersection Ordered (soon too be abolished in favour of Intersection) ====
+* Type: <code>XMMS_COLLECTION_TYPE_INTERSECTION_ORDERED</code>
+* Result: The first operand, but only with the mediaids that are also in the second operand
+* Attributes: ''none''
+* Operands: Exactly two
 
 == Filtering operators ==
 
-{{Summer of Code 2008/Collections 2.0/Operator
-| name=Has
-| type=XMMS_COLLECTION_TYPE_HAS
-| result=The operand, but only with the mediaids that have a property with a given name, as well as a given source, where only properties are examined using the given source-preference.
-| attributes=
-* <code>field</code>: The name of the property, e.g. <code>artist</code>, <code>album</code> or <code>title</code>. If this is not specified the name of the property is not taken into account.
-* <code>source</code>: The source of the property, e.g. <code>server</code>, <code>plugin/vorbis</code>, <code>client/xmms2-cli</code> or <code>2</code> (only for the daemon).  If this is not specified the source of the property is not taken into account.
-* <code>source-preference</code>: The source-preference that needs to be applied, e.g. <code>server:plugin/id3v2:client:plugin:plugin/pls</code> (see [[Summer of Code 2008/Collections 2.0/Source-Preference Specificaton|Source-Preference Specification]]). If this is not specified the global source-preference will be used. (Currently only <code>default</code> and <code>all</code> are possible.)
-| operands=Exactly one
-}}
+==== Has ====
+* Type: <code>XMMS_COLLECTION_TYPE_HAS</code>
+* Result: The operand, but only with the mediaids that have a property with a given name, as well as a given source, where only properties are examined using the given source-preference.
+* Attributes: 
+** <code>field</code>: The name of the property, e.g. <code>artist</code>, <code>album</code> or <code>title</code>. If this is not specified the name of the property is not taken into account.
+** <code>source</code>: The source of the property, e.g. <code>server</code>, <code>plugin/vorbis</code>, <code>client/xmms2-cli</code> or <code>2</code> (only for the daemon).  If this is not specified the source of the property is not taken into account.
+** <code>source-preference</code>: The source-preference that needs to be applied, e.g. <code>server:plugin/id3v2:client:plugin:plugin/pls</code> (see [[Summer of Code 2008/Collections 2.0/Source-Preference Specificaton|Source-Preference Specification]]). If this is not specified the global source-preference will be used. (Currently only <code>default</code> and <code>all</code> are possible.)
+* Operands: Exactly one
 
-{{Summer of Code 2008/Collections 2.0/Operator
-| name=Id
-| type=XMMS_COLLECTION_TYPE_ID
-| result=The operand, but only with the mediaids for which id <code>[operation]</code> <code>[value]</code> (e.g. id = 100, id &lt;= 55) is true
-| attributes=
-* <code>operation</code>: One of <code>&lt;</code>, <code>&lt;=</code>, <code>=</code>, <code>&gt;=</code>, <code>&gt;=</code> and <code>!=</code>. The default is <code>=</code>
-* <code>value</code>: A number
-| operands=Exactly one
-}}
+==== Id ====
+* Type: <code>XMMS_COLLECTION_TYPE_ID</code>
+* Result: The operand, but only with the mediaids for which id <code>[operation]</code> <code>[value]</code> (e.g. id = 100, id &lt;= 55) is true
+* Attributes: 
+** <code>operation</code>: One of <code>&lt;</code>, <code>&lt;=</code>, <code>=</code>, <code>&gt;=</code>, <code>&gt;=</code> and <code>!=</code>. The default is <code>=</code>
+** <code>value</code>: A number
+* Operands: Exactly one
 
-{{Summer of Code 2008/Collections 2.0/Operator
-| name=Compare
-| type=XMMS_COLLECTION_TYPE_COMPARE
-| result=The operand, but only with the mediaids that have a property with a given name, as well as a given source and a value for which the expression value <code>[operation]</code> <code>[value]</code> is true, given a collation, where only properties are examined using the given source-preference.
-| attributes=
-* <code>operation</code>: One of <code>&lt;</code>, <code>&lt;=</code>, <code>=</code>, <code>&gt;=</code>, <code>&gt;=</code>, <code>!=</code> and <code>prefix</code>. The default is <code>=</code>.
-* <code>field</code>: The name of the property, e.g. <code>artist</code>, <code>album</code> or <code>title</code>. If this is not specified the name of the property is not taken into account.
-* <code>value</code>: A string.
-* <code>collation</code>: A collation to be used when comparing the value from the medialib and the <code>value</code> attribute, e.g. <code>NOCASE</code>, <code>BINARY</code>, <code>INTCOLL</code> or <code>NATCOLL</code>. The default-value is <code>NATCOLL</code>
-* <code>source</code>: The source of the property, e.g. <code>server</code>, <code>plugin/vorbis</code>, <code>client/xmms2-cli</code> or <code>2</code> (only for the daemon). If this is not specified the source of the property is not taken into account.
-* <code>source-preference</code>: The source-preference that needs to be applied, e.g. <code>server:plugin/id3v2:client:plugin:plugin/pls</code> (see [[Summer of Code 2008/Collections 2.0/Source-Preference Specificaton|Source-Preference Specification]]). If this is not specified the global source-preference will be used. (Currently only <code>default</code> and <code>all</code> are possible.)
-| operands=Exactly one
-}}
+==== Compare ====
+* Type: <code>XMMS_COLLECTION_TYPE_COMPARE</code>
+* Result: The operand, but only with the mediaids that have a property with a given name, as well as a given source and a value for which the expression value <code>[operation]</code> <code>[value]</code> is true, given a collation, where only properties are examined using the given source-preference.
+* Attributes: 
+** <code>operation</code>: One of <code>&lt;</code>, <code>&lt;=</code>, <code>=</code>, <code>&gt;=</code>, <code>&gt;=</code>, <code>!=</code> and <code>prefix</code>. The default is <code>=</code>.
+** <code>field</code>: The name of the property, e.g. <code>artist</code>, <code>album</code> or <code>title</code>. If this is not specified the name of the property is not taken into account.
+** <code>value</code>: A string.
+** <code>collation</code>: A collation to be used when comparing the value from the medialib and the <code>value</code> attribute, e.g. <code>NOCASE</code>, <code>BINARY</code>, <code>INTCOLL</code> or <code>NATCOLL</code>. The default-value is <code>NATCOLL</code>
+** <code>source</code>: The source of the property, e.g. <code>server</code>, <code>plugin/vorbis</code>, <code>client/xmms2-cli</code> or <code>2</code> (only for the daemon). If this is not specified the source of the property is not taken into account.
+** <code>source-preference</code>: The source-preference that needs to be applied, e.g. <code>server:plugin/id3v2:client:plugin:plugin/pls</code> (see [[Summer of Code 2008/Collections 2.0/Source-Preference Specificaton|Source-Preference Specification]]). If this is not specified the global source-preference will be used. (Currently only <code>default</code> and <code>all</code> are possible.)
+* Operands: Exactly one
 
-{{Summer of Code 2008/Collections 2.0/Operator
-| name=Match
-| type=XMMS_COLLECTION_TYPE_MATCH
-| result=The operand, but only with the mediaids that have a property with a given name, as well as a given source and a value matching the pattern found in the <code>value</code> attribute, given a collation, where only properties are examined using the given source-preference. The pattern uses the glob-syntax, with the <code>*</code> and <code>?</code> wildcards.
-| attributes=
-* <code>field</code>: The name of the property, e.g. <code>artist</code>, <code>album</code> or <code>title</code>. If this is not specified the name of the property is not taken into account.
-* <code>value</code>: A string.
-* <code>collation</code>: A collation to be used when comparing the value from the medialib and the <code>value</code> attribute, e.g. <code>NOCASE</code>, <code>BINARY</code>, <code>INTCOLL</code> or <code>NATCOLL</code>. Currently only <code>BINARY</code> and <code>NOCASE</code> are supported, as the semantics of some patterns for the other two collations is not clear. The default-value is <code>NOCASE</code>.
-* <code>source</code>: The source of the property, e.g. <code>server</code>, <code>plugin/vorbis</code>, <code>client/xmms2-cli</code> or <code>2</code> (only for the daemon). If this is not specified the source of the property is not taken into account.
-* <code>source-preference</code>: The source-preference that needs to be applied, e.g. <code>server:plugin/id3v2:client:plugin:plugin/pls</code> (see [[Summer of Code 2008/Collections 2.0/Source-Preference Specificaton|Source-Preference Specification]]). If this is not specified the global source-preference will be used. (Currently only <code>default</code> and <code>all</code> are possible.)
-| operands=Exactly one
-}}
+==== Match ====
+* Type: <code>XMMS_COLLECTION_TYPE_MATCH</code>
+* Result: The operand, but only with the mediaids that have a property with a given name, as well as a given source and a value matching the pattern found in the <code>value</code> attribute, given a collation, where only properties are examined using the given source-preference. The pattern uses the glob-syntax, with the <code>*</code> and <code>?</code> wildcards.
+* Attributes: 
+** <code>field</code>: The name of the property, e.g. <code>artist</code>, <code>album</code> or <code>title</code>. If this is not specified the name of the property is not taken into account.
+** <code>value</code>: A string.
+** <code>collation</code>: A collation to be used when comparing the value from the medialib and the <code>value</code> attribute, e.g. <code>NOCASE</code>, <code>BINARY</code>, <code>INTCOLL</code> or <code>NATCOLL</code>. Currently only <code>BINARY</code> and <code>NOCASE</code> are supported, as the semantics of some patterns for the other two collations is not clear. The default-value is <code>NOCASE</code>.
+** <code>source</code>: The source of the property, e.g. <code>server</code>, <code>plugin/vorbis</code>, <code>client/xmms2-cli</code> or <code>2</code> (only for the daemon). If this is not specified the source of the property is not taken into account.
+** <code>source-preference</code>: The source-preference that needs to be applied, e.g. <code>server:plugin/id3v2:client:plugin:plugin/pls</code> (see [[Summer of Code 2008/Collections 2.0/Source-Preference Specificaton|Source-Preference Specification]]). If this is not specified the global source-preference will be used. (Currently only <code>default</code> and <code>all</code> are possible.)
+* Operands: Exactly one
 
-{{Summer of Code 2008/Collections 2.0/Operator
-| name=Token
-| type=XMMS_COLLECTION_TYPE_TOKEN
-| result=The operand, but only with the mediaids that have a property with a given name, as well as a given source and a value consisting of no other tokens than those in the value-attribute, given a collation, where only properties are examined using the given source-preference.
+==== Token ====
+* Type: <code>XMMS_COLLECTION_TYPE_TOKEN</code>
+* Result: The operand, but only with the mediaids that have a property with a given name, as well as a given source and a value consisting of no other tokens than those in the value-attribute, given a collation, where only properties are examined using the given source-preference. To tokenize a string it is split on whitespace, after which all non-alphanumeric characters are stripped from the separate parts.
+* Attributes: 
+** <code>field</code>: The name of the property, e.g. <code>artist</code>, <code>album</code> or <code>title</code>. If this is not specified the name of the property is not taken into account.
+** <code>value</code>: A string, which will be tokenized. If a token ends in <code>*</code> prefix-matching will be used for that token.
+** <code>collation</code>: A collation to be used when comparing the value from the medialib and the <code>value</code> attribute, e.g. <code>NOCASE</code>, <code>BINARY</code>, <code>INTCOLL</code> or <code>NATCOLL</code>. Currently only <code>BINARY</code> and <code>NOCASE</code> are supported for prefix-matching, as the semantics of some patterns for the other two collations is not clear.
+** <code>source</code>: The source of the property, e.g. <code>server</code>, <code>plugin/vorbis</code>, <code>client/xmms2-cli</code> or <code>2</code> (only for the daemon). If this is not specified the source of the property is not taken into account.
+** <code>source-preference</code>: The source-preference that needs to be applied, e.g. <code>server:plugin/id3v2:client:plugin:plugin/pls</code> (see [[Summer of Code 2008/Collections 2.0/Source-Preference Specificaton|Source-Preference Specification]]). If this is not specified the global source-preference will be used. (Currently only <code>default</code> and <code>all</code> are possible.)
+* Operands: Exactly one
 
-To tokenize a string it is split on whitespace, after which all non-alphanumeric characters are stripped from the separate parts.
-| attributes=
-* <code>field</code>: The name of the property, e.g. <code>artist</code>, <code>album</code> or <code>title</code>. If this is not specified the name of the property is not taken into account.
-* <code>value</code>: A string, which will be tokenized. If a token ends in <code>*</code> prefix-matching will be used for that token.
-* <code>collation</code>: A collation to be used when comparing the value from the medialib and the <code>value</code> attribute, e.g. <code>NOCASE</code>, <code>BINARY</code>, <code>INTCOLL</code> or <code>NATCOLL</code>. Currently only <code>BINARY</code> and <code>NOCASE</code> are supported for prefix-matching, as the semantics of some patterns for the other two collations is not clear.
-* <code>source</code>: The source of the property, e.g. <code>server</code>, <code>plugin/vorbis</code>, <code>client/xmms2-cli</code> or <code>2</code> (only for the daemon). If this is not specified the source of the property is not taken into account.
-* <code>source-preference</code>: The source-preference that needs to be applied, e.g. <code>server:plugin/id3v2:client:plugin:plugin/pls</code> (see [[Summer of Code 2008/Collections 2.0/Source-Preference Specificaton|Source-Preference Specification]]). If this is not specified the global source-preference will be used. (Currently only <code>default</code> and <code>all</code> are possible.)
-| operands=Exactly one
-}}
-
-{{Summer of Code 2008/Collections 2.0/Operator
-| name=Date (reserved)
-| type=XMMS_COLLECTION_TYPE_DATE
-| result=''undefined''
-| attributes=''undefined''
-| operands=Exactly one
-}}
+==== Date (reserved) ====
+* Type: <code>XMMS_COLLECTION_TYPE_DATE</code>
+* Result: ''undefined''
+* Attributes: ''undefined''
+* Operands: Exactly one
 
 == 'Medialist' operators ==
 
-{{Summer of Code 2008/Collections 2.0/Operator
-| name=Order
-| type=XMMS_COLLECTION_TYPE_ORDER
-| result=A medialist, with the mediaids in the operand sorted according to a value depending on the <code>type</code> attribute and the mediaid. If the operand also is an order operator, then the values generated by that will be used for secondary sorting.
-| attributes=
-* <code>order</code>: <code>ASC</code> or <code>DESC</code> for ascending and descending ordering. The default-value is <code>ASC</code>.
-* <code>collation</code>: A collation to be used when the values are strings. The default-value is <code>NATCOLL</code>.
-* <code>type</code>: What kind of value should be retrieved, typically <code>value</code>, <code>field</code>, <code>id</code> or <code>random</code>. The default value is <code>value</code>.
-* <code>field</code>: If <code>type=value</code>, defines which property to order by.
-| operands=Exactly one
-}}
+==== Order ====
+* Type: <code>XMMS_COLLECTION_TYPE_ORDER</code>
+* Result: A medialist, with the mediaids in the operand sorted according to a value depending on the <code>type</code> attribute and the mediaid. If the operand also is an order operator, then the values generated by that will be used for secondary sorting.
+* Attributes: 
+** <code>order</code>: <code>ASC</code> or <code>DESC</code> for ascending and descending ordering. The default-value is <code>ASC</code>.
+** <code>collation</code>: A collation to be used when the values are strings. The default-value is <code>NATCOLL</code>.
+** <code>type</code>: What kind of value should be retrieved, typically <code>value</code>, <code>field</code>, <code>id</code> or <code>random</code>. The default value is <code>value</code>.
+** <code>field</code>: If <code>type=value</code>, defines which property to order by.
+* Operands: Exactly one
 
-{{Summer of Code 2008/Collections 2.0/Operator
-| name=Limit
-| type=XMMS_COLLECTION_TYPE_LIMIT
-| result=A medialist equal to the operand, but without the first <code>start</code> entries and containing <code>length</code> or fewer entries.
-| attributes=
-* <code>start</code>: an integer, defaulting to 0.
-* <code>length</code>: an integer, defaulting to UINT_MAX.
-| operands=Exactly one (a medialist)
-}}
+==== Limit ====
+* Type: <code>XMMS_COLLECTION_TYPE_LIMIT</code>
+* Result: A medialist equal to the operand, but without the first <code>start</code> entries and containing <code>length</code> or fewer entries.
+* Attributes: 
+** <code>start</code>: an integer, defaulting to 0.
+** <code>length</code>: an integer, defaulting to UINT_MAX.
+* Operands: Exactly one (a medialist)
 
-{{Summer of Code 2008/Collections 2.0/Operator
-| name=Mediaset
-| type=XMMS_COLLECTION_TYPE_MEDIASET
-| result=A mediaset containing the mediaids in the operand. (Removing duplicates and order)
-| attributes=''none''
-| operands=Exactly one
-}}
+==== Mediaset ====
+* Type: <code>XMMS_COLLECTION_TYPE_MEDIASET</code>
+* Result: A mediaset containing the mediaids in the operand. (Removing duplicates and order)
+* Attributes: ''none''
+* Operands: Exactly one
