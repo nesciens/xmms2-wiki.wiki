@@ -1,2 +1,11 @@
-{{Client| name=XMMS2Curse| author=[[Christopher Rosell]]| website=http://evangelion.se/xmms2/| version=Unknown| devlanguage=Python| ui=Console (ncurses)| screenshots=N/A| description=XMMS2Curse is a python client using ncurses for its interface. 
-No longer under development. Might rise again some day in another shape or form.}}
+[[File:Client-XMMS2Curse.png]]
+
+* Author: [[Christopher Rosell]]
+* Latest version: Unknown
+* Homepage: http://evangelion.se/xmms2/
+* Development language: Python
+* User interface: Console (ncurses)
+* Screenshots: N/A
+
+XMMS2Curse is a python client using ncurses for its interface. 
+No longer under development. Might rise again some day in another shape or form.

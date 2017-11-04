@@ -1,12 +1,12 @@
-{{
-Client
-|name=xmmsfs
-|version=1.0
-|author=[http://2ck.posterous.com 2ck]
-|website=[http://code.google.com/p/xmmsfs]
-|devlanguage=Ruby
-|ui=FUSE
-}}
+[[File:Client-xmmsfs.png]]
+
+* Author: [http://2ck.posterous.com 2ck]
+* Latest version: 1.0
+* Homepage: [http://code.google.com/p/xmmsfs]
+* Development language: Ruby
+* User interface: FUSE
+* Screenshots: None
+
 ''Copied from project wiki''
 =Using xmmsfs=
 

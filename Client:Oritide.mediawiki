@@ -1,9 +1,11 @@
-{{Client
-|name=Oritide
-|author=Cherif Yaya 
-|website=[http://git.xmms2.org/xmms2/x2web-allad/ source], [http://cherif.ycsoft.org/blog/category/gsoc-2010/ blog], [http://oritide.lighthouseapp.com/ bugtracker]
-|devlanguage=Python / Javascript
-|ui=Sproutcore
-}}
+[[File:Client-Oritide.png]]
+
+* Author: Cherif Yaya
+* Latest version: Unknown
+* Homepage: [http://git.xmms2.org/xmms2/x2web-allad/ source], [http://cherif.ycsoft.org/blog/category/gsoc-2010/ blog], [http://oritide.lighthouseapp.com/ bugtracker]
+* Development language: Python / Javascript
+* User interface: Sproutcore
+* Screenshots: None
+
 
 Mobile web client for iPhone and Android devices.

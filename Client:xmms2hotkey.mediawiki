@@ -1,13 +1,13 @@
-{{Client
-|name=xmms2hotkey
-|author=[[User:Malvineous|Adam Nielsen]]
-|website=https://github.com/Malvineous/xmms2hotkey/downloads
-|version=0.4 (2011-11-23), stable and working well as at 2014-10-04
-|devlanguage=C++
-|ui=Console
-|screenshots=(No UI)
-|description=xmms2hotkey is a lightweight client for controlling XMMS2 via keyboard or mouse buttons (or combinations thereof.)  It works under X-Windows and can also use the Linux evdev system to allow hotkeys to be used in the console.
-}}
+[[File:Client-xmms2hotkey.png]]
+
+* Author: [[User:Malvineous|Adam Nielsen]]
+* Latest version: 0.4 (2011-11-23), stable and working well as at 2014-10-04
+* Homepage: https://github.com/Malvineous/xmms2hotkey/downloads
+* Development language: C++
+* User interface: Console
+* Screenshots: (No UI)
+
+xmms2hotkey is a lightweight client for controlling XMMS2 via keyboard or mouse buttons (or combinations thereof.)  It works under X-Windows and can also use the Linux evdev system to allow hotkeys to be used in the console.
 
 == Main features ==
 

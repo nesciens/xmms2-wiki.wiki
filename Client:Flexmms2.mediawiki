@@ -1,12 +1,13 @@
-{{Client|
-name=Flexmms2|
-author=Max Hollmann|
-version=[http://git.xmms2.org/xmms2/flexmms2/log/?h=05d4ebd4596579aa81532bf39ae64f245b5a472a 0.1.0]|
-website=http://nic-nac-project.org/~zank/xmms2/flexmms2/|
-devlanguage=Python|
-ui=GTK2|
-screenshots=[http://nic-nac-project.org/~zank/xmms2/flexmms2/screen1.png]|
-description=
+[[File:Client-Flexmms2.png]]
+
+* Author: Max Hollmann
+* Latest version: [http://git.xmms2.org/xmms2/flexmms2/log/?h=05d4ebd4596579aa81532bf39ae64f245b5a472a 0.1.0]
+* Homepage: http://nic-nac-project.org/~zank/xmms2/flexmms2/
+* Development language: Python
+* User interface: GTK2
+* Screenshots: [http://nic-nac-project.org/~zank/xmms2/flexmms2/screen1.png]
+
+
 Flexmms2 is a GTK2 Client written in Python using wxWidgets.
 
 It provides a media-browser where things like the shown columns and the property to filter the media by can be configured.
@@ -15,4 +16,3 @@ Even more than one property can be used as filter, so that things like "Filter b
 The last-mentioned gave the first impulse to write this client.
 
 The project is currently in heavy development, but very basic features like playback control (play, pause, next, ...), a playlist with basic editing operations and the media-browser as mentioned are already usable.
-}}

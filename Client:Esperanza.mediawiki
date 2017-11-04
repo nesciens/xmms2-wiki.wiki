@@ -1,4 +1,13 @@
-{{Client | name=Esperanza| author=Tobias Rundström| website=(this page)| version=0.4.0| devlanguage=C++| ui=Qt4| screenshots=See [[#Features|below]]| description=
+[[File:Client-Esperanza.png]]
+
+* Author: Tobias Rundström
+* Latest version: 0.4.0
+* Homepage: (this page)
+* Development language: C++
+* User interface: Qt4
+* Screenshots: See [[#Features|below]]
+
+
 == Intro ==
 Esperanza is a client written with C++ / Qt4 and aims to be cross-platform goodness for everyone. The client is written by [[User:TobiasRundström|Tobias Rundström]].
 
@@ -91,4 +100,3 @@ For windows see here: [[Client:Esperanza/Windows_Build_Instructions|Windows Buil
 == Bugtracker ==
 
 Report bugs and request features in the [http://bugs.xmms2.org/ XMMS2 bugtracker].
-}}

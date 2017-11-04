@@ -1,12 +1,12 @@
-{{Client
-|name=Azucar
-|image=azucar-logo.png
-|author=Jorge Hernandez
-|website=
-|version=0.1
-|devlanguage=Python
-|ui=GTK+
-}}
+[[File:azucar-logo.png]]
+
+* Author: Jorge Hernandez
+* Latest version: 0.1
+* Homepage: Unknown
+* Development language: Python
+* User interface: GTK+
+* Screenshots: None
+
 
 [[File:Azucar.png|left|thumb|200px]]
 Azucar is a minimalist client that provides the ability to control the player through a series of key combination. 

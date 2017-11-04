@@ -1,1 +1,10 @@
-{{Client| name=Cluck| author=[[Robin Lee Powell]]| website=http://digitalkingdom.org/~rlpowell/hobbies/software/cluck.html | version=1.0 | devlanguage=Scheme (Chicken)| ui=Console| screenshots=See [http://digitalkingdom.org/~rlpowell/hobbies/software/cluck.html the Cluck site] | description=Cluck is a TUI (windowed console) client with lots of features.  It is written in Scheme (which is basically LISP), but distributed as C with fairly minimal requirements.}}
+[[File:Client-Cluck.png]]
+
+* Author: [[Robin Lee Powell]]
+* Latest version: 1.0
+* Homepage: http://digitalkingdom.org/~rlpowell/hobbies/software/cluck.html
+* Development language: Scheme (Chicken)
+* User interface: Console
+* Screenshots: See [http://digitalkingdom.org/~rlpowell/hobbies/software/cluck.html the Cluck site]
+
+Cluck is a TUI (windowed console) client with lots of features.  It is written in Scheme (which is basically LISP), but distributed as C with fairly minimal requirements.

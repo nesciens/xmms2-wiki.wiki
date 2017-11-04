@@ -1,14 +1,12 @@
-{{Client
-|name=Promoe
-|image=Client-Promoe.png
-|author=Thomas Frauendorfer
-|author2=Tobias Rundström
-|author3=Daniel Svensson
-|website=[http://git.xmms2.org git.xmms2.org]
-|version=0.1.1
-|devlanguage=C++
-|ui=Qt4
-}}
+[[File:Client-Promoe.png]]
+
+* Author: Thomas Frauendorfer, Tobias Rundström, Daniel Svensson
+* Latest version: 0.1.1
+* Homepage: [http://git.xmms2.org git.xmms2.org]
+* Development language: C++
+* User interface: Qt4
+* Screenshots: None
+
 == Intro ==
 Winamp classic clone.
 

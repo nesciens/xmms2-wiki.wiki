@@ -1,10 +1,10 @@
-{{Client
-|name=gx2osd
-|author=Jonne Lehtinen
-|website=[http://eclipser.xmms2.org/gx2osd.xhtml]
-|version=0.2
-|devlanguage=C++
-|ui=GTK+2
-|screenshots=[http://eclipser.xmms2.org/gx2osd.png]
-|description=gx2osd is a skinnable on-screen display client for xmms2 written in C++ and GTKmm.
-}}
+[[File:Client-gx2osd.png]]
+
+* Author: Jonne Lehtinen
+* Latest version: 0.2
+* Homepage: [http://eclipser.xmms2.org/gx2osd.xhtml]
+* Development language: C++
+* User interface: GTK+2
+* Screenshots: [http://eclipser.xmms2.org/gx2osd.png]
+
+gx2osd is a skinnable on-screen display client for xmms2 written in C++ and GTKmm.

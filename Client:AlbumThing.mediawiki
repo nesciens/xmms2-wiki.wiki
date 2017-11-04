@@ -1,1 +1,10 @@
-{{Client| name=AlbumThing| author=[[Sebastian Sareyko]]| website=http://bitbucket.org/sareyko/albumthing/| version=[http://bitbucket.org/sareyko/albumthing/ 0.2]| devlanguage=Python| ui=GTK2| screenshots=[http://i.imgur.com/BTqdk.png] | description=A very simple client that shows a list of available Albums. Selecting one or more Albums fills the playlist with the Albums' songs.}}
+[[File:Client-AlbumThing.png]]
+
+* Author: [[Sebastian Sareyko]]
+* Latest version: [http://bitbucket.org/sareyko/albumthing/ 0.2]
+* Homepage: http://bitbucket.org/sareyko/albumthing/
+* Development language: Python
+* User interface: GTK2
+* Screenshots: [http://i.imgur.com/BTqdk.png]
+
+A very simple client that shows a list of available Albums. Selecting one or more Albums fills the playlist with the Albums' songs.

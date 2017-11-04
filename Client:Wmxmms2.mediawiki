@@ -1,1 +1,10 @@
-{{Client| name=Wmxmms2| author=Remy Bosch (reboli _a-t_ hccnet _d-o-t_ nl)| website=http://reboli.nl| version=0.6| devlanguage=C| ui=Dockapp| screenshots=See homepage| description=A dockapp for WindowMaker and other dockapp capable windowmanagers. Shows the song, status and how far along the song is (playtime).}}
+[[File:Client-Wmxmms2.png]]
+
+* Author: Remy Bosch (reboli _a-t_ hccnet _d-o-t_ nl)
+* Latest version: 0.6
+* Homepage: http://reboli.nl
+* Development language: C
+* User interface: Dockapp
+* Screenshots: See homepage
+
+A dockapp for WindowMaker and other dockapp capable windowmanagers. Shows the song, status and how far along the song is (playtime).

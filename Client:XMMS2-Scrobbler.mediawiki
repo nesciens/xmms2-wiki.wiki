@@ -1,1 +1,10 @@
-{{Client| name=XMMS2-Scrobbler| author=[[Tilman Sauerbeck]]| website=http://code-monkey.de/pages/xmms2-scrobbler| version=0.4.0| devlanguage=C| ui=None| screenshots=N/A| description=XMMS2-Scrobbler is an [http://www.audioscrobbler.com/ AudioScrobbler] client. libre.fm is supported as well. Latest tarball available at ftp://ftp.code-monkey.de/pub/xmms2-scrobbler/xmms2-scrobbler-0.4.0.tar.gz}}
+[[File:Client-XMMS2-Scrobbler.png]]
+
+* Author: [[Tilman Sauerbeck]]
+* Latest version: 0.4.0
+* Homepage: http://code-monkey.de/pages/xmms2-scrobbler
+* Development language: C
+* User interface: None
+* Screenshots: N/A
+
+XMMS2-Scrobbler is an [http://www.audioscrobbler.com/ AudioScrobbler] client. libre.fm is supported as well. Latest tarball available at ftp://ftp.code-monkey.de/pub/xmms2-scrobbler/xmms2-scrobbler-0.4.0.tar.gz

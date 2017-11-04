@@ -1,12 +1,12 @@
-{{
-Client
-|name=xmms2-OpenboxMenu (Python 3)
-|version=0.9
-|author=P4l4cl][n
-|website=[https://github.com/volftomas/xmms2-OpenboxMenu https://github.com/volftomas/xmms2-OpenboxMenu]
-|devlanguage=Python
-|ui=Openbox Pipemenu
-}}
+[[File:Client-xmms2-OpenboxMenu(python3).png]]
+
+* Author: P4l4cl][n
+* Latest version: 0.9
+* Homepage: [https://github.com/volftomas/xmms2-OpenboxMenu https://github.com/volftomas/xmms2-OpenboxMenu]
+* Development language: Python
+* User interface: Openbox Pipemenu
+* Screenshots: None
+
 
 Enhanced version of [[Client:xmms2-OpenboxMenu | xmms2-OpenboxMenu]], ported to python 3 and new functionality.
 

@@ -1,10 +1,10 @@
-{{Client
-|name=ccx2
-|author=Pablo Flouret
-|website=http://palbo.github.com/ccx2
-|version=[http://github.com/palbo/ccx2/downloads 0.2.0]
-|devlanguage=Python
-|ui=ncurses
-|screenshots=[http://palbo.github.com/ccx2/#s]
-|description=A console client with support for playlists, collections, lyrics, customizable keybindings and metadata formatting, and ascii cover art display for your degree of useless flashyness.
-}}
+[[File:Client-ccx2.png]]
+
+* Author: Pablo Flouret
+* Latest version: [http://github.com/palbo/ccx2/downloads 0.2.0]
+* Homepage: http://palbo.github.com/ccx2
+* Development language: Python
+* User interface: ncurses
+* Screenshots: [http://palbo.github.com/ccx2/#s]
+
+A console client with support for playlists, collections, lyrics, customizable keybindings and metadata formatting, and ascii cover art display for your degree of useless flashyness.

@@ -1,1 +1,10 @@
-{{Client| name=j. xmms(2)viewer| author=[[Javeed Shaikh]]| website=http://code.l3ib.org/?p=xmmsviewer.git;a=summary| version=[http://code.l3ib.org/?p=xmmsviewer.git;a=summary git] | devlanguage=C++| ui=Console| screenshots=[http://l3ib.org/~syscrash/jxmms2viewer.png]| description=A simple playlist viewer client. No playlist editing is supported.}}
+[[File:Client-j.-xmms(2)viewer.png]]
+
+* Author: [[Javeed Shaikh]]
+* Latest version: [http://code.l3ib.org/?p=xmmsviewer.git;a=summary git]
+* Homepage: http://code.l3ib.org/?p=xmmsviewer.git;a=summary
+* Development language: C++
+* User interface: Console
+* Screenshots: [http://l3ib.org/~syscrash/jxmms2viewer.png]
+
+A simple playlist viewer client. No playlist editing is supported.

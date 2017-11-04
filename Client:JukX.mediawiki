@@ -1,10 +1,10 @@
-{{Client|
-|name=JukX
-|author=Felix Obenhuber
-|website=http://jukx.sourceforge.net/
-|version=0.4a
-|devlanguage=Python
-|ui=GTK2
-|screenshots=[http://sourceforge.net/project/screenshots.php?group_id=209142:1]
-|description=Simple client designated for touchscreen usage. Sound selection via album cover in an old fashioned way.
-}}
+[[File:Client-JukX.png]]
+
+* Author: Felix Obenhuber
+* Latest version: 0.4a
+* Homepage: http://jukx.sourceforge.net/
+* Development language: Python
+* User interface: GTK2
+* Screenshots: [http://sourceforge.net/project/screenshots.php?group_id=209142:1]
+
+Simple client designated for touchscreen usage. Sound selection via album cover in an old fashioned way.

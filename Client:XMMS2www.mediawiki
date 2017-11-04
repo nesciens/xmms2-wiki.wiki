@@ -1,1 +1,10 @@
-{{Client| name=XMMS2www| author=[[Christopher Rosell]]| website=http://evangelion.se/xmms2/| version=Unknown| devlanguage=Unknown| ui=Unknown| screenshots=N/A| description=Previously known as 'Unnamed PHP client'. This project is reported as 'kind of dead at this time'.}}
+[[File:Client-XMMS2www.png]]
+
+* Author: [[Christopher Rosell]]
+* Latest version: Unknown
+* Homepage: http://evangelion.se/xmms2/
+* Development language: Unknown
+* User interface: Unknown
+* Screenshots: N/A
+
+Previously known as 'Unnamed PHP client'. This project is reported as 'kind of dead at this time'.

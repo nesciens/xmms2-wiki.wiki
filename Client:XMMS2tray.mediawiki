@@ -1,14 +1,12 @@
-{{Client
-| name=XMMS2tray
-| image=Client-XMMS2tray.png
-| author=[mailto:thomas@jollans.com Thomas Jollans]
-| website=[http://code.jollybox.de/wiki/Software/Xmms2tray http://code.jollybox.de/wiki/Software/Xmms2tray]
-| version=0.5.1
-| devlanguage=Python
-| ui=GTK+2
-| ui2=tray icon
-| screenshots=[http://code.jollybox.de/pub/xmms2tray/screenshots/]
-}}
+[[File:Client-XMMS2tray.png]]
+
+* Author: [mailto:thomas@jollans.com Thomas Jollans]
+* Latest version: 0.5.1
+* Homepage: [http://code.jollybox.de/wiki/Software/Xmms2tray http://code.jollybox.de/wiki/Software/Xmms2tray]
+* Development language: Python
+* User interface: GTK+2, tray icon
+* Screenshots: [http://code.jollybox.de/pub/xmms2tray/screenshots/]
+
 
 What it says on the tin: a tray icon, for xmms2. Nothing more, nothing less (roughly).
 

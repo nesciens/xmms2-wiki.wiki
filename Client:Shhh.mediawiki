@@ -1,10 +1,10 @@
-{{Client
-|name=Shhh
-|author=[[Banlu Kemiyatorn]]
-|website=http://home.gna.org/garma/shhh/
-|version=N/A
-|devlanguage=Unknown (C?)
-|ui=GNUstep
-|screenshots=See homepage
-|description=A GNUstep client called Shhh is being developed by Banlu Kemiyatorn.
-}}
+[[File:Client-Shhh.png]]
+
+* Author: [[Banlu Kemiyatorn]]
+* Latest version: N/A
+* Homepage: http://home.gna.org/garma/shhh/
+* Development language: Unknown (C?)
+* User interface: GNUstep
+* Screenshots: See homepage
+
+A GNUstep client called Shhh is being developed by Banlu Kemiyatorn.
