@@ -1,0 +1,17 @@
+-   [[graphics design contest|Proposed Graphic Competition]]
+    -   GSoC money status
+-   [[Testing]] ([[rafl|User:rafl]])
+    -   TAP
+    -   unit and integration testing
+    -   bug fixing & testing policy
+    -   test coverage
+-   idea: [[libxmmsclient-easy|Libxmmsclient-easy]] ([[rafl|User:rafl]])
+-   idea: XMMS2&lt;-&gt;MPD bridge ([[rafl|User:rafl]])
+-   Ruby [[Collections]] progress ([[Puzzles|User:Puzzles]])
+-   remaining changes in xmms2-[[juhovh|User:juhovh]] tree
+    -   &lt;[[juhovh|User:juhovh]]&gt; TODO: merge privdata+hotspot changes with indata/outdata for each xform
+-   outstanding [[DrJekyll|Release:DrJekyll]] issues (*see: <mantis>1278</mantis>*)
+    -   <mantis>956</mantis>
+    -   <mantis>957</mantis> ([[tru|User:Tobias Rundström]])
+    -   <mantis>1346</mantis> ([[rafl|User:rafl]])
+

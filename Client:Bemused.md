@@ -1,0 +1,6 @@
+Control XMMS2 from your cellphone. Currently nobody's working on this, feel free to start hacking.
+
+JavaME: <http://elektron.its.tudelft.nl/~jkohne76/>
+Symbian: <http://bemused.sourceforge.net/>
+
+Update: I'm now working on this (currently I call it XMMuSed2) -- Markus Vuori <markus at vuoret dt net>

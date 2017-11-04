@@ -1,1 +1,0 @@
-#REDIRECT [[Client:Bash tab completion for the CLI]]

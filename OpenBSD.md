@@ -1,0 +1,1 @@
+Has been know to work on OpenBSD. However, the sun output has not been updated with the sample\_t yet so currently not working. [[Daniel Svensson|User:Daniel Svensson]] has plans to update this within the next couple of weeks.

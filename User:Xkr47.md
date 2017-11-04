@@ -1,0 +1,14 @@
+Contact
+=======
+
+URL: [<http://xkr47.outerspace.dyndns.org/>](http://xkr47.outerspace.dyndns.org/)
+
+IRC: xkr47 @ IRCNet, freenode, quakenet, linknet
+
+xmms2 involvement
+=================
+
+-   curl\_http, sid plugins updated to xform api
+-   icymetaint plugin added (extracted from curl)
+-   wav seeking
+

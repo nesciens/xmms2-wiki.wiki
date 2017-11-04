@@ -1,0 +1,5 @@
+Hangaround, but occasionally reviews XMMS2 code and is working on his own **XonEmu client** (XMMS One Emulator), which is a Gtk+1 GUI client for XMMS2. Aim of XonEmu is to become mostly identical to XMMS1's look & feel at some point, but with additional features made possible by XMMS2 including medialib, etc.
+
+Author of [XMMS-SID](http://www.tnsp.org/xmms-sid.php), a SID-plugin for XMMS1 and bunch of other junk.
+
+Homepage: [<http://ccr.tnsp.org/>](http://ccr.tnsp.org/)

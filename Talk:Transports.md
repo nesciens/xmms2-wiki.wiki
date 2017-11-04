@@ -1,0 +1,1 @@
+What about a transport for encryption? Here at work I can't have mp3s on my hard drive, even if own them. But I have no root access, so I think I can't use a transparent encryption scheme. [[bart9h|User:Rodolfo Borges]] 15:02, 19 December 2006 (CET)

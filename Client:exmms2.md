@@ -1,0 +1,18 @@
+<h3>
+<span class="mw-headline">exmms2 </span>
+
+</h3>
+by <i> Tom Dignan tomNOSPAM.NOSPAMdignan@gmail.com
+
+</i>
+
+<b>Homepage</b> <http://exmms2.googlecode.com/>
+
+<b> Latest version </b> svn checkout <http://exmms2.googlecode.com/svn/trunk/> exmms2-read-only
+<b> Development language </b>: C
+<b> User Interface </b> : EWL/EFL
+<b> Screenshots </b> <http://exmms2.googlecode.com/files/exmms2-0.1.png> shows no window decor but window decor will appear from your window manager when you run it.
+
+Exmms2 is an XMMS2 client using the EWL and EFL (enlightened widget library & enlightenment foundation libraries)
+
+In its early stages now, exmms2 aims to be a fully featured xmms2 client. Currently at the bare minimum of functionality it can move back and forth in the playlist, play, stop, and displays the current track information. More development is planned now, and a playlist interface is going to be written next. After that I plan to add a seeker/slider for track position, will enable pausing functionality, a volume knob, then I will begin working on the interface for the equalizer. Patches are welcome. Lots of exciting features are planned.

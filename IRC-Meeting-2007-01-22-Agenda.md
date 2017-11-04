@@ -1,0 +1,16 @@
+-   [[Graphics design contest|Proposed Graphic Competition]]
+    -   GSoC money status
+-   [[Testing]] (Florian)
+    -   TAP
+    -   Unit & Integration testing
+    -   bug fixing & testing policy
+    -   test coverage
+-   [[Waf|Waf problems]] progress
+-   [[Request for pull mailbot]] (progress?)
+-   [[XMMS2Forge]] (progress?)
+-   Clients development progress
+-   idea: [[libxmmsclient-easy|Libxmmsclient-easy]] (Florian)
+-   idea: bridge thingo (Florian)
+-   [[Collections]] client bindings: Python, Ruby, Perl, etc
+-   Changes in xmms2-juhovh tree (demuxer-decoder, xform hotspots, ALAC)
+

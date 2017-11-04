@@ -1,9 +1,0 @@
-Following are all things to be done, although the project is "over" now (not for me):
-
-* Port FFT code from libvisual
-
-* Port XMMS Rootvis :)
-
-* Language bindings (C++, etc)
-
-* Provide more formats/properties (this is due to demand)

@@ -1,0 +1,5 @@
+Although my name is ypnos here, I'm also known as FoPref (abbr. for Ford Prefect). Most times I'm around on IRC, that's my nickname.
+
+I'm working on Visualization this summer. You can find more information about it **[[here|Visualization]]**!
+
+See [XMMS Rootvis](http://fopref.meinungsverstaerker.de/xmms-rootvis) for my XMMS Visualization plugin :)

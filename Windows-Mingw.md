@@ -1,0 +1,144 @@
+Prerequisites
+-------------
+
+-   Windows Vista
+    -   Reported working.
+
+OR
+
+-   Windows XP
+    -   Known to work.
+
+OR
+
+-   Windows 2000
+    -   Known to work.
+    -   Needs Microsoft Platform SDK (see [Pre-XP Support](#pre-xp_support) below)
+
+Windows versions earlier than 2000 are known to have some trivial, but fatal, issues at runtime--patches welcome. It is also unknown whether or not such versions build XMMS2 cleanly.
+
+Prepare the Environment
+-----------------------
+
+### Easy Route
+
+Grab zipped-up MinGW and MSys from [<http://people.xmms2.org/~puzzles/win32/>](http://people.xmms2.org/~puzzles/win32/) and skip to [Pre-XP Support](#pre-xp_support). These packages contain almost everything you need to hop right into building, including an XMMS2 snapshot. It's suggested you unzip both of these to X:\\MinGW and X:\\MSys, where X is your drive letter. If you choose some other paths, update /etc/fstab in MSys to reflect the location of MinGW.
+
+TODO: List cool things included in these zips.
+
+### Hard Route
+
+You've decided you want to live life dangerously and on the bleeding edge. Think over this long and hard, because the [Easy Route](#easy_route) is probably all you need. New versions of MinGW or MSys probably won't make anything work out better for you, either.
+
+#### Set up the Build Environment
+
+Install these in order! Program versions used in this howto are in parentheses.
+
+-   [MinGW](http://sourceforge.net/project/showfiles.php?group_id=2435) (5.0.3)
+-   [MSys](http://sourceforge.net/project/showfiles.php?group_id=2435) (1.0.11) - Do the post-install configuration to integrate MSys with MinGW.
+-   [Python](http://www.python.org/download/) (2.5) - At the time of this writing, only 2.4 works with the Python bindings, but both 2.4 or 2.5 should play well with Waf.
+
+#### Set up Source and Dependencies
+
+The order here is not so important. :)
+
+-   Download the XMMS2 source from one of the git trees [here](http://git.xmms2.org/) and unpack it in your user directory. Note that xmms2-puzzles git commit 8b7ca4b48df23d463f88473f03439dbca827dbb8 (Playground branch) is being used for this howto and (as of this writing) it is the only one that contains certain patches that will ease the build process. Also note that you will probably need to use the tar or bzip tool from MSys to extract this properly.
+
+<!-- -->
+
+-   Download and unpack the required libraries. It's a good idea to unpack them first into an empty temporary directory as a sandbox since some of the files have READMEs and some unzip into unexpected directories.
+    -   [GLib and GLib-dev](http://www.gimp.org/~tml/gimp/win32/downloads.html) (2.12.11)
+    -   [gettext](http://sourceforge.net/project/showfiles.php?group_id=25167) (0.13.1)
+    -   [libiconv](http://sourceforge.net/project/showfiles.php?group_id=25167) (1.9.1)
+    -   [pkg-config](http://www.gimp.org/~tml/gimp/win32/downloads.html) (0.21) - 0.20 (as linked) works as well
+    -   [SQLiteDLL and SQLite-Source](http://www.sqlite.org/download.html) (3.3.8)
+        -   Place the sqlite3.h file from SQLite-Source into your /include directory
+        -   Put a sqlite3.pc into /lib/pkgconfig/ similar to this:
+
+`prefix=C:/MSys`
+`exec_prefix=${prefix}`
+`libdir=${exec_prefix}/lib`
+`includedir=${exec_prefix}/include`
+`Name: SQLite`
+`Description: SQL database engine`
+`Version: 3.3.8`
+`Libs: -L${libdir} -lsqlite3`
+`Cflags: -I${includedir}`
+
+TODO: Optional libraries (for plugins). The [Easy Route](#easy_route) contains tons of libraries for plugins.
+
+#### Preparing for Building
+
+-   Start MSYS
+-   To tell pkg-config where to find its .pc files, type:
+
+`export PKG_CONFIG_PATH=/lib/pkgconfig`
+
+-   You'll want Python in your PATH as well, so type:
+
+`export PATH=$PATH:/path/to/python:/path/to/python/Scripts`
+
+-   Alternatively you might want to add these to /etc/profile and run
+
+`source /etc/profile`
+
+Pre-XP Support
+--------------
+
+Windows 2000 and earlier are missing some key functions for networking, which are needed for inter-process communication (IPC) in XMMS2. Microsoft has provided a compatibility solution by means of their Winsock SDK, which was subsequently merged into their Platform SDK. There is a header, WSPiApi.h, that dynamically provides these needed functions if they are not available on the host system. Unfortunately, the Platform SDK is also a hefty download, and you only need it for that one, wimpy header. What's more, since the header is Microsoft's code, it's copyrighted and non-GPL, so it can't be distributed by the XMMS2 team. The good news is if you have Windows XP or newer, the Platform SDK will allow you to support a wider range of Windows platforms. Though if you don't want to bother and you know you'll only be using XMMS2 on XP or newer machines, you don't need the Platform SDK. Decide whether or not you want support for Windows earlier than XP:
+
+### Yes, support 2000 and Earlier
+
+Caveat: As of this writing, XMMS2 does not work on pre-2000 systems. The issues seem trivial to fix, but are fatal. If you still want to build, follow these steps:
+
+-   Download the [Platform SDK](http://www.microsoft.com/downloads/details.aspx?FamilyId=0BAF2B35-C656-4969-ACE8-E4C0C0716ADB&displaylang=en)
+-   The header provided by the Platform SDK, WSPiApi.h, will fail to compile on a line that starts with **\_inline**. Change this to **\_\_inline** (add another underscore) and you're ready to go. (<sarcasm>While you're inside your editor, marvel at the beauty of Microsoft's code.</sarcasm>)
+-   Copy the WSPiApi.h header file from your Platform SDK installation to /include in your MinGW installation.
+
+### No, I have XP or Newer
+
+Caveat: As of this writing, Waf has a bug whereby it can't check multiple headers at once. Unfortunately, WSPiApi.h is such a header, and needs to include a couple other Windows headers provided by MinGW to be detected properly. So WSPiApi.h presence is assumed without proper checks, and will cause a system without the Platform SDK to fail during build. Follow these steps to disable the WSPiApi.h dependency:
+
+Edit the main wscript (the one in the root of your xmms2 directory):
+
+-   Around line 267, change:
+
+`        if (ver[0] >= 5 and ver[1] >= 0):`
+`            conf.env['CCDEFINES'] += ['WIN2K']`
+`        else:`
+`            Params.fatal("XMMS2 requires Windows 2000 or newer.")`
+
+-   To:
+
+`        if not (ver[0] >= 5 and ver[1] >= 1):`
+`            Params.fatal("XMMS2 requires Windows XP or newer.")`
+
+Building with Waf
+-----------------
+
+-   cd into the XMMS2 source directory
+
+`cd /xmms2-puzzles`
+
+-   Configure
+
+`waf configure --conf-prefix=X:/MSys`
+
+(Where X is your drive letter.)
+
+-   Build
+
+`waf`
+
+-   Install
+
+`waf install`
+
+-   Copy [patched GLib](http://people.xmms2.org/~juhovh/win32/libglib-2.0-0.dll) to \\temp\\bin\\
+    -   GLib contains a [known bug](http://bugzilla.gnome.org/show_bug.cgi?id=425156) in its GIOChannel code, which XMMS2 uses for inter-process communication (IPC). XMMS2 will build fine and even run with another GLib, but this binary fixes some critical bugs and should be used instead of another GLib version.
+    -   Please visit the [bug report](http://bugzilla.gnome.org/show_bug.cgi?id=425156) and tell Tor Lillqvist how much you love XMMS2 and would like him to merge the patches with GLib. :)
+-   Enjoy
+
+`cd /c/temp/bin/ && xmms2d -v`
+
+This command probably won't actually work right away. You'll need to copy some of the DLLs in your MSys environment as well as some of the DLLs installed to \\temp\\lib\\ into \\temp\\bin\\. Once you do this, you should be up and running!

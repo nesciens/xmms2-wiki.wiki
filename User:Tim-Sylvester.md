@@ -1,0 +1,3 @@
+Tim Sylvester
+
+xmms2 dot tims at xoxy dot net

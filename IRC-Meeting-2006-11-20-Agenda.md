@@ -1,0 +1,15 @@
+-   [[Graphics design contest|Proposed Graphic Competition]]
+-   [[XMMS2Forge]]
+-   [[Request for pull mailbot]]
+-   Possible XMMS2 and [Amarok](http://amarok.kde.org/) collaboration (re: [[tru|User:Tobias Rundström]] @ GSoC mentor summit)
+-   Collaboration ideas ([[puzzles|User:Puzzles]])
+-   [[Collections]] in -devel
+-   Other outstanding issues:
+    -   Perl bindings
+    -   [[Windows port|Windows]]
+    -   Waf implementation (danderson)
+-   [[Generated IPC]]
+-   [[Release:DrHouse]] finalization
+-   [[DrI name|Talk:Versioning#dr_i...]]
+    -   <mantis>1230</mantis>
+

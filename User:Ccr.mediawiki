@@ -1,4 +1,0 @@
-A list of things I'm working on (in this wiki):
-
-* A rant/document [[about XMMS2]].
-* [[List of features required for proper sub-tune support]] of SID/module and similar formats.

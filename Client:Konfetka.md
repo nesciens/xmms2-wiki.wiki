@@ -1,0 +1,16 @@
+Konfetka
+--------
+
+by Anton Frolenkov, Joseph E. Lynch, Jitu Das
+
+Homepage: <http://code.google.com/p/konfetka>
+
+Latest version: version 1.5 a
+
+Development language: C++
+
+User Interface: Qt &gt;= 4.3
+
+Screenshots: <http://code.google.com/p/konfetka/wiki/Screenshots>
+
+The kid of XMMS1 and Amarok that spent too much time around Yakuake. Complete with messy and possibly buggy code. Will be bound to KDE4 sometime... later.

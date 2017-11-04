@@ -1,0 +1,1 @@
+XMMS2, as well as a number of clients, are included in the FreeBSD Ports collection.

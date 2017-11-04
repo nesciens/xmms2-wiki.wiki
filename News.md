@@ -1,0 +1,3 @@
+News about what's happening with XMMS2.
+
+<feed items=5 showdate="d F Y H:m (T)" showtitle=false><http://xmms2-news.blogspot.com/feeds/posts/default></feed>

@@ -1,0 +1,18 @@
+-   [[Graphics design contest|Proposed Graphic Competition]]
+    -   Quick check up on $$$ from Google
+-   [[XMMS2Forge]]
+    -   Check up on implementation ideas
+-   [[Request for pull mailbot]]
+    -   Check up on implementation ideas
+-   Possible XMMS2 and [AmaroK](http://amarok.kde.org/) collaboration (re: [[tru|User:Tobias Rundström]] @ GSoC mentor summit)
+    -   Deferred from last meeting
+-   Waf implementation (danderson)
+    -   Perl bindings
+    -   [[Windows port|Windows]]
+-   [[Generated IPC]]
+    -   Check up on implementation ideas
+-   [[DrI name|Talk:Versioning#dr_i...]]
+    -   <mantis>1230</mantis>
+    -   No discussion at last meeting
+-   Testing: [[ET]], [[Distributed Build Testing]], and [[Unit Testing|Testing]] (time and attendance permitting)
+

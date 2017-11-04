@@ -1,0 +1,5 @@
+### hackmiker
+
+`Name:  Mihai DrÄƒghicioiu`
+`Email: mihai.draghicioiu@gmail.com`
+`IRC:   hackmiker on irc.freenode.net`

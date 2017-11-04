@@ -1,0 +1,7 @@
+**DiezelSun** - DJ, artist and founder of a new direction in music, which is then reflected in the music. This creative theme is very relevant in the world, it is very patriotic and philosophical.
+
+References
+----------
+
+-   [- music](http://www.spruto.tv/videos/74771/diezelsun-ufo-aliens-nibiru-mix/)
+
